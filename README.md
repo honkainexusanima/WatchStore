@@ -2,7 +2,7 @@
 
 面向 240×320 小屏 Android 手表的应用商店：用 GitHub 当软件源，安装、更新、回退历史版本，也能装扩展包。
 
-纯 Java 手写 View，无 Gradle、无 AndroidX、无第三方依赖，APK 约 58KB，适配 240×320 / 240×240。
+纯 Java 手写 View，无 Gradle、无 AndroidX、无第三方依赖，APK 约 58KB，内置自更新，适配 240×320 / 240×240。
 
 ## 功能
 
@@ -117,7 +117,7 @@ tools/build_index.py     # 索引生成器
 
 商店只做「索引 + 下载 + 调系统安装器」，不修改、不重签任何第三方安装包；各应用的签名、更新逻辑仍由原项目负责。
 
-## 当前收录（16 款）
+## 当前收录（19 款）
 
 | 应用 | 版本 | 说明 |
 | --- | --- | --- |
@@ -137,5 +137,8 @@ tools/build_index.py     # 索引生成器
 | Shadowsocks | 5.3.4 | 代理客户端 |
 | LX Music | 1.8.4 | 多源音乐（arm64） |
 | 听听广播 | 2.2.2 | 网络收音机 |
+| Bedlam | 1.7.1 | 代理客户端（armv7a） |
+| NekoBox | 1.4.2 | sing-box 内核代理（armv7a） |
+| Shadowsocks TV | 5.3.4 | 电视版代理（官方签名） |
 
 第三方应用由 `tools/external_apps.json` 维护，二进制托管在 Release `catalog-2026.12`，版权归原作者所有，仅作个人测试分发。新增软件时在该文件或 `tools/build_index.py` 的 `APPS` 中加一项，重跑生成器即可。
