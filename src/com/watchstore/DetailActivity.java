@@ -192,6 +192,21 @@ public class DetailActivity extends Activity {
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
         mlp.topMargin = Ui.dp(this, 3);
         info.addView(mt, mlp);
+
+        Stats statsNow = Stats.get(this);
+        int tot = statsNow.total(this, app.id);
+        int wk = statsNow.week(this, app.id);
+        String last = statsNow.last(this, app.id);
+        if (tot > 0 || wk > 0 || last.length() > 0) {
+            String dl = "下载 " + tot + " 次";
+            if (wk > 0) dl += " · 本周 " + wk + " 次";
+            if (last.length() >= 16) dl += " · 最近 " + last.substring(5, 16).replace('T', ' ');
+            TextView dt = Ui.text(this, dl, 8f, Ui.OK, false);
+            LinearLayout.LayoutParams dlp2 = new LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+            dlp2.topMargin = Ui.dp(this, 2);
+            info.addView(dt, dlp2);
+        }
         hero.addView(info, ilp);
         content.addView(hero);
 
@@ -505,6 +520,10 @@ public class DetailActivity extends Activity {
                     .show();
             return;
         }
+
+        // 每点击一次下载，先记一条带时间戳的下载记录（本地立即生效，配了 token 会同步到仓库）
+        String src = (f.urls.size() > 0 && f.urls.get(0).contains("github")) ? "github" : "cdn";
+        EventLog.tap(this, app, f, src);
 
         busy = true;
         cancelled = false;

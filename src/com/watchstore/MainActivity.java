@@ -263,6 +263,8 @@ public class MainActivity extends Activity {
         addChip("全部", -1, null);
         addChip("可更新", 1, null);
         addChip("已安装", 2, null);
+        addChip("热门", 3, null);
+        addChip("周榜", 4, null);
         for (String c : cats.keySet()) addChip(c, -2, c);
     }
 
@@ -298,6 +300,8 @@ public class MainActivity extends Activity {
             if (i == 0) sel = tab == 0 && cat.length() == 0;
             else if (i == 1) sel = tab == 1;
             else if (i == 2) sel = tab == 2;
+            else if (i == 3) sel = tab == 3;
+            else if (i == 4) sel = tab == 4;
             else sel = tab == 0 && cat.length() > 0 && t.getText().toString().equals(cat);
             t.setTextColor(sel ? Ui.ACCENT2 : Ui.DIM);
             t.setBackground(sel
@@ -308,6 +312,7 @@ public class MainActivity extends Activity {
     }
 
     private void load(final boolean force) {
+        EventLog.flushAsync(this);
         if (loading) return;
         if (index == null && !force) {
             long t = StoreIndex.cacheTime(this);
@@ -328,6 +333,11 @@ public class MainActivity extends Activity {
             public void run() {
                 try {
                     final StoreIndex s = StoreIndex.fetch(MainActivity.this);
+                    try {
+                        Stats.fetch(MainActivity.this);
+                    } catch (Exception ignore) {
+                        // 统计不可用不影响商店主流程
+                    }
                     final int ups = Notifier.notifyUpdates(MainActivity.this, s, false);
                     ui.post(new Runnable() {
                         @Override
@@ -412,6 +422,13 @@ public class MainActivity extends Activity {
             @Override
             public int compare(StoreIndex.AppItem a, StoreIndex.AppItem b) {
                 if (query.length() > 0) return a.name.compareToIgnoreCase(b.name);
+                if (tab >= 3) {
+                    Stats st = Stats.get(MainActivity.this);
+                    int ca = tab == 4 ? st.week(MainActivity.this, a.id) : st.total(MainActivity.this, a.id);
+                    int cb = tab == 4 ? st.week(MainActivity.this, b.id) : st.total(MainActivity.this, b.id);
+                    if (ca != cb) return cb - ca;
+                    return a.name.compareToIgnoreCase(b.name);
+                }
                 int sa = rank(a), sb = rank(b);
                 if (sa != sb) return sa - sb;
                 return a.name.compareTo(b.name);
@@ -427,6 +444,8 @@ public class MainActivity extends Activity {
             if (q.length() > 0) addHint("没有找到「" + query + "」");
             else if (tab == 1) addHint("没有可更新的应用\n下拉或点 ↻ 重新检查");
             else if (tab == 2) addHint("还没有安装商店里的应用");
+            else if (tab == 3) addHint("还没有下载记录\n点开应用下载一次就会上榜");
+            else if (tab == 4) addHint("本周还没有下载记录");
             else if (cat.length() > 0) addHint("「" + cat + "」分类下暂无应用");
             else addHint("索引里还没有应用");
         }
@@ -437,6 +456,12 @@ public class MainActivity extends Activity {
         String source = sourceLabel(index.loadedFrom);
         String line = "源 " + source + (updatable > 0 ? " · " + updatable + " 个可更新" : " · 全部最新");
         if (!hide) line += " · 含不适配";
+        if (tab >= 3) {
+            Stats st = Stats.get(this);
+            line = (tab == 4 ? "本周下载榜" : "总下载榜") + " · 按下载次数排序"
+                    + (st.loaded && st.updated.length() >= 16
+                    ? " · 统计于 " + st.updated.substring(5, 16).replace('T', ' ') : "");
+        }
         footer.setText(line);
         updateSelf();
     }
@@ -498,9 +523,18 @@ public class MainActivity extends Activity {
         name.setSingleLine(true);
         name.setEllipsize(android.text.TextUtils.TruncateAt.END);
         tw.addView(name);
-        String meta = "v" + a.main.versionName + " · " + Ui.sizeText(a.main.size);
-        if (!ok) meta += " · " + Compat.reason(a);
-        else if (a.tagline != null && a.tagline.length() > 0) meta += " · " + a.tagline;
+        String meta;
+        if (tab >= 3) {
+            Stats st = Stats.get(MainActivity.this);
+            int tot = st.total(MainActivity.this, a.id);
+            int wk = st.week(MainActivity.this, a.id);
+            meta = "下载 " + tot + " 次 · 本周 " + wk + " 次 · v" + a.main.versionName;
+            if (!ok) meta += " · " + Compat.reason(a);
+        } else {
+            meta = "v" + a.main.versionName + " · " + Ui.sizeText(a.main.size);
+            if (!ok) meta += " · " + Compat.reason(a);
+            else if (a.tagline != null && a.tagline.length() > 0) meta += " · " + a.tagline;
+        }
         TextView mt = Ui.text(this, meta, 8f, ok ? Ui.DIM : Ui.FAINT, false);
         mt.setSingleLine(true);
         mt.setEllipsize(android.text.TextUtils.TruncateAt.END);
@@ -589,6 +623,43 @@ public class MainActivity extends Activity {
             box.addView(t);
         }
 
+        TextView cap2 = Ui.text(this, "下载统计", 9f, Ui.FAINT, true);
+        cap2.setPadding(Ui.dp(this, 4), Ui.dp(this, 10), 0, Ui.dp(this, 4));
+        box.addView(cap2);
+
+        final Stats stNow = Stats.get(this);
+        TextView stInfo = Ui.text(this, "总下载 " + totalAll(stNow) + " 次 · 收录 " + stNow.map.size()
+                        + " 款\n点一次下载就会记一次，GitHub Actions 每 2 小时汇总一次",
+                8f, Ui.FAINT, false);
+        stInfo.setPadding(Ui.dp(this, 4), 0, Ui.dp(this, 4), Ui.dp(this, 5));
+        box.addView(stInfo);
+
+        final EditText tok = new EditText(this);
+        tok.setHint("GitHub token（可选，用于实时上报）");
+        tok.setText(Stats.token(this));
+        tok.setTextSize(9.5f);
+        tok.setSingleLine(true);
+        tok.setInputType(android.text.InputType.TYPE_CLASS_TEXT
+                | android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD);
+        tok.setPadding(Ui.dp(this, 6), Ui.dp(this, 4), Ui.dp(this, 6), Ui.dp(this, 4));
+        tok.setBackground(Ui.round(this, Ui.withAlpha(0xFFFFFFFF, 0.06f), 8f,
+                Ui.withAlpha(0xFFFFFFFF, 0.16f), 0.6f));
+        box.addView(tok, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+
+        TextView save = Ui.text(this, "保存并立即同步", 10f, Ui.ACCENT2, true);
+        save.setPadding(Ui.dp(this, 4), Ui.dp(this, 6), 0, Ui.dp(this, 4));
+        save.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                StoreIndex.prefs(MainActivity.this).edit()
+                        .putString(Stats.K_TOKEN, tok.getText().toString().trim()).apply();
+                EventLog.flushAsync(MainActivity.this);
+                Tip.show(MainActivity.this, "已保存，正在上报下载记录");
+            }
+        });
+        box.addView(save);
+
         View div = Ui.divider(this);
         LinearLayout.LayoutParams dlp = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, Math.max(1, Ui.dp(this, 0.6f)));
@@ -617,6 +688,12 @@ public class MainActivity extends Activity {
         box.addView(ab);
 
         dlg.show();
+    }
+
+    private static int totalAll(Stats st) {
+        int n = 0;
+        for (Stats.Item it : st.map.values()) n += it.total;
+        return n;
     }
 
     private View toggleRow(String label, boolean on, View.OnClickListener l) {

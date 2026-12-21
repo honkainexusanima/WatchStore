@@ -1,0 +1,35 @@
+# 每 2 小时把 GitHub Release 的下载量与点击事件汇总成 stats.json
+name: stats
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 汇总下载统计
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/update_stats.py
+      - name: 提交
+        run: |
+          git config user.name "watchstore-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add stats.json stats/history.jsonl
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: 自动更新下载统计 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi

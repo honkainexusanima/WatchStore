@@ -21,6 +21,9 @@ public final class Net {
         void onProgress(long got, long total);
     }
 
+    /** 最近一次成功下载实际使用的源，供统计判断走的是 CDN 还是 GitHub。 */
+    public static volatile String lastUrl = "";
+
     public interface Cancel {
         boolean isCancelled();
     }
@@ -103,6 +106,7 @@ public final class Net {
                     String got = sha256(out);
                     if (!got.equalsIgnoreCase(f.sha256)) throw new IOException("SHA-256 校验失败");
                 }
+                lastUrl = url;
                 return out;
             } catch (Exception e) {
                 last = e;
