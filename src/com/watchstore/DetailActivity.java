@@ -599,6 +599,28 @@ public class DetailActivity extends Activity {
 
     private static String sdkName(int sdk) {
         switch (sdk) {
+            case 7:
+                return "2.1";
+            case 8:
+                return "2.2";
+            case 9:
+            case 10:
+                return "2.3";
+            case 11:
+                return "3.0";
+            case 12:
+                return "3.1";
+            case 13:
+                return "3.2";
+            case 14:
+            case 15:
+                return "4.0";
+            case 16:
+                return "4.1";
+            case 17:
+                return "4.2";
+            case 18:
+                return "4.3";
             case 19:
                 return "4.4";
             case 21:
@@ -623,8 +645,14 @@ public class DetailActivity extends Activity {
                 return "11";
             case 31:
                 return "12";
+            case 32:
+                return "12L";
             case 33:
                 return "13";
+            case 34:
+                return "14";
+            case 35:
+                return "15";
             default:
                 return String.valueOf(sdk);
         }

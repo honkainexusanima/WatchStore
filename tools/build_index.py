@@ -394,6 +394,17 @@ def main():
         elif cfg["id"] in old:
             merged.append(old[cfg["id"]])
 
+    # 第三方原件分发的应用（无仓库 / 单版本）从 tools/external_apps.json 追加
+    ext_path = os.path.join(ROOT, "tools", "external_apps.json")
+    if os.path.isfile(ext_path):
+        try:
+            have = set(a["id"] for a in merged)
+            for a in json.load(open(ext_path, encoding="utf-8")):
+                if a.get("id") not in have:
+                    merged.append(a)
+        except Exception as e:
+            log("!! external_apps.json 读取失败: %s" % e)
+
     index = {
         "schema": 1,
         "name": "腕表商店",
