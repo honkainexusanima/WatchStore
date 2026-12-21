@@ -148,7 +148,7 @@ public final class IconLoader {
         Paint tp = new Paint(Paint.ANTI_ALIAS_FLAG);
         tp.setColor(0xFFF6F8FF);
         tp.setTextAlign(Paint.Align.CENTER);
-        tp.setTextSize(size * 0.5f);
+        tp.setTextSize(size * 0.42f);
         tp.setFakeBoldText(true);
         String ch = name == null || name.length() == 0 ? "A" : name.substring(0, 1);
         Paint.FontMetrics fm = tp.getFontMetrics();

@@ -35,7 +35,7 @@ public class SettingsActivity extends Activity {
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
-        Ui.applyTheme(this);
+        Ui.applyUi(this);
         setContentView(build());
         refreshStorage();
     }
@@ -113,7 +113,7 @@ public class SettingsActivity extends Activity {
                 @Override
                 public void onClick(View v) {
                     Prefs.setTheme(SettingsActivity.this, t);
-                    Ui.applyTheme(SettingsActivity.this);
+                    Ui.applyUi(SettingsActivity.this);
                     setContentView(build());
                     refreshStorage();
                 }
@@ -121,6 +121,20 @@ public class SettingsActivity extends Activity {
             row.addView(wrap);
         }
         card.addView(row);
+
+        card.addView(title("界面大小"));
+        card.addView(choiceRow(Ui.SCALE_NAMES, Ui.scaleIndex(this), new Pick() {
+            @Override
+            public void onPick(int i) {
+                Prefs.setScale(SettingsActivity.this, i);
+                Ui.applyUi(SettingsActivity.this);
+                setContentView(build());
+                refreshStorage();
+            }
+        }));
+        TextView scaleHint = Ui.text(this, "手表小屏建议「大」或「特大」，一屏看得清、点得中", 7.5f, Ui.FAINT, false);
+        scaleHint.setPadding(0, 0, 0, Ui.dp(this, 2));
+        card.addView(scaleHint);
     }
 
     // ---------- 列表 ----------
@@ -291,7 +305,7 @@ public class SettingsActivity extends Activity {
         final EditText tok = new EditText(this);
         tok.setHint("GitHub token（可选）");
         tok.setText(Stats.token(this));
-        tok.setTextSize(9f);
+        tok.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 9f * Ui.SCALE);
         tok.setSingleLine(true);
         tok.setHintTextColor(Ui.FAINT);
         tok.setTextColor(Ui.TEXT);
@@ -424,7 +438,7 @@ public class SettingsActivity extends Activity {
                             public void onClick(DialogInterface d, int w) {
                                 Prefs.reset(SettingsActivity.this);
                                 UpdateJobService.schedule(SettingsActivity.this);
-                                Ui.applyTheme(SettingsActivity.this);
+                                Ui.applyUi(SettingsActivity.this);
                                 setContentView(build());
                                 refreshStorage();
                                 Tip.show(SettingsActivity.this, "已恢复默认设置");
@@ -512,6 +526,8 @@ public class SettingsActivity extends Activity {
     }
 
     private View choiceRow(String[] names, int selected, final Pick pick) {
+        android.widget.HorizontalScrollView hs = new android.widget.HorizontalScrollView(this);
+        hs.setHorizontalScrollBarEnabled(false);
         LinearLayout row = Ui.row(this);
         row.setPadding(0, 0, 0, Ui.dp(this, 2));
         for (int i = 0; i < names.length; i++) {
@@ -534,7 +550,10 @@ public class SettingsActivity extends Activity {
             });
             row.addView(t, lp);
         }
-        return row;
+        hs.addView(row, new android.widget.HorizontalScrollView.LayoutParams(
+                android.widget.HorizontalScrollView.LayoutParams.WRAP_CONTENT,
+                android.widget.HorizontalScrollView.LayoutParams.WRAP_CONTENT));
+        return hs;
     }
 
     private View toggle(String label, String hint, boolean on, final Pick pick) {

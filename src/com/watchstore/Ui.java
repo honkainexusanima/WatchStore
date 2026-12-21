@@ -32,6 +32,32 @@ public final class Ui {
     public static final int[] THEME_ACCENT = {0xFF7C6BFF, 0xFF3B82F6, 0xFF10B981, 0xFFF97316, 0xFFEC4899};
     public static final int[] THEME_ACCENT2 = {0xFF37D6FF, 0xFF38BDF8, 0xFF34D399, 0xFFFBBF24, 0xFFF472B6};
 
+    /** 界面缩放：手表屏普遍只有 240×320，默认就放大一档，设置里可再调。 */
+    public static float SCALE = 1f;
+    public static final String[] SCALE_NAMES = {"紧凑", "标准", "大", "特大"};
+    public static final float[] SCALE_VALUES = {0.9f, 1f, 1.18f, 1.36f};
+
+    /** 建界面之前调用：主题色 + 缩放一起生效。 */
+    public static void applyUi(Context c) {
+        applyTheme(c);
+        int pref = Prefs.scale(c);
+        int idx = pref;
+        if (idx < 0) {
+            // 自动：小屏手表默认「大」，手机/平板用标准
+            boolean small = c.getResources().getConfiguration().smallestScreenWidthDp <= 240;
+            idx = small ? 2 : 1;
+        }
+        if (idx < 0 || idx >= SCALE_VALUES.length) idx = 1;
+        SCALE = SCALE_VALUES[idx];
+    }
+
+    /** 当前实际生效的缩放档位（0..3），供设置页高亮。 */
+    public static int scaleIndex(Context c) {
+        int pref = Prefs.scale(c);
+        if (pref >= 0 && pref < SCALE_VALUES.length) return pref;
+        return c.getResources().getConfiguration().smallestScreenWidthDp <= 240 ? 2 : 1;
+    }
+
     /** 按设置应用主题色，Activity 建界面之前调用。 */
     public static void applyTheme(Context c) {
         int t = Prefs.theme(c);
@@ -47,7 +73,7 @@ public final class Ui {
     }
 
     public static int dp(Context c, float v) {
-        return (int) (v * c.getResources().getDisplayMetrics().density + 0.5f);
+        return (int) (v * c.getResources().getDisplayMetrics().density * SCALE + 0.5f);
     }
 
     public static GradientDrawable round(Context c, int color, float radiusDp) {
@@ -74,7 +100,7 @@ public final class Ui {
     public static TextView text(Context c, CharSequence s, float sizeSp, int color, boolean bold) {
         TextView t = new TextView(c);
         t.setText(s);
-        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sizeSp);
+        t.setTextSize(TypedValue.COMPLEX_UNIT_SP, sizeSp * SCALE);
         t.setTextColor(color);
         t.setIncludeFontPadding(false);
         t.setTypeface(Typeface.create(bold ? "sans-serif-medium" : "sans-serif", Typeface.NORMAL));

@@ -67,7 +67,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
-        Ui.applyTheme(this);
+        Ui.applyUi(this);
         tab = Prefs.startTab(this);
         setContentView(buildUi());
         prefSig = Prefs.signature(this);
@@ -164,7 +164,7 @@ public class MainActivity extends Activity {
         search.setHint("搜索应用 / 包名 / 分类");
         search.setHintTextColor(Ui.FAINT);
         search.setTextColor(Ui.TEXT);
-        search.setTextSize(TypedValue.COMPLEX_UNIT_SP, 9.5f);
+        search.setTextSize(TypedValue.COMPLEX_UNIT_SP, 9.5f * Ui.SCALE);
         search.setBackgroundColor(0x00000000);
         search.setInputType(InputType.TYPE_CLASS_TEXT);
         search.setImeOptions(EditorInfo.IME_ACTION_SEARCH);

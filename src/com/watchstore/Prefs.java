@@ -20,6 +20,8 @@ public final class Prefs {
     /** 自动检查更新的间隔（小时），0 表示关闭 */
     public static final String K_INTERVAL = "check_hours";
     public static final String K_WIFI_ONLY = "wifi_only";
+    /** 界面缩放：-1 自动 / 0 紧凑 / 1 标准 / 2 大 / 3 特大 */
+    public static final String K_SCALE = "ui_scale";
 
     private Prefs() {
     }
@@ -34,6 +36,14 @@ public final class Prefs {
 
     public static void setTheme(Context c, int v) {
         sp(c).edit().putInt(K_THEME, v).apply();
+    }
+
+    public static int scale(Context c) {
+        return sp(c).getInt(K_SCALE, -1);
+    }
+
+    public static void setScale(Context c, int v) {
+        sp(c).edit().putInt(K_SCALE, v).apply();
     }
 
     public static boolean compact(Context c) {
@@ -105,12 +115,12 @@ public final class Prefs {
         String token = Stats.token(c);
         sp(c).edit().clear().apply();
         sp(c).edit().putString(Stats.K_TOKEN, token).apply();
-        Ui.applyTheme(c);
+        Ui.applyUi(c);
     }
 
     /** 与界面结构相关的设置指纹，变了就重建界面。 */
     public static String signature(Context c) {
-        return theme(c) + "/" + compact(c) + "/" + sort(c) + "/" + hideInstalled(c) + "/"
+        return theme(c) + "/" + scale(c) + "/" + compact(c) + "/" + sort(c) + "/" + hideInstalled(c) + "/"
                 + hideIncompat(c) + "/" + showDownloads(c);
     }
 }

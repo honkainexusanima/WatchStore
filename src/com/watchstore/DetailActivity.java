@@ -42,7 +42,7 @@ public class DetailActivity extends Activity {
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
-        Ui.applyTheme(this);
+        Ui.applyUi(this);
         appId = getIntent() == null ? null : getIntent().getStringExtra("id");
 
         root = new FrameLayout(this);
