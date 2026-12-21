@@ -402,7 +402,7 @@ public class MainActivity extends Activity {
         });
         box.addView(clear);
 
-        String about = "腕表商店 v1.2.0\n索引仓库 honkainexusanima/WatchStore\n下载源：" + StoreIndex.NAME_CDN + " / " + StoreIndex.NAME_GITHUB;
+        String about = "腕表商店 v1.2.1\n索引仓库 honkainexusanima/WatchStore\n下载源：" + StoreIndex.NAME_CDN + " / " + StoreIndex.NAME_GITHUB;
         TextView ab = Ui.text(this, about, 8.5f, Ui.FAINT, false);
         ab.setPadding(Ui.dp(this, 4), Ui.dp(this, 10), Ui.dp(this, 4), Ui.dp(this, 2));
         ab.setLineSpacing(Ui.dp(this, 1), 1.2f);
