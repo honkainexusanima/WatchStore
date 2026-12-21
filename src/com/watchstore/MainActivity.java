@@ -39,7 +39,7 @@ import java.util.concurrent.Executors;
 
 public class MainActivity extends Activity {
 
-    public static final String K_HIDE_INCOMPAT = "hide_incompat";
+    public static final String K_HIDE_INCOMPAT = Prefs.K_HIDE_INCOMPAT;
 
     private final Handler ui = new Handler(Looper.getMainLooper());
     private final ExecutorService pool = Executors.newSingleThreadExecutor();
@@ -62,11 +62,15 @@ public class MainActivity extends Activity {
     private String chipSig = "";
     private final List<TextView> chips = new ArrayList<>();
     private boolean loading = false;
+    private String prefSig = "";
 
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
+        Ui.applyTheme(this);
+        tab = Prefs.startTab(this);
         setContentView(buildUi());
+        prefSig = Prefs.signature(this);
         handleIntent(getIntent());
         Notifier.ensureChannel(this);
         Notifier.askPermission(this);
@@ -83,7 +87,7 @@ public class MainActivity extends Activity {
 
     private void handleIntent(Intent i) {
         if (i != null && i.getIntExtra("filter", -1) >= 0) {
-            tab = Math.min(2, i.getIntExtra("filter", 0));
+            tab = Math.max(0, Math.min(4, i.getIntExtra("filter", 0)));
             cat = "";
             if (index != null) render();
         }
@@ -92,6 +96,10 @@ public class MainActivity extends Activity {
     @Override
     protected void onResume() {
         super.onResume();
+        if (!Prefs.signature(this).equals(prefSig)) {
+            recreate();
+            return;
+        }
         if (index != null) render();
     }
 
@@ -235,7 +243,7 @@ public class MainActivity extends Activity {
         settings.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                showSettings();
+                startActivity(new Intent(MainActivity.this, SettingsActivity.class));
             }
         });
         bottom.addView(settings);
@@ -381,7 +389,7 @@ public class MainActivity extends Activity {
     }
 
     private boolean hideIncompat() {
-        return StoreIndex.prefs(this).getBoolean(K_HIDE_INCOMPAT, true);
+        return Prefs.hideIncompat(this);
     }
 
     private void render() {
@@ -405,11 +413,13 @@ public class MainActivity extends Activity {
         listBox.removeAllViews();
         String q = query.toLowerCase(Locale.US);
         boolean hide = hideIncompat();
+        boolean hideInstalled = Prefs.hideInstalled(this);
         List<StoreIndex.AppItem> list = new ArrayList<>();
         for (StoreIndex.AppItem a : index.apps) {
             int st = Pkg.state(this, a.pkg, a.main.versionCode);
             if (tab == 1 && st != Pkg.UPDATE) continue;
             if (tab == 2 && st == Pkg.NONE) continue;
+            if (hideInstalled && st != Pkg.NONE && tab != 2) continue;
             if (cat.length() > 0) {
                 String c = a.category == null ? "" : a.category;
                 if (!cat.equals(c)) continue;
@@ -422,10 +432,21 @@ public class MainActivity extends Activity {
             @Override
             public int compare(StoreIndex.AppItem a, StoreIndex.AppItem b) {
                 if (query.length() > 0) return a.name.compareToIgnoreCase(b.name);
-                if (tab >= 3) {
+                int mode = Prefs.sort(MainActivity.this);
+                if (tab < 3 && mode == 1) return a.name.compareToIgnoreCase(b.name);
+                if (tab < 3 && mode == 2) {
+                    int c = b.updated.compareTo(a.updated);
+                    return c != 0 ? c : a.name.compareToIgnoreCase(b.name);
+                }
+                if (tab < 3 && mode == 3) {
+                    long c = (b.main.size) - (a.main.size);
+                    return c != 0 ? (c > 0 ? 1 : -1) : a.name.compareToIgnoreCase(b.name);
+                }
+                if (tab >= 3 || (tab < 3 && mode == 4)) {
                     Stats st = Stats.get(MainActivity.this);
-                    int ca = tab == 4 ? st.week(MainActivity.this, a.id) : st.total(MainActivity.this, a.id);
-                    int cb = tab == 4 ? st.week(MainActivity.this, b.id) : st.total(MainActivity.this, b.id);
+                    boolean weekly = tab == 4;
+                    int ca = weekly ? st.week(MainActivity.this, a.id) : st.total(MainActivity.this, a.id);
+                    int cb = weekly ? st.week(MainActivity.this, b.id) : st.total(MainActivity.this, b.id);
                     if (ca != cb) return cb - ca;
                     return a.name.compareToIgnoreCase(b.name);
                 }
@@ -491,6 +512,7 @@ public class MainActivity extends Activity {
     }
 
     private View makeRow(final StoreIndex.AppItem a) {
+        boolean compact = Prefs.compact(this);
         int state = Pkg.state(this, a.pkg, a.main.versionCode);
         boolean ok = Compat.ok(a);
 
@@ -500,7 +522,7 @@ public class MainActivity extends Activity {
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
         rlp.bottomMargin = Ui.dp(this, 6);
         row.setLayoutParams(rlp);
-        row.setPadding(Ui.dp(this, 8), Ui.dp(this, 6), Ui.dp(this, 8), Ui.dp(this, 6));
+        row.setPadding(Ui.dp(this, 8), Ui.dp(this, compact ? 3 : 6), Ui.dp(this, 8), Ui.dp(this, compact ? 3 : 6));
         row.setClickable(true);
         row.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -511,10 +533,11 @@ public class MainActivity extends Activity {
             }
         });
 
+        int iconDp = compact ? 26 : 36;
         ImageView icon = new ImageView(this);
-        LinearLayout.LayoutParams ilp = new LinearLayout.LayoutParams(Ui.dp(this, 36), Ui.dp(this, 36));
+        LinearLayout.LayoutParams ilp = new LinearLayout.LayoutParams(Ui.dp(this, iconDp), Ui.dp(this, iconDp));
         row.addView(icon, ilp);
-        IconLoader.load(icon, a.icon, a.name, Ui.dp(this, 36));
+        IconLoader.load(icon, a.icon, a.name, Ui.dp(this, iconDp));
 
         LinearLayout tw = Ui.column(this);
         LinearLayout.LayoutParams tlp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
@@ -523,8 +546,11 @@ public class MainActivity extends Activity {
         name.setSingleLine(true);
         name.setEllipsize(android.text.TextUtils.TruncateAt.END);
         tw.addView(name);
-        String meta;
-        if (tab >= 3) {
+        TextView mt = null;
+        String meta = "";
+        if (compact) {
+            meta = null;
+        } else if (tab >= 3) {
             Stats st = Stats.get(MainActivity.this);
             int tot = st.total(MainActivity.this, a.id);
             int wk = st.week(MainActivity.this, a.id);
@@ -534,14 +560,20 @@ public class MainActivity extends Activity {
             meta = "v" + a.main.versionName + " · " + Ui.sizeText(a.main.size);
             if (!ok) meta += " · " + Compat.reason(a);
             else if (a.tagline != null && a.tagline.length() > 0) meta += " · " + a.tagline;
+            else if (Prefs.showDownloads(this)) {
+                int dl = Stats.get(this).total(this, a.id);
+                if (dl > 0) meta += " · 下载 " + dl;
+            }
         }
-        TextView mt = Ui.text(this, meta, 8f, ok ? Ui.DIM : Ui.FAINT, false);
-        mt.setSingleLine(true);
-        mt.setEllipsize(android.text.TextUtils.TruncateAt.END);
-        LinearLayout.LayoutParams mlp = new LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
-        mlp.topMargin = Ui.dp(this, 2);
-        tw.addView(mt, mlp);
+        if (meta != null) {
+            mt = Ui.text(this, meta, 8f, ok ? Ui.DIM : Ui.FAINT, false);
+            mt.setSingleLine(true);
+            mt.setEllipsize(android.text.TextUtils.TruncateAt.END);
+            LinearLayout.LayoutParams mlp = new LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+            mlp.topMargin = Ui.dp(this, 2);
+            tw.addView(mt, mlp);
+        }
         row.addView(tw, tlp);
 
         TextView badge = makeBadge(state, ok);
@@ -557,159 +589,6 @@ public class MainActivity extends Activity {
         if (state == Pkg.UPDATE) return Ui.pill(this, "更新", Ui.WARN);
         if (state == Pkg.INSTALLED) return Ui.pill(this, "已装", Ui.OK);
         return Ui.pill(this, "安装", Ui.ACCENT2);
-    }
-
-    private void showSettings() {
-        final LinearLayout box = Ui.column(this);
-        box.setPadding(Ui.dp(this, 6), Ui.dp(this, 2), Ui.dp(this, 6), 0);
-
-        final AlertDialog dlg = new AlertDialog.Builder(this)
-                .setTitle("设置")
-                .setView(box)
-                .setPositiveButton("关闭", null)
-                .create();
-
-        TextView dev = Ui.text(this, "本机 " + Compat.deviceLine(this) + "\n按机型自动过滤装不上的版本",
-                8.5f, Ui.FAINT, false);
-        dev.setPadding(Ui.dp(this, 4), Ui.dp(this, 2), Ui.dp(this, 4), Ui.dp(this, 6));
-        dev.setLineSpacing(Ui.dp(this, 1), 1.15f);
-        box.addView(dev);
-
-        box.addView(toggleRow("隐藏不适配的应用", hideIncompat(), new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                boolean now = hideIncompat();
-                StoreIndex.prefs(MainActivity.this).edit().putBoolean(K_HIDE_INCOMPAT, !now).apply();
-                dlg.dismiss();
-                render();
-            }
-        }));
-
-        box.addView(toggleRow("有更新时发系统通知", Notifier.enabled(this), new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                boolean on = !Notifier.enabled(MainActivity.this);
-                StoreIndex.prefs(MainActivity.this).edit().putBoolean(Notifier.K_NOTIFY_ON, on).apply();
-                if (on) {
-                    Notifier.askPermission(MainActivity.this);
-                    UpdateJobService.schedule(MainActivity.this);
-                }
-                dlg.dismiss();
-                Tip.show(MainActivity.this, on ? "已开启更新提醒" : "已关闭更新提醒");
-            }
-        }));
-
-        TextView cap = Ui.text(this, "索引源", 9f, Ui.FAINT, true);
-        cap.setPadding(Ui.dp(this, 4), Ui.dp(this, 8), 0, Ui.dp(this, 4));
-        box.addView(cap);
-
-        final int mode = StoreIndex.prefs(this).getInt(StoreIndex.K_SOURCE, 0);
-        String[] names = {"自动（" + StoreIndex.NAME_CDN + " → " + StoreIndex.NAME_GITHUB + "）",
-                StoreIndex.NAME_CDN + " 优先", StoreIndex.NAME_GITHUB + " 优先"};
-        for (int i = 0; i < names.length; i++) {
-            final int m = i;
-            boolean sel = m == mode;
-            TextView t = Ui.text(this, (sel ? "●  " : "○  ") + names[i], 10f, sel ? Ui.ACCENT2 : Ui.TEXT, sel);
-            t.setPadding(Ui.dp(this, 4), Ui.dp(this, 6), Ui.dp(this, 4), Ui.dp(this, 6));
-            t.setBackground(Ui.round(this, sel ? Ui.withAlpha(Ui.ACCENT2, 0.10f) : 0x00000000, 9f));
-            t.setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View v) {
-                    StoreIndex.prefs(MainActivity.this).edit().putInt(StoreIndex.K_SOURCE, m).apply();
-                    dlg.dismiss();
-                    load(true);
-                }
-            });
-            box.addView(t);
-        }
-
-        TextView cap2 = Ui.text(this, "下载统计", 9f, Ui.FAINT, true);
-        cap2.setPadding(Ui.dp(this, 4), Ui.dp(this, 10), 0, Ui.dp(this, 4));
-        box.addView(cap2);
-
-        final Stats stNow = Stats.get(this);
-        TextView stInfo = Ui.text(this, "总下载 " + totalAll(stNow) + " 次 · 收录 " + stNow.map.size()
-                        + " 款\n点一次下载就会记一次，GitHub Actions 每 2 小时汇总一次",
-                8f, Ui.FAINT, false);
-        stInfo.setPadding(Ui.dp(this, 4), 0, Ui.dp(this, 4), Ui.dp(this, 5));
-        box.addView(stInfo);
-
-        final EditText tok = new EditText(this);
-        tok.setHint("GitHub token（可选，用于实时上报）");
-        tok.setText(Stats.token(this));
-        tok.setTextSize(9.5f);
-        tok.setSingleLine(true);
-        tok.setInputType(android.text.InputType.TYPE_CLASS_TEXT
-                | android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD);
-        tok.setPadding(Ui.dp(this, 6), Ui.dp(this, 4), Ui.dp(this, 6), Ui.dp(this, 4));
-        tok.setBackground(Ui.round(this, Ui.withAlpha(0xFFFFFFFF, 0.06f), 8f,
-                Ui.withAlpha(0xFFFFFFFF, 0.16f), 0.6f));
-        box.addView(tok, new LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
-
-        TextView save = Ui.text(this, "保存并立即同步", 10f, Ui.ACCENT2, true);
-        save.setPadding(Ui.dp(this, 4), Ui.dp(this, 6), 0, Ui.dp(this, 4));
-        save.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                StoreIndex.prefs(MainActivity.this).edit()
-                        .putString(Stats.K_TOKEN, tok.getText().toString().trim()).apply();
-                EventLog.flushAsync(MainActivity.this);
-                Tip.show(MainActivity.this, "已保存，正在上报下载记录");
-            }
-        });
-        box.addView(save);
-
-        View div = Ui.divider(this);
-        LinearLayout.LayoutParams dlp = new LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.MATCH_PARENT, Math.max(1, Ui.dp(this, 0.6f)));
-        dlp.topMargin = Ui.dp(this, 6);
-        dlp.bottomMargin = Ui.dp(this, 6);
-        box.addView(div, dlp);
-
-        TextView clear = Ui.text(this, "清理缓存（" + Ui.sizeText(cacheSize()) + "）", 10f, Ui.TEXT, false);
-        clear.setPadding(Ui.dp(this, 4), Ui.dp(this, 6), Ui.dp(this, 4), Ui.dp(this, 6));
-        clear.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                clearCache();
-                dlg.dismiss();
-                Tip.show(MainActivity.this, "缓存已清理");
-            }
-        });
-        box.addView(clear);
-
-        String about = "腕表商店 v" + myVersionName() + "\n索引仓库 honkainexusanima/WatchStore\n下载源："
-                + StoreIndex.NAME_CDN + " / " + StoreIndex.NAME_GITHUB
-                + "\n通知：" + (Notifier.canPost(this) ? "已授权" : "未授权");
-        TextView ab = Ui.text(this, about, 8f, Ui.FAINT, false);
-        ab.setPadding(Ui.dp(this, 4), Ui.dp(this, 8), Ui.dp(this, 4), Ui.dp(this, 2));
-        ab.setLineSpacing(Ui.dp(this, 1), 1.2f);
-        box.addView(ab);
-
-        dlg.show();
-    }
-
-    private static int totalAll(Stats st) {
-        int n = 0;
-        for (Stats.Item it : st.map.values()) n += it.total;
-        return n;
-    }
-
-    private View toggleRow(String label, boolean on, View.OnClickListener l) {
-        LinearLayout row = Ui.row(this);
-        row.setPadding(Ui.dp(this, 4), Ui.dp(this, 6), Ui.dp(this, 4), Ui.dp(this, 6));
-        row.setClickable(true);
-        row.setOnClickListener(l);
-        TextView t = Ui.text(this, label, 10f, Ui.TEXT, false);
-        row.addView(t, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
-        TextView sw = Ui.text(this, on ? "开" : "关", 9f, on ? Ui.ACCENT2 : Ui.FAINT, true);
-        sw.setPadding(Ui.dp(this, 7), Ui.dp(this, 1), Ui.dp(this, 7), Ui.dp(this, 1));
-        sw.setGravity(Gravity.CENTER);
-        sw.setBackground(Ui.round(this, Ui.withAlpha(on ? Ui.ACCENT2 : 0xFFFFFFFF, 0.14f), 20f,
-                Ui.withAlpha(on ? Ui.ACCENT2 : 0xFFFFFFFF, 0.3f), 0.6f));
-        row.addView(sw);
-        return row;
     }
 
     private int myVersionCode() {

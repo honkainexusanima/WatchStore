@@ -1,6 +1,8 @@
 package com.watchstore;
 
 import android.content.Context;
+import android.net.ConnectivityManager;
+import android.net.NetworkInfo;
 
 import java.io.ByteArrayOutputStream;
 import java.io.File;
@@ -29,6 +31,25 @@ public final class Net {
     }
 
     private Net() {
+    }
+
+    public static boolean isOnline(Context c) {
+        NetworkInfo ni = info(c);
+        return ni != null && ni.isConnected();
+    }
+
+    public static boolean isWifi(Context c) {
+        NetworkInfo ni = info(c);
+        return ni != null && ni.isConnected() && ni.getType() == ConnectivityManager.TYPE_WIFI;
+    }
+
+    private static NetworkInfo info(Context c) {
+        try {
+            ConnectivityManager cm = (ConnectivityManager) c.getSystemService(Context.CONNECTIVITY_SERVICE);
+            return cm == null ? null : cm.getActiveNetworkInfo();
+        } catch (Exception e) {
+            return null;
+        }
     }
 
     public static byte[] bytes(String url, int readTimeoutMs) throws IOException {
@@ -80,6 +101,9 @@ public final class Net {
 
     /** 依次尝试候选源，任一成功即返回已下载并校验过的文件。 */
     public static File download(Context ctx, StoreIndex.ApkFile f, Progress p, Cancel cancel) throws Exception {
+        if (Prefs.wifiOnly(ctx) && !isWifi(ctx)) {
+            throw new IOException("已开启仅 Wi-Fi 下载，当前不是 Wi-Fi 网络");
+        }
         File dir = new File(ctx.getCacheDir(), "apk");
         if (!dir.exists() && !dir.mkdirs()) throw new IOException("无法创建缓存目录");
         String base = f.pkg != null && f.pkg.length() > 0 ? f.pkg : "app";

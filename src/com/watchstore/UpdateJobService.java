@@ -11,14 +11,19 @@ import android.content.Context;
 public class UpdateJobService extends JobService {
 
     public static final int JOB_ID = 1001;
-    private static final long PERIOD = 6L * 3600 * 1000;
 
+    /** 按设置里的间隔（小时）重排周期任务；0 表示关闭。 */
     public static void schedule(Context c) {
         try {
             JobScheduler js = (JobScheduler) c.getSystemService(Context.JOB_SCHEDULER_SERVICE);
             if (js == null) return;
+            int hours = Prefs.intervalHours(c);
+            if (hours <= 0 || !Notifier.enabled(c)) {
+                js.cancel(JOB_ID);
+                return;
+            }
             JobInfo.Builder b = new JobInfo.Builder(JOB_ID, new ComponentName(c, UpdateJobService.class));
-            b.setPeriodic(PERIOD);
+            b.setPeriodic(hours * 3600L * 1000L);
             b.setRequiredNetworkType(JobInfo.NETWORK_TYPE_ANY);
             b.setPersisted(true);
             js.schedule(b.build());

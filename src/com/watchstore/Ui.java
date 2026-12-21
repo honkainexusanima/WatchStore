@@ -23,8 +23,22 @@ public final class Ui {
     public static final int TEXT = 0xFFF3F6FB;
     public static final int DIM = 0xFF9AA5B6;
     public static final int FAINT = 0xFF66707F;
-    public static final int ACCENT = 0xFF7C6BFF;
-    public static final int ACCENT2 = 0xFF37D6FF;
+    /** 强调色：跟随设置里的主题，运行时可变。 */
+    public static int ACCENT = 0xFF7C6BFF;
+    public static int ACCENT2 = 0xFF37D6FF;
+
+    /** 主题名与配色（下标即设置里的主题序号）。 */
+    public static final String[] THEME_NAMES = {"紫青", "海蓝", "薄荷", "日落", "玫瑰"};
+    public static final int[] THEME_ACCENT = {0xFF7C6BFF, 0xFF3B82F6, 0xFF10B981, 0xFFF97316, 0xFFEC4899};
+    public static final int[] THEME_ACCENT2 = {0xFF37D6FF, 0xFF38BDF8, 0xFF34D399, 0xFFFBBF24, 0xFFF472B6};
+
+    /** 按设置应用主题色，Activity 建界面之前调用。 */
+    public static void applyTheme(Context c) {
+        int t = Prefs.theme(c);
+        if (t < 0 || t >= THEME_ACCENT.length) t = 0;
+        ACCENT = THEME_ACCENT[t];
+        ACCENT2 = THEME_ACCENT2[t];
+    }
     public static final int OK = 0xFF3FD69B;
     public static final int WARN = 0xFFFFB454;
     public static final int DANGER = 0xFFFF6B6B;
