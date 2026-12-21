@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21T19:15:41+08:00",
+ "updated": "2026-12-21T20:06:22+08:00",
  "weekWindowDays": 7,
  "apps": {
   "clockcalendar": {
@@ -46,6 +46,90 @@
    "last": ""
   },
   "landrop": {
+   "total": 0,
+   "week": 0,
+   "gh": 0,
+   "ev": 0,
+   "last": ""
+  },
+  "watchoffice": {
+   "total": 0,
+   "week": 0,
+   "gh": 0,
+   "ev": 0,
+   "last": ""
+  },
+  "wristoffice": {
+   "total": 0,
+   "week": 0,
+   "gh": 0,
+   "ev": 0,
+   "last": ""
+  },
+  "wsproxy": {
+   "total": 0,
+   "week": 0,
+   "gh": 0,
+   "ev": 0,
+   "last": ""
+  },
+  "physicslab": {
+   "total": 0,
+   "week": 0,
+   "gh": 0,
+   "ev": 0,
+   "last": ""
+  },
+  "lighttube": {
+   "total": 0,
+   "week": 0,
+   "gh": 0,
+   "ev": 0,
+   "last": ""
+  },
+  "watchdict": {
+   "total": 0,
+   "week": 0,
+   "gh": 0,
+   "ev": 0,
+   "last": ""
+  },
+  "yunpan": {
+   "total": 0,
+   "week": 0,
+   "gh": 0,
+   "ev": 0,
+   "last": ""
+  },
+  "bilitask": {
+   "total": 0,
+   "week": 0,
+   "gh": 0,
+   "ev": 0,
+   "last": ""
+  },
+  "fishing": {
+   "total": 0,
+   "week": 0,
+   "gh": 0,
+   "ev": 0,
+   "last": ""
+  },
+  "vidcompress": {
+   "total": 0,
+   "week": 0,
+   "gh": 0,
+   "ev": 0,
+   "last": ""
+  },
+  "liteplayer": {
+   "total": 0,
+   "week": 0,
+   "gh": 0,
+   "ev": 0,
+   "last": ""
+  },
+  "fileworkshop": {
    "total": 0,
    "week": 0,
    "gh": 0,
@@ -193,9 +277,9 @@
    "last": ""
   },
   "bin-mt-plus": {
-   "total": 3,
-   "week": 3,
-   "gh": 3,
+   "total": 5,
+   "week": 5,
+   "gh": 5,
    "ev": 0,
    "last": ""
   },
@@ -277,9 +361,9 @@
    "last": ""
   },
   "mark-via": {
-   "total": 7,
-   "week": 7,
-   "gh": 7,
+   "total": 9,
+   "week": 9,
+   "gh": 9,
    "ev": 0,
    "last": ""
   },
@@ -305,9 +389,9 @@
    "last": ""
   },
   "ru-zdevs-zarchiver": {
-   "total": 3,
-   "week": 3,
-   "gh": 3,
+   "total": 5,
+   "week": 5,
+   "gh": 5,
    "ev": 0,
    "last": ""
   },
@@ -480,9 +564,9 @@
    "last": ""
   },
   "com-farplace-qingzhuo": {
-   "total": 3,
-   "week": 3,
-   "gh": 3,
+   "total": 5,
+   "week": 5,
+   "gh": 5,
    "ev": 0,
    "last": ""
   },
@@ -501,9 +585,9 @@
    "last": ""
   },
   "com-baidu-input": {
-   "total": 2,
-   "week": 2,
-   "gh": 2,
+   "total": 4,
+   "week": 4,
+   "gh": 4,
    "ev": 0,
    "last": ""
   },
@@ -648,9 +732,9 @@
    "last": ""
   },
   "com-wandoujia-phoenix2": {
-   "total": 2,
-   "week": 2,
-   "gh": 2,
+   "total": 4,
+   "week": 4,
+   "gh": 4,
    "ev": 0,
    "last": ""
   },
@@ -732,9 +816,9 @@
    "last": ""
   },
   "com.qihoo360.mobilesafe": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
@@ -823,9 +907,9 @@
    "last": ""
   },
   "com.finalwire.aida64": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 4,
+   "week": 4,
+   "gh": 4,
    "ev": 0,
    "last": ""
   },
@@ -1516,9 +1600,9 @@
    "last": ""
   },
   "com.tencent.qqmusic": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
@@ -1705,9 +1789,9 @@
    "last": ""
   },
   "cn.wps.moffice_eng": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
@@ -2020,9 +2104,9 @@
    "last": ""
   },
   "io.github.cctyl.keydroidx.focus": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
@@ -2139,9 +2223,9 @@
    "last": ""
   },
   "sina.mobile.tianqitong": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
@@ -2160,9 +2244,9 @@
    "last": ""
   },
   "com.baidu.haokan": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
@@ -2174,9 +2258,9 @@
    "last": ""
   },
   "cn.opda.a.phonoalbumshoushou": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
@@ -2391,9 +2475,9 @@
    "last": ""
   },
   "com.ss.android.ugc.aweme.lite": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
@@ -2405,9 +2489,9 @@
    "last": ""
   },
   "com.xunmeng.pinduoduo": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
@@ -2902,9 +2986,9 @@
    "last": ""
   },
   "com.rtk.app": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
@@ -2993,9 +3077,9 @@
    "last": ""
   },
   "com.flyersoft.moonreaderp": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
@@ -3133,37 +3217,37 @@
    "last": ""
   },
   "com.android.calculator2": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com.iflytek.inputmethod": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
   "com.iflytek.inputmethod.oem": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com.chuizirili.SS": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com.android.music": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   }
@@ -3171,45 +3255,45 @@
  "top": [
   "mark-via",
   "com-sohu-inputmethod-sogou",
+  "bin-mt-plus",
   "com-bitlingqi-zzzmap",
+  "com-farplace-qingzhuo",
   "org-geogebra-android-calculator-suite",
+  "ru-zdevs-zarchiver",
+  "com-baidu-input",
   "com-google-android-apps-inbox",
   "com-huangxj-reboot",
   "com-microsoft-outlooklite",
+  "com-wandoujia-phoenix2",
+  "com.finalwire.aida64",
   "st-android-android11-android-eleven-wallpapers-theme-launcher",
   "audioeditor-musiceditor-soundeditor-songeditor",
   "bedlam",
-  "bin-mt-plus",
   "bos-consoar-countdown",
   "cn-nubia-calendar-preset",
-  "com-allakore-swapnoroot",
-  "com-apowersoft-mirror",
-  "com-baidu-appsearch",
-  "com-baidu-voicesearch",
-  "com-binary-hyperdroid",
-  "com-bulapps-buttonapppro",
-  "com-cxinventor-file-explorer"
+  "cn.opda.a.phonoalbumshoushou",
+  "cn.wps.moffice_eng"
  ],
  "topWeek": [
   "mark-via",
   "com-sohu-inputmethod-sogou",
+  "bin-mt-plus",
   "com-bitlingqi-zzzmap",
+  "com-farplace-qingzhuo",
   "org-geogebra-android-calculator-suite",
+  "ru-zdevs-zarchiver",
+  "com-baidu-input",
   "com-google-android-apps-inbox",
   "com-huangxj-reboot",
   "com-microsoft-outlooklite",
+  "com-wandoujia-phoenix2",
+  "com.finalwire.aida64",
   "st-android-android11-android-eleven-wallpapers-theme-launcher",
   "audioeditor-musiceditor-soundeditor-songeditor",
   "bedlam",
-  "bin-mt-plus",
   "bos-consoar-countdown",
   "cn-nubia-calendar-preset",
-  "com-allakore-swapnoroot",
-  "com-apowersoft-mirror",
-  "com-baidu-appsearch",
-  "com-baidu-voicesearch",
-  "com-binary-hyperdroid",
-  "com-bulapps-buttonapppro",
-  "com-cxinventor-file-explorer"
+  "cn.opda.a.phonoalbumshoushou",
+  "cn.wps.moffice_eng"
  ]
 }
