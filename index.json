@@ -3,7 +3,7 @@
  "name": "腕表商店",
  "repo": "honkainexusanima/WatchStore",
  "updated": "2026-12-21",
- "rev": "2026122118",
+ "rev": "2026122119",
  "apps": [
   {
    "id": "clockcalendar",
@@ -108,17 +108,28 @@
    "desc": "Android 手表中文输入法：26 键拼音、8.3 万常用词 + 可下载扩展词库、3.4 万生僻字、连续联想、简繁输出，适配 240×320 / 240×240。主题、字体、语言包与 40 组在线词库（古诗 / 时政 / 物理 / 化学 / 游戏等）可在输入法设置里按需下载。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/wanyuime.png",
    "developer": "honkainexusanima · GitHub",
-   "versionCode": 23,
-   "versionName": "1.8.1",
-   "size": 730284,
-   "sha256": "16c9d3d66596bd5b8278289f5f2eb6b1a481df31b115141fc62a47c7051350a0",
+   "versionCode": 26,
+   "versionName": "1.10.1",
+   "size": 734380,
+   "sha256": "e7d37dcd8e714f89724d23fe4781d3266e84ca3d2d7beb466d9ed263bcce8d72",
    "updated": "2026-12-21",
    "minSdk": 21,
-   "notes": "1.8.1 九键键帽补上字母\n· 九键的数字键下面显示 abc/def 之类的字母，不再只有数字。\n· 其余同 1.8.0：五笔、仓颉、手写、语音输入按需下载。",
+   "notes": "升级到 1.10.1。上一版 1.8.1 已进入历史版本，可回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchIME/releases/download/v1.8.1/WanYuIME.apk"
+    "https://github.com/honkainexusanima/WatchIME/releases/download/v1.10.1/WanYuIME.apk"
    ],
    "history": [
+    {
+     "label": "1.8.1",
+     "versionCode": 23,
+     "versionName": "1.8.1",
+     "size": 730284,
+     "sha256": "16c9d3d66596bd5b8278289f5f2eb6b1a481df31b115141fc62a47c7051350a0",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchIME/releases/download/v1.8.1/WanYuIME.apk"
+     ]
+    },
     {
      "label": "1.8.0",
      "versionCode": 22,
@@ -202,30 +213,6 @@
       "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.4/WanYuIME.apk"
      ],
      "notes": "v1.5.4\n\n更新检查取版本号最高的那一份。\n· 三个源（GitHub API / jsDelivr / raw）任一被缓存住，以前会拿着旧的 update.json 就当成结果\n· 现在每份都解析，挑 versionCode 最大的用；有源失败不影响其它源"
-    },
-    {
-     "label": "1.5.3",
-     "versionCode": 15,
-     "versionName": "1.5.3",
-     "size": 955434,
-     "sha256": "7e58c66093a233f2cb7003fe0a417dd2b058bbd8460c988df4a98be5376be0d7",
-     "date": "2026-12-21",
-     "urls": [
-      "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.3/WanYuIME.apk"
-     ],
-     "notes": "v1.5.3\n\n单字候选按常用字频重排。\n· 新增 assets/charrank.txt：3500 个简体常用字按使用频率排一行，用 wordfreq 字频 + opencc 剔除繁体变体生成，脚本在 tools/gen_charrank.py\n· 单字词频按这张表重算，表外生僻字压到 500 以下；词库里个别字被统计歪掉的情况（山 23539、三 42542 却排在 是 后面）一并纠正\n· 单字母输入不再让“整音节”抢位：嗯(n)、呣(m) 这类字本身就是单音节，以前无论"
-    },
-    {
-     "label": "1.5.2",
-     "versionCode": 14,
-     "versionName": "1.5.2",
-     "size": 947177,
-     "sha256": "f08d21e0aad298f539f2609081eec6de4a4b31eaf1f19f1c0266459fb891a880",
-     "date": "2026-12-21",
-     "urls": [
-      "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.2/WanYuIME.apk"
-     ],
-     "notes": "v1.5.2\n\nnhao → 你好。\n· 混拼：一段里可以前一个字只给声母、后面仍是整音节（nhao、wmen、whui），DP 里单字母段和整音节段一起参与打分\n· 成词加权：拼出来的结果如果本身就是词库里的词，按整词词频重新给分，所以 nhao 出「你好」而不是「年好」\n· 候选组合数从每组 3 个放到 6 个，不再把正确的那个提前剪掉\n· 词频校正：你好 原本只有 725、输入法 19，比同音字串还低，所以简拼 nh 排到南海后面。现在给 60 多个常用词设了下限，nh"
     }
    ]
   },
@@ -238,17 +225,28 @@
    "desc": "非官方 B 站手表客户端：首页信息流、热门、直播、搜索，播放器支持弹幕 / 倍速 / 清晰度 / 后台播放，评论与动态可发图，含私信、收藏、历史与媒体中心（收音机 1551 台、电视直播 240 路、在线音乐）。常规版适配 Android 7.0+，兼容版适配 Android 5.0+。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/biliwatch.png",
    "developer": "honkainexusanima · GitHub",
-   "versionCode": 251,
-   "versionName": "2.9.221",
-   "size": 426401,
-   "sha256": "04797770bfaccc4dfef20cb8feb472d896666ad2fd1bc009a13e8860db5d312e",
+   "versionCode": 256,
+   "versionName": "2.9.226",
+   "size": 446879,
+   "sha256": "294feefafe1a8994c7ec794a6e9f8ccaf7565e48b3538565c0df05393cf704d7",
    "updated": "2026-12-21",
    "minSdk": 24,
-   "notes": "2.9.221 — 修「扫码确认完又刷一张码」+ lite 下探到 Android 4.4\n\n扫码登录\n· 网页扫码成功后登录态其实有两路交回：poll 的 data.url 查询串，以及同一响应的 Set-Cookie。2.9.218 只读前者，一旦解析为空就当成「没登录」，下一次轮询把码判过期，于是界面刷出一张新二维码。现在两路都收，解析不到就用 nav() 探一次登录态。\n· 码过期（86038）时先查会话：手机上确认得晚、码先过期但登录已经生效的情况，直接按成功收尾，不再换码。\n· 轮询线程改成「一张码一个线程」；旧版换码时若旧线程还在等待会直接跳过新码轮询，这也是「换了还是不动」的隐藏原因。\n· 扫码过程写 bw/qr.log（每次 poll 的结果码），以后再出问题能看出断在哪一步。\n· 安卓端同步：已确认但码先过期时先探登录态，失败提示「点换一张重扫」，不再自动刷码。\n\n低安卓兼容版\n· lite 从 Android 5.0 下探到 Android 4.4（minSdk 19 / API 19）；老系统默认不开 TLS 1.2，网络层补了 SSLContext(\"TLSv1.2\") 兜底。\n· Android 2.x（API 9/10）做不到：那代系统只有 TLS 1.0，B 站只接受 TLS 1.2+，证书链与 MediaSession 也缺失，属平台层限制，不是代码能绕过的。\n\n其它\n· 桌面版同步（QrLogin 轮询与成功判定重写），自检 SELFTEST_OK。\n· 常规 APK 426,401 B（minSdk 24）、lite 438,888 B（minSdk 19），两包同签名可互相覆盖。",
+   "notes": "升级到 2.9.226。上一版 2.9.221 已进入历史版本，可回退。",
    "urls": [
-    "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.221/BiliWatch-2.9.221.apk"
+    "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.226/BiliWatch-2.9.226.apk"
    ],
    "history": [
+    {
+     "label": "2.9.221",
+     "versionCode": 251,
+     "versionName": "2.9.221",
+     "size": 426401,
+     "sha256": "04797770bfaccc4dfef20cb8feb472d896666ad2fd1bc009a13e8860db5d312e",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.221/BiliWatch-2.9.221.apk"
+     ]
+    },
     {
      "label": "2.9.220",
      "versionCode": 250,
@@ -332,30 +330,6 @@
       "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.214/BiliWatch-2.9.214.apk"
      ],
      "notes": "2.9.214 播放器小窗 + 多播放列表\n· 播放器小窗：点「小窗」或在「列表 → 小窗播放」切到 430×138 的置顶小条，只留标题、进度、上一/播放/下一/展开/收起；可拖动、记住位置，双击标题回大窗，主窗口自动收起不打断播放。\n· 多个播放列表：右侧面板顶部变成列表下拉框，可新建（＋）、切换；菜单「列表」里可新建、重命名、删除、把当前播放加入其他列表。每个列表单独存盘（data/playlists/名称.tsv），旧版单列表自动迁移为「默认」。\n· 列表条目现在会记"
-    },
-    {
-     "label": "2.9.213",
-     "versionCode": 243,
-     "versionName": "2.9.213",
-     "size": 356634,
-     "sha256": "8380b4ab59375e0f8f27a3591ba49ddc685b06a5409a9b72094dcdc6fb0a99ec",
-     "date": "2026-12-20",
-     "urls": [
-      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-2.9.213.apk"
-     ],
-     "notes": "2.9.213 播放器增强\n· 内置播放器（mpv 内核）：本地音视频、网络串流、B 站视频统一在一个窗口播放，支持播放列表、循环、倍速、音量、静音、截图、全屏、置顶、拖放文件。\n· 可作为系统音视频播放器：设置里一键注册文件关联（mp4/mkv/webm/mp3/flac/m4a…），Windows 写注册表、Linux 写 .desktop + xdg-mime、macOS 支持 Finder「打开方式」。\n· 播放网络视频可复制链接、粘贴串流地址（http/https/"
-    },
-    {
-     "label": "2.9.212",
-     "versionCode": 242,
-     "versionName": "2.9.212",
-     "size": 356634,
-     "sha256": "b132ce4b942d63ebe318cb6840845280cc6344dd59792a40ae3d7c0de2f0ba61",
-     "date": "2026-12-20",
-     "urls": [
-      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-2.9.212.apk"
-     ],
-     "notes": "2.9.212 压缩安装包体积（功能一个不删）\n· 不再内置整包 JRE，改为只含所需模块的精简运行时（java.base/java.desktop/java.logging/EC 加密/unsupported），三平台交叉 jlink 生成并去掉 legal、man、src.zip、jrunscript、keytool。\n· 压缩对比：Windows 43M→29M（-31%）、macOS Intel 37M→30M、macOS Apple 芯片 42M→28M（-33%）"
     }
    ],
    "variants": [
@@ -363,14 +337,14 @@
      "label": "兼容版",
      "desc": "Android 5.0+",
      "pkg": "com.bili.watch",
-     "versionCode": 251,
-     "versionName": "2.9.221-lite",
-     "size": 438888,
-     "sha256": "7d4795dc38f06fe386c42d24efe0d81d396d68bd048d8b0d0b6455bd058fbb24",
+     "versionCode": 256,
+     "versionName": "2.9.226-lite",
+     "size": 455270,
+     "sha256": "b7288949d43bac9dd4618fab0ed72e51fcf2c1782f8e8182c682c956ebf488f3",
      "minSdk": 19,
      "date": "2026-12-21",
      "urls": [
-      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.221/BiliWatch-2.9.221-lite.apk"
+      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.226/BiliWatch-2.9.226-lite.apk"
      ]
     }
    ],
@@ -1134,18 +1108,30 @@
    "desc": "MT 管理器：双栏文件管理、APK 反编译与重打包、DEX/ARSC 编辑、压缩包处理与文本编辑，玩机必备。",
    "icon": "https://aka.doubaocdn.com/s/WjyNZ60o2v",
    "developer": "第三方 · 原件分发",
-   "versionCode": 25080415,
-   "versionName": "2.19.0",
-   "size": 28010303,
-   "sha256": "d10a96d695b893ad3cb84cd36b9502714798ee120dc7d8f9c5447ca7bec57c74",
+   "versionCode": 26011668,
+   "versionName": "2.26.1",
+   "size": 28859858,
+   "sha256": "0a2bdce9dda10cc70db62d4a8bcec00adafa70c3fa2422e82f2ae2ed481397d9",
    "updated": "2026-12-21",
    "minSdk": 21,
-   "notes": "2.19.0",
+   "notes": "刷新到最新版本 2.26.1（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 2.19.0 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://aka.doubaocdn.com/s/oRt760x4XW",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/mt-manager-2.19.0.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/bin.mt.plus-26011668.apk"
    ],
-   "history": [],
+   "history": [
+    {
+     "label": "2.19.0",
+     "versionCode": 25080415,
+     "versionName": "2.19.0",
+     "size": 28010303,
+     "sha256": "d10a96d695b893ad3cb84cd36b9502714798ee120dc7d8f9c5447ca7bec57c74",
+     "date": "2026-12-21",
+     "urls": [
+      "https://aka.doubaocdn.com/s/oRt760x4XW",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/mt-manager-2.19.0.apk"
+     ]
+    }
+   ],
    "abis": [
     "arm64-v8a",
     "armeabi-v7a",
@@ -1447,18 +1433,29 @@
    "desc": "Via 浏览器：体积小巧的极简浏览器，支持广告拦截、脚本、多标签与下载管理，启动飞快。",
    "icon": "https://aka.doubaocdn.com/s/8sXjwVQTdY",
    "developer": "第三方 · 原件分发",
-   "versionCode": 20260410,
-   "versionName": "7.1.0",
-   "size": 2612223,
-   "sha256": "31a9b93703ce1d9c3de644e6d697e57cf33863d876944f43fa675063260eef30",
+   "versionCode": 20260823,
+   "versionName": "7.3.3",
+   "size": 2628334,
+   "sha256": "c64c71458df03ef98bac3acdecafcab6bf9fd930a53fca5d72b284383ed03985",
    "updated": "2026-12-21",
    "minSdk": 19,
-   "notes": "7.1.0",
+   "notes": "刷新到最新版本 7.3.3（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 7.1.0 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://aka.doubaocdn.com/s/pXHjJEx6Yn",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/via-7.1.0.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/mark.via-2477.apk"
    ],
    "history": [
+    {
+     "label": "7.1.0",
+     "versionCode": 20260410,
+     "versionName": "7.1.0",
+     "size": 2612223,
+     "sha256": "31a9b93703ce1d9c3de644e6d697e57cf33863d876944f43fa675063260eef30",
+     "date": "2026-12-21",
+     "urls": [
+      "https://aka.doubaocdn.com/s/pXHjJEx6Yn",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/via-7.1.0.apk"
+     ]
+    },
     {
      "label": "3.9.10",
      "versionCode": 20200428,
@@ -1558,18 +1555,30 @@
    "desc": "ZArchiver：支持 zip/rar/7z/tar 等格式解压与压缩、分卷与加密，可浏览压缩包内容。",
    "icon": "https://aka.doubaocdn.com/s/xIsJsiCOtK",
    "developer": "第三方 · 原件分发",
-   "versionCode": 8523,
-   "versionName": "0.8.5",
-   "size": 3506296,
-   "sha256": "eb665c893e875a1ae0e70b803174223a4382a490ba53f3dc68974ad074e1fe13",
+   "versionCode": 101033,
+   "versionName": "1.0.10",
+   "size": 4864372,
+   "sha256": "5aa26b64c3ab6da7cf8ababc5fff12ab5ca08d0f7abdcbc65037d60808590f74",
    "updated": "2026-12-21",
    "minSdk": 14,
-   "notes": "0.8.5",
+   "notes": "刷新到最新版本 1.0.10（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 0.8.5 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://aka.doubaocdn.com/s/KpQp2VJxbb",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/zarchiver-0.8.5.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/ru.zdevs.zarchiver-101033.apk"
    ],
-   "history": [],
+   "history": [
+    {
+     "label": "0.8.5",
+     "versionCode": 8523,
+     "versionName": "0.8.5",
+     "size": 3506296,
+     "sha256": "eb665c893e875a1ae0e70b803174223a4382a490ba53f3dc68974ad074e1fe13",
+     "date": "2026-12-21",
+     "urls": [
+      "https://aka.doubaocdn.com/s/KpQp2VJxbb",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/zarchiver-0.8.5.apk"
+     ]
+    }
+   ],
    "abis": [
     "armeabi-v7a"
    ]
@@ -2189,18 +2198,30 @@
    "desc": "清浊：垃圾清理工具，可自定义清理规则、查看存储占用、批量卸载与文件粉碎，界面简洁无广告。",
    "icon": "https://aka.doubaocdn.com/s/TFnq99TyoQ",
    "developer": "第三方 · 原件分发",
-   "versionCode": 94,
-   "versionName": "newYear",
-   "size": 3952504,
-   "sha256": "2b57973bd5941bc9aa12cc12906be629f5f6476933e31a00dffdb9f2cd3508a1",
+   "versionCode": 118,
+   "versionName": "2.1.8-1",
+   "size": 6321351,
+   "sha256": "13c926f84c02dc5c57b239f9b864e22bb19d0ca546516d0299cd50ae071b125c",
    "updated": "2026-12-21",
-   "minSdk": 21,
-   "notes": "newYear",
+   "minSdk": 23,
+   "notes": "刷新到最新版本 2.1.8-1（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 newYear 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://aka.doubaocdn.com/s/mgLs9W39ni",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/qingzhuo-newyear.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/com.farplace.qingzhuo-118.apk"
    ],
-   "history": [],
+   "history": [
+    {
+     "label": "newYear",
+     "versionCode": 94,
+     "versionName": "newYear",
+     "size": 3952504,
+     "sha256": "2b57973bd5941bc9aa12cc12906be629f5f6476933e31a00dffdb9f2cd3508a1",
+     "date": "2026-12-21",
+     "urls": [
+      "https://aka.doubaocdn.com/s/mgLs9W39ni",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/qingzhuo-newyear.apk"
+     ]
+    }
+   ],
    "abis": [
     "arm64-v8a",
     "armeabi-v7a",
@@ -2268,18 +2289,30 @@
    "desc": "百度输入法经典版：26 键拼音、手写、语音输入与词库联想，皮肤简洁、占用低，兼容低版本安卓。",
    "icon": "https://aka.doubaocdn.com/s/Tmb2isbbcV",
    "developer": "第三方 · 原件分发",
-   "versionCode": 62,
-   "versionName": "4.2.5.5",
-   "size": 7604366,
-   "sha256": "dbab6bd0913e12d6464bb0bb0ce029ffd3761b1606e4e096c15bb874cf7163a3",
+   "versionCode": 113,
+   "versionName": "6.8.1.4",
+   "size": 12570082,
+   "sha256": "4bc330f22919c07e8d7d829cbdad6be254a723b85469613b56a2232db34a4feb",
    "updated": "2026-12-21",
-   "minSdk": 7,
-   "notes": "4.2.5.5",
+   "minSdk": 8,
+   "notes": "刷新到最新版本 6.8.1.4（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 4.2.5.5 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://aka.doubaocdn.com/s/40rVD7svG5",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/baidu-ime-4.2.5.5.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/com.baidu.input-113.apk"
    ],
-   "history": [],
+   "history": [
+    {
+     "label": "4.2.5.5",
+     "versionCode": 62,
+     "versionName": "4.2.5.5",
+     "size": 7604366,
+     "sha256": "dbab6bd0913e12d6464bb0bb0ce029ffd3761b1606e4e096c15bb874cf7163a3",
+     "date": "2026-12-21",
+     "urls": [
+      "https://aka.doubaocdn.com/s/40rVD7svG5",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/baidu-ime-4.2.5.5.apk"
+     ]
+    }
+   ],
    "abis": [
     "armeabi"
    ]
@@ -2797,20 +2830,33 @@
    "desc": "豌豆荚：老牌应用市场，应用搜索下载、安装包管理与备份还原，界面简单、占用低。",
    "icon": "https://aka.doubaocdn.com/s/q1kjVuTKHT",
    "developer": "第三方 · 原件分发",
-   "versionCode": 19061,
-   "versionName": "6.13.31",
-   "size": 14541897,
-   "sha256": "a24f89c66becc93f7e6979d6afaa5ceb8c1b0eae7733dfa928cb523e139b4078",
+   "versionCode": 803110002,
+   "versionName": "8.3.11.2",
+   "size": 39778232,
+   "sha256": "1f4079c506927aa94aae52baecb82099f1c3fb6eaa803cfd452b8d062f5edb4f",
    "updated": "2026-12-21",
-   "minSdk": 14,
-   "notes": "6.13.31",
+   "minSdk": 21,
+   "notes": "刷新到最新版本 8.3.11.2（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 6.13.31 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://aka.doubaocdn.com/s/Km9JsEoKrb",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/wandoujia-6.13.31.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/com.wandoujia.phoenix2-803110002.apk"
    ],
-   "history": [],
+   "history": [
+    {
+     "label": "6.13.31",
+     "versionCode": 19061,
+     "versionName": "6.13.31",
+     "size": 14541897,
+     "sha256": "a24f89c66becc93f7e6979d6afaa5ceb8c1b0eae7733dfa928cb523e139b4078",
+     "date": "2026-12-21",
+     "urls": [
+      "https://aka.doubaocdn.com/s/Km9JsEoKrb",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/wandoujia-6.13.31.apk"
+     ]
+    }
+   ],
    "abis": [
-    "armeabi"
+    "arm64-v8a",
+    "armeabi-v7a"
    ]
   },
   {
@@ -3087,20 +3133,32 @@
    "desc": "360安全卫士4.00版本，具有杀毒、清理、骚扰拦截、摇一摇清理手机等功能，支持安卓2.1及以上系统，适合怀旧或者想给老设备清理杀毒使用",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.qihoo360.mobilesafe.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 163,
-   "versionName": "4.0.0",
-   "size": 10054738,
-   "sha256": "78c7205a149256c0802608411b6fc905aff0bf6d6809fa4b8ca768a74e762052",
+   "versionCode": 237,
+   "versionName": "6.2.3",
+   "size": 8892217,
+   "sha256": "b0de9066e3d3aaff24f3674627224012a411d90a7061510fbedbd96b9549bd06",
    "updated": "2026-12-21",
-   "minSdk": 7,
-   "notes": "4.0.0\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "minSdk": 10,
+   "notes": "刷新到最新版本 6.2.3（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 4.0.0 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-f/com.qihoo360.mobilesafe-163.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/com.qihoo360.mobilesafe-237.apk"
    ],
    "abis": [
     "armeabi"
    ],
-   "history": []
+   "history": [
+    {
+     "label": "4.0.0",
+     "versionCode": 163,
+     "versionName": "4.0.0",
+     "size": 10054738,
+     "sha256": "78c7205a149256c0802608411b6fc905aff0bf6d6809fa4b8ca768a74e762052",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-f/com.qihoo360.mobilesafe-163.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "net.qihoo.launcher.widget.clockweather",
@@ -3394,20 +3452,32 @@
    "desc": "AIDA64是一款功能非常全面的系统信息和硬件诊断工具软件。用户通过该软件可以查看手机的详细信息，包括CPU、内存、电池、屏幕、传感器、网络等，并且它提供的参数都非常细致深入，能够生成有关计算机硬件和软件的详细报告，覆盖面广，同时还提供了警报功能，用户可设置报警值，以便在出现问题时及时通知用户，帮助他们更好地了解硬件和软件的性能和状态。此外，AIDA64手机版还提供了压力测试功能，用户可以测试设备的性能、稳定性和极限值，以便了解设备在高…",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.finalwire.aida64.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 148,
-   "versionName": "1.48",
-   "size": 5752380,
-   "sha256": "bbb74f930c90254f90dab8c7f47eb6b8492e5ba30e31767a9ca9b193d9a34fea",
+   "versionCode": 198,
+   "versionName": "1.98",
+   "size": 9100570,
+   "sha256": "576c306814f15f650a309d27f59169e682a6d2f0b906876297597a00f33fefe7",
    "updated": "2026-12-21",
-   "minSdk": 7,
-   "notes": "1.48\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "minSdk": 17,
+   "notes": "刷新到最新版本 1.98（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 1.48 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-f/com.finalwire.aida64-148.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/com.finalwire.aida64-198.apk"
    ],
    "abis": [
     "armeabi-v7a"
    ],
-   "history": []
+   "history": [
+    {
+     "label": "1.48",
+     "versionCode": 148,
+     "versionName": "1.48",
+     "size": 5752380,
+     "sha256": "bbb74f930c90254f90dab8c7f47eb6b8492e5ba30e31767a9ca9b193d9a34fea",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-f/com.finalwire.aida64-148.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "com.finalwire.aida64.lite",
@@ -4791,18 +4861,30 @@
    "desc": "为按键机设计的音乐播放器，基于网易云音乐。支持每日推荐、歌单、评论、搜索等常见功能。 演示视频：https://www.bilibili.com/video/BV1B1tA6jEfT/",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/io.github.cctyl.keydroidx.music.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 4,
-   "versionName": "1.2.0",
-   "size": 10012660,
-   "sha256": "06ebb6451b73e62c4279e42d8b15373e36c59e15add00b113412d8d99222af9e",
+   "versionCode": 5,
+   "versionName": "1.3.0",
+   "size": 10034129,
+   "sha256": "35fa69bdd5d8b70d477474a7d31048391b89bdd30c292fadf0ff12b4f59f5ad0",
    "updated": "2026-12-21",
    "minSdk": 19,
-   "notes": "1.2.0\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "notes": "刷新到最新版本 1.3.0（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 1.2.0 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-f/io.github.cctyl.keydroidx.music-5.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/io.github.cctyl.keydroidx.music-5.apk"
    ],
    "abis": [],
-   "history": []
+   "history": [
+    {
+     "label": "1.2.0",
+     "versionCode": 4,
+     "versionName": "1.2.0",
+     "size": 10012660,
+     "sha256": "06ebb6451b73e62c4279e42d8b15373e36c59e15add00b113412d8d99222af9e",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-f/io.github.cctyl.keydroidx.music-5.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "io.github.cctyl.nokia",
@@ -5769,20 +5851,32 @@
    "desc": "已经无法联网使用，只能当本地播放器。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.tencent.qqmusic.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 14,
-   "versionName": "2.3.1.1440",
-   "size": 3094221,
-   "sha256": "b1550a449467acf58bf137b85bc0076360c924f57f7a7f42127d71d368e4407a",
+   "versionCode": 763,
+   "versionName": "7.9.5.16",
+   "size": 31196257,
+   "sha256": "39a1081f6ad6914c48879bb23ac990374cd857e451df97a44c994251f0e7c320",
    "updated": "2026-12-21",
-   "minSdk": 4,
-   "notes": "2.3.1.1440\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "minSdk": 14,
+   "notes": "刷新到最新版本 7.9.5.16（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 2.3.1.1440 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-f/com.tencent.qqmusic-14.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/com.tencent.qqmusic-763.apk"
    ],
    "abis": [
     "armeabi"
    ],
-   "history": []
+   "history": [
+    {
+     "label": "2.3.1.1440",
+     "versionCode": 14,
+     "versionName": "2.3.1.1440",
+     "size": 3094221,
+     "sha256": "b1550a449467acf58bf137b85bc0076360c924f57f7a7f42127d71d368e4407a",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-f/com.tencent.qqmusic-14.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "com.teslacoilsw.quicksshd",
@@ -6419,20 +6513,32 @@
    "desc": "十分精简的WPS版本，没有任何广告和在线功能，编辑功能可用，可查看PDF，适合老平板办公码字。 由@等我想好昵称再说 投稿。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/cn.wps.moffice_eng.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 129,
-   "versionName": "9.0",
-   "size": 18227962,
-   "sha256": "5caf6ec44099e62b10a930f55373e5f9e77ef7ea2bd74d8c84489345413350d8",
+   "versionCode": 247,
+   "versionName": "11.0",
+   "size": 32870305,
+   "sha256": "efd57731b6275d18fc4a14c8a18ff624f62df79e9f03a8d1982d3dbe01a4f72c",
    "updated": "2026-12-21",
    "minSdk": 14,
-   "notes": "9.0\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "notes": "刷新到最新版本 11.0（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 9.0 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-g/cn.wps.moffice_eng-129.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/cn.wps.moffice_eng-247.apk"
    ],
    "abis": [
     "armeabi"
    ],
-   "history": []
+   "history": [
+    {
+     "label": "9.0",
+     "versionCode": 129,
+     "versionName": "9.0",
+     "size": 18227962,
+     "sha256": "5caf6ec44099e62b10a930f55373e5f9e77ef7ea2bd74d8c84489345413350d8",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-g/cn.wps.moffice_eng-129.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "com.lx.launcher",
@@ -7487,18 +7593,30 @@
    "desc": "为安卓按键机设计的一个虚拟鼠标软件。 发挥按键的最大优势，支持1-9快速跳转坐标。支持0 与方向键进行滑动。 借助这个鼠标，可以很方便的让没有触摸屏/不想用触摸的手机可以正常的刷b站和抖音等。 演示视频：https://www.bilibili.com/video/BV1mdtJ6CEZP/ 如果网络有问题的朋友，可以使用网盘地址：https://pan.baidu.com/s/1fA-sloEx9ERN-mK8wVXKzQ?pwd=f…",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/io.github.cctyl.keydroidx.focus.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 2,
-   "versionName": "1.1",
-   "size": 5885035,
-   "sha256": "437620c6add5e93fc7c587bc76d4de87d6bdaf19ffe294bfdf2a32b379b597bb",
+   "versionCode": 3,
+   "versionName": "1.2",
+   "size": 5905295,
+   "sha256": "2f02ee4e31a65dce3bb355574d822cbc9b305f9aea4b917ca4aee12d3cfe63cb",
    "updated": "2026-12-21",
    "minSdk": 19,
-   "notes": "1.1\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "notes": "刷新到最新版本 1.2（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 1.1 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-g/io.github.cctyl.keydroidx.focus-2.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/io.github.cctyl.keydroidx.focus-3.apk"
    ],
    "abis": [],
-   "history": []
+   "history": [
+    {
+     "label": "1.1",
+     "versionCode": 2,
+     "versionName": "1.1",
+     "size": 5885035,
+     "sha256": "437620c6add5e93fc7c587bc76d4de87d6bdaf19ffe294bfdf2a32b379b597bb",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-g/io.github.cctyl.keydroidx.focus-2.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "net.kairosoft.android.ninja_ja",
@@ -7579,15 +7697,15 @@
    "desc": "这个应用适合安卓1.6以且低于安卓4.0无法使用哔哩终端的设备而开发的一款哔哩哔哩第三方应用，本应用为@一只毛子球 开发。如想了解更多，请到此第三方客户端官网查询：www.biliclassic.cn",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/tv.biliclassic.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 4060,
-   "versionName": "0.4.6",
-   "size": 9113027,
-   "sha256": "c29c33aded649d337612b2272d9f7bc0564aba53c1bdf58b32031063b9be27fc",
+   "versionCode": 5202,
+   "versionName": "0.5.2",
+   "size": 8906433,
+   "sha256": "1c54948bf0f6863120d329f521ec8c822d5d6adc6bdc86bbc9cf653b16527a4d",
    "updated": "2026-12-21",
-   "minSdk": 4,
-   "notes": "0.4.6\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "minSdk": 1,
+   "notes": "刷新到最新版本 0.5.2（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 0.4.6 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-g/tv.biliclassic-5202.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/tv.biliclassic-5202.apk"
    ],
    "abis": [
     "arm64-v8a",
@@ -7596,7 +7714,19 @@
     "mips",
     "x86"
    ],
-   "history": []
+   "history": [
+    {
+     "label": "0.4.6",
+     "versionCode": 4060,
+     "versionName": "0.4.6",
+     "size": 9113027,
+     "sha256": "c29c33aded649d337612b2272d9f7bc0564aba53c1bdf58b32031063b9be27fc",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-g/tv.biliclassic-5202.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "com.example.bilimusic",
@@ -7888,18 +8018,34 @@
    "desc": "新浪天气通,是当年国内较为好用的第三方天气软件, 当时的他还挺好用的 自带4×1或4×2的小组件, 内置了完整的明星语音包, 甚至还加入了自行下载动态背的选项 当然, 其能正常使用的服务只有 明星语音包,默认小组件皮肤,查看天气 官方的天气小组件的皮肤服务器已经关服, 明星的语音是内置且本地的,动态背景的服务器也失效了 你只能使用它经典的查看天气以及小组件功能 时至今日仍然能联网,如果你把它安装到SD卡上面,那它的小组件功能将不可用 但…",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/sina.mobile.tianqitong.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 21,
-   "versionName": "2.0.1",
-   "size": 5378708,
-   "sha256": "46d54de30a375e61b4db4f7e3f550f1a694810a09cbaafc0755d76c820b355a8",
+   "versionCode": 68,
+   "versionName": "3.25",
+   "size": 12712560,
+   "sha256": "93c3b2fe709b1699fe460782a926f5d771dfccd815c740412b0bb5feebe7ebf6",
    "updated": "2026-12-21",
-   "minSdk": 7,
-   "notes": "2.0.1\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "minSdk": 23,
+   "notes": "刷新到最新版本 3.25（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 2.0.1 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-g/sina.mobile.tianqitong-21.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/sina.mobile.tianqitong-68.apk"
    ],
-   "abis": [],
-   "history": []
+   "abis": [
+    "armeabi",
+    "mips",
+    "x86"
+   ],
+   "history": [
+    {
+     "label": "2.0.1",
+     "versionCode": 21,
+     "versionName": "2.0.1",
+     "size": 5378708,
+     "sha256": "46d54de30a375e61b4db4f7e3f550f1a694810a09cbaafc0755d76c820b355a8",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-g/sina.mobile.tianqitong-21.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "com.sinovoice.tianxinginput",
@@ -7959,20 +8105,32 @@
    "desc": "好看视频是百度旗下视频平台，于2017年11月正式推出。该版本可登录，仅能看长视频，且无法观看从个人主页跳转的视频。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.baidu.haokan.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 84,
-   "versionName": "2.7.0.2",
-   "size": 6338644,
-   "sha256": "a82545666d721cee05c5a117ad0c50e2ed4b72514a2d0480c02b4d6242dea29d",
+   "versionCode": 518002,
+   "versionName": "5.18.0.20",
+   "size": 26602924,
+   "sha256": "7bd84a8f75a61c7deb582539369888e68e025068ad6b31d17be5fb9d4a4abc5d",
    "updated": "2026-12-21",
-   "minSdk": 16,
-   "notes": "2.7.0.2\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "minSdk": 19,
+   "notes": "刷新到最新版本 5.18.0.20（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 2.7.0.2 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-f/com.baidu.haokan-84.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/com.baidu.haokan-518002.apk"
    ],
    "abis": [
     "armeabi"
    ],
-   "history": []
+   "history": [
+    {
+     "label": "2.7.0.2",
+     "versionCode": 84,
+     "versionName": "2.7.0.2",
+     "size": 6338644,
+     "sha256": "a82545666d721cee05c5a117ad0c50e2ed4b72514a2d0480c02b4d6242dea29d",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-f/com.baidu.haokan-84.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "com.agiopaweg.cmkvjxbd",
@@ -8013,18 +8171,33 @@
    "desc": "安卓优化大师是一款可以清理垃圾、批量卸载软件、查看正在运行的程序和服务、文件管理与其他功能的软件，理论最低支持安卓1.6，安卓5.1.1部分功能正常使用。因为是给远古安卓设备开发的，高版本安卓可能会有很多问题从而不能正常使用。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/cn.opda.a.phonoalbumshoushou.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 25,
-   "versionName": "1.2.11",
-   "size": 1053394,
-   "sha256": "a883d814de9bfe6fcb109bdf4048133bb24dba5020d43d6a5e9d15d93e71d6e2",
+   "versionCode": 815,
+   "versionName": "3.4.0",
+   "size": 7065217,
+   "sha256": "e202dd7b8e8e800607eb56e872b42d31acd567717c295de6c0ee833fd81568d8",
    "updated": "2026-12-21",
-   "minSdk": 4,
-   "notes": "1.2.11\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "minSdk": 8,
+   "notes": "刷新到最新版本 3.4.0（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 1.2.11 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-g/cn.opda.a.phonoalbumshoushou-25.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/cn.opda.a.phonoalbumshoushou-815.apk"
    ],
-   "abis": [],
-   "history": []
+   "abis": [
+    "armeabi",
+    "ts"
+   ],
+   "history": [
+    {
+     "label": "1.2.11",
+     "versionCode": 25,
+     "versionName": "1.2.11",
+     "size": 1053394,
+     "sha256": "a883d814de9bfe6fcb109bdf4048133bb24dba5020d43d6a5e9d15d93e71d6e2",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-g/cn.opda.a.phonoalbumshoushou-25.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "cn.goapk.market",
@@ -8765,20 +8938,32 @@
    "desc": "找到的一个比较老的版本，可以看视频，不能登录。 由@烧吴江 投稿。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.ss.android.ugc.aweme.lite.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 180,
-   "versionName": "1.8.0",
-   "size": 13773414,
-   "sha256": "09e8b9fce4abdcdc2fec55e7920f17c6530937955a458eed51e0da0f3f34d2ba",
+   "versionCode": 100800,
+   "versionName": "10.8.0",
+   "size": 35386759,
+   "sha256": "4b7fe12e4e292b60611b1ba1f52df0a84696138c8a002c89be8a3132ced9a8d0",
    "updated": "2026-12-21",
-   "minSdk": 16,
-   "notes": "1.8.0\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "minSdk": 17,
+   "notes": "刷新到最新版本 10.8.0（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 1.8.0 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-h/com.ss.android.ugc.aweme.lite-180.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/com.ss.android.ugc.aweme.lite-100800.apk"
    ],
    "abis": [
     "armeabi-v7a"
    ],
-   "history": []
+   "history": [
+    {
+     "label": "1.8.0",
+     "versionCode": 180,
+     "versionName": "1.8.0",
+     "size": 13773414,
+     "sha256": "09e8b9fce4abdcdc2fec55e7920f17c6530937955a458eed51e0da0f3f34d2ba",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-h/com.ss.android.ugc.aweme.lite-180.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "com.ss.android.ugc.aweme",
@@ -8813,21 +8998,33 @@
    "desc": "基本没有广告，界面相当简洁，图标非常干净。 日常使用的储存占用和运存都显著低于普通版本。 转自 百分之千 公众号，已授权转载。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.xunmeng.pinduoduo.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 75800,
-   "versionName": "7.58.0",
-   "size": 2669083,
-   "sha256": "56b107e3bcdc8b99cdc14e777daea7cd6fdcf8e57d35b628e216e9382341c83a",
+   "versionCode": 76800,
+   "versionName": "7.68.0",
+   "size": 2664902,
+   "sha256": "234d0c1e5ff2cc81ee653adebec33497bc8a061aee3eba28b19b7201e91e2888",
    "updated": "2026-12-21",
-   "minSdk": 19,
-   "notes": "7.58.0\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "minSdk": 21,
+   "notes": "刷新到最新版本 7.68.0（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 7.58.0 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-h/com.xunmeng.pinduoduo-75300.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/com.xunmeng.pinduoduo-76800.apk"
    ],
    "abis": [
     "arm64-v8a",
     "armeabi-v7a"
    ],
-   "history": []
+   "history": [
+    {
+     "label": "7.58.0",
+     "versionCode": 75800,
+     "versionName": "7.58.0",
+     "size": 2669083,
+     "sha256": "56b107e3bcdc8b99cdc14e777daea7cd6fdcf8e57d35b628e216e9382341c83a",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-h/com.xunmeng.pinduoduo-75300.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "com.mozapps.buttonmaster.free",
@@ -10542,23 +10739,33 @@
    "desc": "软天空App是一款手游资源下载平台。平台不仅拥有丰富的正版、BT版、破解版等多版本手游资源，还设有详尽的游戏分类、榜单推荐和特色版推荐功能，满足不同玩家的需求。除了游戏下载，软天空还提供攻略社区、实测评测、玩家互动交流等功能，让玩家能够获取实用攻略、资源包与经验交流。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.rtk.app.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 7020,
-   "versionName": "7.0.2",
-   "size": 18038913,
-   "sha256": "7e62a41d3e520a179a8ab80cf5d702497fb2107b3cef876331a45af66ae99093",
+   "versionCode": 8730,
+   "versionName": "8.7.3",
+   "size": 33351969,
+   "sha256": "63b1592f3c55be27802560cd79333bd75a63925ed75c84e45e9ecd12f7fd65bb",
    "updated": "2026-12-21",
-   "minSdk": 19,
-   "notes": "7.0.2\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "minSdk": 21,
+   "notes": "刷新到最新版本 8.7.3（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 7.0.2 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-h/com.rtk.app-7020.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/com.rtk.app-8730.apk"
    ],
    "abis": [
-    "armeabi",
-    "armeabi-v7a",
-    "mips",
-    "x86"
+    "arm64-v8a",
+    "armeabi-v7a"
    ],
-   "history": []
+   "history": [
+    {
+     "label": "7.0.2",
+     "versionCode": 7020,
+     "versionName": "7.0.2",
+     "size": 18038913,
+     "sha256": "7e62a41d3e520a179a8ab80cf5d702497fb2107b3cef876331a45af66ae99093",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-h/com.rtk.app-7020.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "com.galapk.litelisten",
@@ -10856,25 +11063,35 @@
    "desc": "想让旧手机可以看电子书？用这个静读天下就够了。静读天下可以说是最好的旧手机本地电子书阅读器，让吃灰的旧设备秒变mp4。静读天下专业版 Moon+ Reader Pro v3.0.6 要求最低系统版本为 ‌Android 2.2‌ 及以上，本人实测安卓4.1可完美使用。静读天下支持epub,txt,pdf,mobi等主流电子书格式，功能全面，个性化设置超级多，用到现在很顺手，也没啥bug。希望可以帮助到苦苦寻找阅读器的伙计们~ 由@Dap…",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.flyersoft.moonreaderp.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 306000,
-   "versionName": "3.0.6",
-   "size": 8605082,
-   "sha256": "a1a5218e469beeb46d6a2a404c8da1711f10d92e3d7fd81df39a755012980d44",
+   "versionCode": 605001,
+   "versionName": "6.5",
+   "size": 29988815,
+   "sha256": "1f70dce604e78ee78ff8bed352acb75651b7606327b8352f1bad4f22c25fd922",
    "updated": "2026-12-21",
-   "minSdk": 8,
-   "notes": "3.0.6\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "minSdk": 16,
+   "notes": "刷新到最新版本 6.5（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 3.0.6 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-h/com.flyersoft.moonreaderp-306000.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/com.flyersoft.moonreaderp-605001.apk"
    ],
    "abis": [
-    "armeabi",
+    "arm64-v8a",
     "armeabi-v7a",
-    "mips",
-    "mips64",
     "x86",
     "x86_64"
    ],
-   "history": []
+   "history": [
+    {
+     "label": "3.0.6",
+     "versionCode": 306000,
+     "versionName": "3.0.6",
+     "size": 8605082,
+     "sha256": "a1a5218e469beeb46d6a2a404c8da1711f10d92e3d7fd81df39a755012980d44",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-h/com.flyersoft.moonreaderp-306000.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "com.smartisanos.music",
@@ -11344,20 +11561,32 @@
    "desc": "提取自海信m20-t，可以正常使用打字和语音功能，高系统用语音功能之后会闪退，但是不影响输出来的文字。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.iflytek.inputmethod.png",
    "developer": "第三方 · 原件分发",
-   "versionCode": 1700,
-   "versionName": "5.0.1700",
-   "size": 9474249,
-   "sha256": "1f643c91c94bf200bed07bfe1e05a1d7d2984e7a7cb40fa1b4060fb4d22cc50b",
+   "versionCode": 7413,
+   "versionName": "8.1.7413",
+   "size": 19887087,
+   "sha256": "1c761adae044ff5d5df8a06e3e94751a95e108b9b5631c4417b59b334bee133f",
    "updated": "2026-12-21",
-   "minSdk": 5,
-   "notes": "5.0.1700\n老豆荚原件，未做任何修改；签名与包名逐个核验。",
+   "minSdk": 14,
+   "notes": "刷新到最新版本 8.1.7413（老豆荚原件，未做任何修改；包名 / 版本 / 签名 / SHA-256 已核验）。\n上一版 5.0.1700 保留在历史版本里，可随时回退。",
    "urls": [
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-f/com.iflytek.inputmethod-1700.apk"
+    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-k/com.iflytek.inputmethod-7413.apk"
    ],
    "abis": [
     "armeabi"
    ],
-   "history": []
+   "history": [
+    {
+     "label": "5.0.1700",
+     "versionCode": 1700,
+     "versionName": "5.0.1700",
+     "size": 9474249,
+     "sha256": "1f643c91c94bf200bed07bfe1e05a1d7d2984e7a7cb40fa1b4060fb4d22cc50b",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-f/com.iflytek.inputmethod-1700.apk"
+     ]
+    }
+   ]
   },
   {
    "id": "com.iflytek.inputmethod.oem",
@@ -11429,13 +11658,13 @@
   }
  ],
  "store": {
-  "versionCode": 13,
-  "versionName": "1.3.0",
+  "versionCode": 14,
+  "versionName": "1.3.1",
   "size": 0,
   "sha256": "",
   "urls": [
-   "https://github.com/honkainexusanima/WatchStore/releases/download/v1.3.0/WatchStore-1.3.0.apk"
+   "https://github.com/honkainexusanima/WatchStore/releases/download/v1.3.1/WatchStore-1.3.1.apk"
   ],
-  "notes": "应用库扩充到 450+ 款：新增老豆荚（oldpods.cn）原件分发批次 355 款，逐包核验包名 / 版本 / minSdk / 签名证书 / SHA-256，测试密钥签名、debuggable 与重复包一律不上架；分类细化到工具 / 系统 / 影音 / 游戏 / 桌面 / 网络 / 浏览 / 办公 / 学习 / 图像 / 输入 / 社区。"
+  "notes": "全库版本刷新：21 款第三方应用升级到最新版本，5 款自研应用同步到最新版（腕语输入法 1.10.1、哔哩哔哩手表版 2.9.226 + 兼容版）；旧版本全部进入历史版本，可一键回退。"
  }
 }

@@ -129,7 +129,7 @@ tools/build_index.py     # 索引生成器
 
 ## 当前收录（452 款）
 
-索引：`index.json`（rev 2026122118）· 商店版本 v1.3.0
+索引：`index.json`（rev 2026122119）· 商店版本 v1.3.1
 
 安装包全部逐个核对了包名、版本号、minSdk、签名证书与 SHA-256：测试密钥签名（AOSP / HTC 公开测试证书）、debuggable、版本与说明不符、重复或改包的条目一律不上架。2026-12 这批新增条目取自老豆荚（oldpods.cn）原件，仓库只做索引与分发，不重签、不改包。
 
@@ -173,7 +173,7 @@ tools/build_index.py     # 索引生成器
 | Google 计算器 | 8.2 (453324893) | `com.google.android.calculator` | 科学计算 · 单位换算 |
 | Google 通讯录 | 3.57.1.406937374 | `com.google.android.contacts` | 联系人 · 备份 |
 | LiquidIsland | 1.4.0 | `com.example.liquidisland` | 安卓7+ · 9.3MB |
-| MT 管理器 | 2.19.0 | `bin.mt.plus` | APK 编辑 · 文件管理 |
+| MT 管理器 | 2.26.1 | `bin.mt.plus` | APK 编辑 · 文件管理 |
 | My APK | 2.6.6 | `com.andatsoft.myapk.fwa` | 安卓4.1+ · 4.5MB |
 | Old AI Chat Open | 1.6 | `com.oac.nazhiyazi.op.lg` | 安卓2.1+ · 2.1MB |
 | Photo Editor | 1.3.18.2 | `com.iudesk.android.photo.editor` | 安卓2.2+ · 32位 · 2.0MB |
@@ -182,7 +182,7 @@ tools/build_index.py     # 索引生成器
 | ScreenLight | 1.2.4 | `com.workpail.flashlight` | 安卓2.1+ · 32位 · 106KB |
 | TTS 引擎 | 0.2_202212201955 | `me.ag2s.tts` | 离线文字转语音 |
 | TWRP | 1.22 | `me.twrp.twrpapp` | TWRP 官方客户端 |
-| ZArchiver | 0.8.5 | `ru.zdevs.zarchiver` | 压缩包管理 |
+| ZArchiver | 1.0.10 | `ru.zdevs.zarchiver` | 压缩包管理 |
 | 互传 | 6.4.4.8 | `com.vivo.easyshare` | vivo 官方互传 |
 | 关机重启 | 3.2 | `com.huangxj.reboot` | 一键关机 / 重启 |
 | 分屏互动 | 1.0 | `com.lrshared` | 双窗口分屏 |
@@ -200,19 +200,19 @@ tools/build_index.py     # 索引生成器
 | 应用宝 | 9.0.2 | `com.tencent.android.qqdownloader` | 腾讯应用市场 |
 | 开发者选项 | 1.0 | `com.xiehao.developer` | 直达开发设置 |
 | 微思应用商店 | 4.1 | `com.wys.appmarket` | 安卓4.4+ · 15.1MB |
-| 拼多多 | 7.58.0 | `com.xunmeng.pinduoduo` | 安卓4.4+ · 2.5MB |
+| 拼多多 | 7.68.0 | `com.xunmeng.pinduoduo` | 安卓4.4+ · 2.5MB |
 | 新机表 | 1.13.2 | `app.xunxun.homeclock` | 安卓2.3+ · 1.4MB |
 | 方向控制 | 11.0 | `com.tile.rotation` | 安卓4.1+ · 14KB |
 | 时钟日历 | 1.6.0 | `com.clockcalendar.watch` | 闹钟 · 日历 · 秒表 · 节气 |
 | 测噪器 | 1.0 | `com.vanceinfo.detector` | 安卓1.6+ · 32位 · 577KB |
 | 淘宝 | 10.2.10.1106 | `com.taobao.taobao` | 安卓4.3+ · 32位 · 4.8MB |
-| 清浊 | newYear | `com.farplace.qingzhuo` | 一键清理 · 规则自定义 |
+| 清浊 | 2.1.8-1 | `com.farplace.qingzhuo` | 一键清理 · 规则自定义 |
 | 画世界Pro | 1.4.1 | `net.huanci.hsjpro` | 安卓4.4+ · 14.5MB |
 | 百度地圖 | 7.0.0 | `com.baidu.BaiduMap` | 安卓2.1+ · 32位 · 17.5MB |
 | 百度手机助手 | 9.6.2.8 | `com.baidu.appsearch` | 百度应用市场 |
 | 短信备份 | 1.2.0 | `com.thinkyeah.message` | 短信导出与还原 |
 | 联想日历 | 2.19.240.150323.aef50fe_PRC | `com.lenovo.android.calendar` | 月历 · 农历 · 提醒 |
-| 豌豆荚 | 6.13.31 | `com.wandoujia.phoenix2` | 老牌应用市场 |
+| 豌豆荚 | 8.3.11.2 | `com.wandoujia.phoenix2` | 老牌应用市场 |
 | 超级兔子系统评测 | 1.0 | `com.antutu.ABenchMark` | 安卓1.6+ · 32位 · 727KB |
 | 超级截屏 | 5.0.8.8 | `com.tianxingjian.screenshot` | 截屏 · 录屏 · 标注 |
 | 锤子时钟 | 1.4.1 | `com.smartisan.clock` | 安卓4+ · 32位 · 7.4MB |
@@ -230,7 +230,7 @@ tools/build_index.py     # 索引生成器
 | CCRMusic | 3.2 | `com.ccnmusic.web` | 安卓4+ · 1.8MB |
 | CRMusic | v4-r7 | `com.crmusic.legacy` | 安卓1.6+ · 237KB |
 | DN相册 | 1.0 | `com.smartalbum.gallery` | 安卓4.2+ · 2.6MB |
-| KeydroidX 音乐 | 1.2.0 | `io.github.cctyl.keydroidx.music` | 安卓4.4+ · 9.5MB |
+| KeydroidX 音乐 | 1.3.0 | `io.github.cctyl.keydroidx.music` | 安卓4.4+ · 9.5MB |
 | LX Music | 1.8.4 | `cn.toside.music.mobile` | 音乐 · 多源 · 无损 |
 | LocalSend | 1.15.1.6fix | `org.localsend.localsend_app.android44` | 安卓4.4+ · 32位 · 12.2MB |
 | MJ | 1.0.2 | `io.github.woods_marshes.mj` | 安卓7+ · 9.6MB |
@@ -241,7 +241,7 @@ tools/build_index.py     # 索引生成器
 | OPlayer Lite | 2.1.01 | `com.olimsoft.android.oplayer` | 安卓2.3+ · 32位 · 14.1MB |
 | OTTOhub | 0.3.2 | `cn.ottohub.oh2013` | 安卓1.5+ · 8.1MB |
 | Old photos | 1.0 | `com.oldphotos.app` | 安卓2.3+ · 32位 · 157KB |
-| QQ音乐 | 2.3.1.1440 | `com.tencent.qqmusic` | 安卓1.6+ · 32位 · 3.0MB |
+| QQ音乐 | 7.9.5.16 | `com.tencent.qqmusic` | 安卓1.6+ · 32位 · 3.0MB |
 | RainyMusic | 3.0-Beta1 | `top.rainy.music` | 安卓2.3+ · 537KB |
 | Spirit UL | May5 | `com.mikersmicros.fm_unlock` | 安卓2.1+ · 32位 · 588KB |
 | VLC | 3.6.5 | `org.videolan.vlc` | 全格式播放器 |
@@ -251,14 +251,14 @@ tools/build_index.py     # 索引生成器
 | notPipe | 0.3.0 | `io.github.gohoski.notpipe` | 安卓1.5+ · 32位 · 122KB |
 | nyplayer | 2.1.3 | `org.rpawdev.nyplayer` | 安卓5+ · 712KB |
 | 千千静听 | 2.1.0 | `com.ting.mp3.qianqian.android` | 经典本地音乐播放器 |
-| 原键鼠标 | 1.1 | `io.github.cctyl.keydroidx.focus` | 安卓4.4+ · 5.6MB |
+| 原键鼠标 | 1.2 | `io.github.cctyl.keydroidx.focus` | 安卓4.4+ · 5.6MB |
 | 听听广播 | 2.2.2 | `net.joydao.radio` | 电台 · 全国广播 · 收藏 |
 | 哔哩哔哩 | 6.53.0 | `tv.danmaku.bili` | B 站官方客户端（v7a 版） |
-| 哔哩哔哩手表版 | 2.9.221 | `com.bili.watch` | 信息流 · 弹幕 · 直播 · 后台播 |
+| 哔哩哔哩手表版 | 2.9.226 | `com.bili.watch` | 信息流 · 弹幕 · 直播 · 后台播 |
 | 哔哩音乐 | 1.0.0 | `com.example.bilimusic` | 安卓4.4+ · 13.2MB |
 | 喜马拉雅 | 9.3.79.3 | `com.ximalaya.ting.android` | 有声书 · 播客 · 电台 |
 | 嗶哩經典-Legacy解碼包 | 1.4 | `tv.biliclassic.libnovfp` | 安卓1+ · 32位 · 1.1MB |
-| 好看视频 | 2.7.0.2 | `com.baidu.haokan` | 安卓4.1+ · 32位 · 6.0MB |
+| 好看视频 | 5.18.0.20 | `com.baidu.haokan` | 安卓4.1+ · 32位 · 6.0MB |
 | 微思应用商店 3.7.2-CE | 3.7.2-CE | `com.qx.wysappmarket` | 安卓7+ · 7.9MB |
 | 快手 | 4.53.1.100099 | `com.kwai.mercury` | 安卓4+ · 10.4MB |
 | 快手 10.5.31.26318 | 10.5.31.26318 | `com.smile.gifmaker` | 安卓4.3+ · 32位 · 11.8MB |
@@ -266,7 +266,7 @@ tools/build_index.py     # 索引生成器
 | 快牙 5.9.8 (US) | 5.9.8 (US) | `com.dewmobile.kuaiya.play` | 安卓4.1+ · 15.0MB |
 | 愛奇藝視頻 | 6.8.1 | `com.qiyi.video` | 安卓4+ · 32位 · 10.5MB |
 | 抖音PadPC | 1.5.0 | `com.douyiesin.pcpad` | 安卓6+ · 13.7MB |
-| 抖音极速版 | 1.8.0 | `com.ss.android.ugc.aweme.lite` | 安卓4.1+ · 32位 · 13.1MB |
+| 抖音极速版 | 10.8.0 | `com.ss.android.ugc.aweme.lite` | 安卓4.1+ · 32位 · 13.1MB |
 | 抖音短视频 | 16.2.0 | `com.ss.android.ugc.aweme` | 安卓4.2+ · 32位 · 16.2MB |
 | 文件动力 | 1.0 | `cn.opda.android.smartfilemanager` | 安卓2.1+ · 32位 · 1.5MB |
 | 星火电视 | 1.0.50 | `com.aesq.iwzhe` | 海外电视直播 |
@@ -370,7 +370,7 @@ tools/build_index.py     # 索引生成器
 | 超级玛丽3 | 2022.06.02.16 | `cc.game.emu_nes.cjml3` | 安卓4+ · 5.8MB |
 | 超级玛丽旗舰版 | 1.5.1 | `com.strawhat.mario` | 安卓1.6+ · 32位 · 11.4MB |
 | 跳一跳 | 1.0 | `com.android.xgtytdjyx` | 安卓4+ · 32位 · 6.6MB |
-| 软天空 | 7.0.2 | `com.rtk.app` | 安卓4.4+ · 32位 · 17.2MB |
+| 软天空 | 8.7.3 | `com.rtk.app` | 安卓4.4+ · 32位 · 17.2MB |
 | 飞机 | 1.0 | `appinventor.ai_admin.feijidazhan` | 安卓4+ · 4.7MB |
 
 ### 桌面（43）
@@ -439,7 +439,7 @@ tools/build_index.py     # 索引生成器
 
 | 应用 | 版本 | 包名 | 说明 |
 | --- | --- | --- | --- |
-| 360卫士 | 4.0.0 | `com.qihoo360.mobilesafe` | 安卓2.1+ · 32位 · 9.6MB |
+| 360卫士 | 6.2.3 | `com.qihoo360.mobilesafe` | 安卓2.1+ · 32位 · 9.6MB |
 | 360卫士 1.0.0 | 1.0.0 | `com.qihoo360.mobilesafe_lite` | 安卓2.2+ · 32位 · 4.9MB |
 | 360超级ROOT | 6.6.2 | `com.qihoo.permmgr` | 安卓2.2+ · 32位 · 4.0MB |
 | Absolute Blocks | 1.3.9 | `com.herocraft.game.absolute_tris_` | 安卓1.5+ · 1.1MB |
@@ -481,7 +481,7 @@ tools/build_index.py     # 索引生成器
 | 哔哩终端 | 2.9.3-fix | `com.RobinNotBad.BiliClient` | 安卓4+ · 32位 · 9.6MB |
 | 天气 1.0.6 | 1.0.6 | `com.tianqiwhite` | 安卓4.1+ · 32位 · 6.2MB |
 | 字体缩放器 | 2.1 | `com.cz.mfs` | 免 root 改字体大小 |
-| 安卓优化大师 | 1.2.11 | `cn.opda.a.phonoalbumshoushou` | 安卓1.6+ · 32位 · 1.0MB |
+| 安卓优化大师 | 3.4.0 | `cn.opda.a.phonoalbumshoushou` | 安卓1.6+ · 32位 · 1.0MB |
 | 安卓悬浮球 | 1.0.0 | `com.qznet.floatball` | 快捷操作悬浮球 |
 | 安狗狗管家 | 3.5.15 | `com.zxly.assist` | 安卓2.3+ · 6.4MB |
 | 局域网分享 | 4.4 | `top.fols.aapp.socketfilelistserver` | 安卓4.4+ · 2.0MB |
@@ -512,7 +512,7 @@ tools/build_index.py     # 索引生成器
 | 应用 | 版本 | 包名 | 说明 |
 | --- | --- | --- | --- |
 | 360手机助手 | 5.1.91 | `com.qihoo.appstore` | 安卓2.3+ · 32位 · 6.3MB |
-| AIDA64 | 1.48 | `com.finalwire.aida64` | 安卓2.1+ · 32位 · 5.5MB |
+| AIDA64 | 1.98 | `com.finalwire.aida64` | 安卓2.1+ · 32位 · 5.5MB |
 | Bedlam | 1.7.1 | `ru.shapovalov.bedlam` | 代理客户端 · 订阅 · 分流 |
 | Cellmapper基站地图 | 5.6.5 | `cellmapper.net.cellmapper` | 安卓7+ · 7.2MB |
 | Coverage | 6.3.0 | `net.pinpointglobal.surveyapp` | 安卓4.4+ · 10.0MB |
@@ -524,7 +524,7 @@ tools/build_index.py     # 索引生成器
 | WiFi万能钥匙 | 4.2.12 | `com.snda.wifilocating` | 安卓2.2+ · 32位 · 10.7MB |
 | 云析 | 1.2.6 | `com.yunx.app` | 安卓6+ · 17.2MB |
 | 华为应用市场 | 7.2.3.303 | `com.huawei.appmarket` | 安卓4+ · 32位 · 7.0MB |
-| 天气通 | 2.0.1 | `sina.mobile.tianqitong` | 安卓2.1+ · 5.1MB |
+| 天气通 | 3.25 | `sina.mobile.tianqitong` | 安卓2.1+ · 5.1MB |
 | 快速記事本 | 1.4.4 | `com.taxaly.noteme` | 安卓1.6+ · 32位 · 351KB |
 | 掌上百度 | 3.0.0.3 | `bdmobile.android.app` | 安卓2.1+ · 32位 · 7.6MB |
 | 掌閱iReader | 4.1.0 | `com.chaozh.iReaderBJFY` | 安卓2.3+ · 32位 · 9.1MB |
@@ -552,7 +552,7 @@ tools/build_index.py     # 索引生成器
 | UC 浏览器 | 11.9.2.972 | `com.UCMobile` | 小说 · 视频 · 下载 |
 | UC瀏覽器 | 7.0.3 | `com.uc.browser` | 安卓1.5+ · 32位 · 1.4MB |
 | Via | 6.9.0.beta | `mark.via.gp` | 安卓4+ · 3.9MB |
-| Via 浏览器 | 7.1.0 | `mark.via` | 极简浏览器 · 广告拦截 |
+| Via 浏览器 | 7.3.3 | `mark.via` | 极简浏览器 · 广告拦截 |
 | X浏览器 | 5.5.0 | `com.xbrowser.play` | 安卓7+ · 2.8MB |
 | 冒泡浏览器 | 4.0.10 | `com.skymobi.browser` | 安卓2.2+ · 32位 · 1.8MB |
 | 微服器 | 1.0.17 | `com.micro.server` | 安卓4.4+ · 32位 · 10.7MB |
@@ -569,14 +569,14 @@ tools/build_index.py     # 索引生成器
 | --- | --- | --- | --- |
 | Microsoft Outlook | 4.2044.3 | `com.microsoft.office.outlook` | 邮件 · 日历 · 附件 |
 | Outlook Lite | 3.59.0-minApi22 | `com.microsoft.outlooklite` | 轻量邮件客户端 |
-| WPS Office | 9.0 | `cn.wps.moffice_eng` | 安卓4+ · 32位 · 17.4MB |
+| WPS Office | 11.0 | `cn.wps.moffice_eng` | 安卓4+ · 32位 · 17.4MB |
 | 日历 | 1.4.50.Develop_AW_Calendar_J31_Gcceb332_D24bc90fd | `com.xtc.calendar` | 安卓4.4+ · 32位 · 3.7MB |
 | 智器阅读 | 7.4.1 | `com.smartdevices` | 安卓2.3+ · 32位 · 7.7MB |
 | 极简日历 | 1.0.20151008.8f20263 | `com.jeejen.calendar` | 安卓2.2+ · 32位 · 2.4MB |
 | 蓝奏云 | 0.0.15 | `com.lanzou.gwa` | 安卓2.3+ · 32位 · 1.1MB |
 | 锤子日历 | 1.8 | `com.chuizirili.SS` | 安卓4+ · 32位 · 6.7MB |
 | 電子郵件 | 2.403 | `com.fsck.k9` | 安卓1.5+ · 747KB |
-| 静读天下专业版 | 3.0.6 | `com.flyersoft.moonreaderp` | 安卓2.2+ · 32位 · 8.2MB |
+| 静读天下专业版 | 6.5 | `com.flyersoft.moonreaderp` | 安卓2.2+ · 32位 · 8.2MB |
 
 ### 学习（17）
 
@@ -608,11 +608,11 @@ tools/build_index.py     # 索引生成器
 | 唱歌合成器 | 1.1 | `com.xieyan.sing` | 安卓1.5+ · 7.2MB |
 | 天行输入法 | 3.7.7 | `com.sinovoice.tianxinginput` | 安卓2.2+ · 32位 · 13.2MB |
 | 搜狗输入法 | 10.11.4 | `com.sohu.inputmethod.sogou` | 26 键 · 手写 · 语音 |
-| 百度输入法 | 4.2.5.5 | `com.baidu.input` | 26 键 · 手写 · 语音 |
+| 百度输入法 | 6.8.1.4 | `com.baidu.input` | 26 键 · 手写 · 语音 |
 | 百度输入法 PAD 版 | 3.0.5.6 | `com.baidu.padinput` | 平板布局 · 悬浮键盘 |
-| 腕语输入法 | 1.8.1 | `com.wanyu.ime` | 26 键拼音 · 词库 · 主题 |
+| 腕语输入法 | 1.10.1 | `com.wanyu.ime` | 26 键拼音 · 词库 · 主题 |
 | 触宝输入法V5 | 5.1.3 | `com.cootek.smartinputv5` | 安卓1.6+ · 32位 · 4.2MB |
-| 讯飞输入法 | 5.0.1700 | `com.iflytek.inputmethod` | 安卓2+ · 32位 · 9.0MB |
+| 讯飞输入法 | 8.1.7413 | `com.iflytek.inputmethod` | 安卓2+ · 32位 · 9.0MB |
 | 讯飞输入法 | 4.0.1419-CMCC | `com.iflytek.inputmethod.oem` | 安卓1.5+ · 32位 · 6.2MB |
 | 讯飞输入法ColorOS版 | 4.1.1541 | `com.iflytek.inputmethod.oppo` | 安卓1.6+ · 32位 · 8.9MB |
 | 谷歌拼音输入法 | 4.5.2.193126728-armeabi-v7a | `com.google.android.inputmethod.pinyin` | 安卓4.2+ · 32位 · 17.7MB |
@@ -656,7 +656,7 @@ tools/build_index.py     # 索引生成器
 | QQ影音 | 2.1.436 | `com.tencent.research.drop` | 安卓2.1+ · 32位 · 7.0MB |
 | dpmiao | v0.0.21 | `com.rpawdev.dpmiao` | 安卓5+ · 229KB |
 | 今日头条 | 6.1.7 | `com.ss.android.article.news` | 安卓4+ · 32位 · 14.4MB |
-| 哔哩经典 | 0.4.6 | `tv.biliclassic` | 安卓1.6+ · 32位 · 8.7MB |
+| 哔哩经典 | 0.5.2 | `tv.biliclassic` | 安卓1.6+ · 32位 · 8.7MB |
 | 微博HD | 2.3.2 | `com.sina.weibotab` | 安卓3+ · 32位 · 12.3MB |
 | 手机安全专家正式版 | 1.04 | `com.superdroid.security2` | 安卓1.6+ · 32位 · 842KB |
 | 旧聊 | 1.3.61 | `com.im.oldchat` | 安卓2.3+ · 3.3MB |
