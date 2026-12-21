@@ -127,29 +127,29 @@ tools/build_index.py     # 索引生成器
 
 商店只做「索引 + 下载 + 调系统安装器」，不修改、不重签任何第三方安装包；各应用的签名、更新逻辑仍由原项目负责。
 
-## 当前收录（464 款）
+## 当前收录（457 款）
 
-索引：`index.json`（rev 2026122120）· 商店版本 v1.3.2
+索引：`index.json`（rev 2026122121）· 商店版本 v1.3.3
 
 安装包全部逐个核对了包名、版本号、minSdk、签名证书与 SHA-256：测试密钥签名（AOSP / HTC 公开测试证书）、debuggable、版本与说明不符、重复或改包的条目一律不上架。2026-12 这批新增条目取自老豆荚（oldpods.cn）原件，仓库只做索引与分发，不重签、不改包。
 
 | 分类 | 数量 |
 | --- | --- |
-| 工具 | 68 |
-| 影音 | 69 |
-| 游戏 | 79 |
+| 工具 | 65 |
+| 影音 | 68 |
+| 游戏 | 78 |
 | 桌面 | 43 |
 | 效率 | 9 |
 | 系统 | 67 |
 | 网络 | 22 |
 | 浏览 | 25 |
-| 办公 | 12 |
+| 办公 | 10 |
 | 学习 | 19 |
 | 输入 | 12 |
 | 图像 | 24 |
 | 社区 | 15 |
 
-### 工具（68）
+### 工具（65）
 
 | 应用 | 版本 | 包名 | 说明 |
 | --- | --- | --- | --- |
@@ -162,7 +162,6 @@ tools/build_index.py     # 索引生成器
 | ApowerMirror | 1.7.29 | `com.apowersoft.mirror` | 手机投屏到电脑 |
 | AppChina - 应用汇 | 0.9.9600 | `com.yingyonghui.market` | 安卓1.5+ · 32位 · 841KB |
 | Authenticator | 7.0 | `com.google.android.apps.authenticator2` | 两步验证码 |
-| B站日常 | 1.0 | `com.doubao.bilitask` | 一键升经验 |
 | CX 文件管理器 | 2.4.2 | `com.cxinventor.file.explorer` | 双栏 · 免 root |
 | Cloud Print | 1.47 | `com.google.android.apps.cloudprint` | Google 云打印 |
 | DevCheck | 4.66 | `flar2.devcheck` | 安卓4.1+ · 32位 · 7.5MB |
@@ -184,7 +183,6 @@ tools/build_index.py     # 索引生成器
 | TTS 引擎 | 0.2_202212201955 | `me.ag2s.tts` | 离线文字转语音 |
 | TWRP | 1.22 | `me.twrp.twrpapp` | TWRP 官方客户端 |
 | ZArchiver | 1.0.10 | `ru.zdevs.zarchiver` | 压缩包管理 |
-| 云盘 | 1.0 | `com.yunpan.client` | 私有云盘客户端 · 多账号 |
 | 互传 | 6.4.4.8 | `com.vivo.easyshare` | vivo 官方互传 |
 | 关机重启 | 3.2 | `com.huangxj.reboot` | 一键关机 / 重启 |
 | 分屏互动 | 1.0 | `com.lrshared` | 双窗口分屏 |
@@ -215,14 +213,13 @@ tools/build_index.py     # 索引生成器
 | 百度手机助手 | 9.6.2.8 | `com.baidu.appsearch` | 百度应用市场 |
 | 短信备份 | 1.2.0 | `com.thinkyeah.message` | 短信导出与还原 |
 | 联想日历 | 2.19.240.150323.aef50fe_PRC | `com.lenovo.android.calendar` | 月历 · 农历 · 提醒 |
-| 视频压缩 | 1.0 | `com.vidmini.compress` | 转格式 · 降画质 · 多档位 |
 | 豌豆荚 | 8.3.11.2 | `com.wandoujia.phoenix2` | 老牌应用市场 |
 | 超级兔子系统评测 | 1.0 | `com.antutu.ABenchMark` | 安卓1.6+ · 32位 · 727KB |
 | 超级截屏 | 5.0.8.8 | `com.tianxingjian.screenshot` | 截屏 · 录屏 · 标注 |
 | 锤子时钟 | 1.4.1 | `com.smartisan.clock` | 安卓4+ · 32位 · 7.4MB |
 | 音效大全 | 1.0 | `com.amewong.isound` | 安卓1.5+ · 32位 · 1003KB |
 
-### 影音（69）
+### 影音（68）
 
 | 应用 | 版本 | 包名 | 说明 |
 | --- | --- | --- | --- |
@@ -236,7 +233,6 @@ tools/build_index.py     # 索引生成器
 | DN相册 | 1.0 | `com.smartalbum.gallery` | 安卓4.2+ · 2.6MB |
 | KeydroidX 音乐 | 1.3.0 | `io.github.cctyl.keydroidx.music` | 安卓4.4+ · 9.5MB |
 | LX Music | 1.8.4 | `cn.toside.music.mobile` | 音乐 · 多源 · 无损 |
-| LightTube | 1.0 | `com.lighttube.watch` | B站 + YouTube 双站客户端 |
 | LocalSend | 1.15.1.6fix | `org.localsend.localsend_app.android44` | 安卓4.4+ · 32位 · 12.2MB |
 | MJ | 1.0.2 | `io.github.woods_marshes.mj` | 安卓7+ · 9.6MB |
 | MX Player Pro | 1.8.0.nightly.20151103 | `com.mxtech.videoplayer.pro` | 安卓2.3+ · 32位 · 12.7MB |
@@ -296,7 +292,7 @@ tools/build_index.py     # 索引生成器
 | 音乐下载器 | 2.0.0.build.6 | `org.meoproj.musicdownloader` | 多平台音乐下载 |
 | 音频剪辑 | 2.01.03.0805 | `audioeditor.musiceditor.soundeditor.songeditor` | 剪切 · 合并 · 变声 |
 
-### 游戏（79）
+### 游戏（78）
 
 | 应用 | 版本 | 包名 | 说明 |
 | --- | --- | --- | --- |
@@ -377,7 +373,6 @@ tools/build_index.py     # 索引生成器
 | 超级玛丽旗舰版 | 1.5.1 | `com.strawhat.mario` | 安卓1.6+ · 32位 · 11.4MB |
 | 跳一跳 | 1.0 | `com.android.xgtytdjyx` | 安卓4+ · 32位 · 6.6MB |
 | 软天空 | 8.7.3 | `com.rtk.app` | 安卓4.4+ · 32位 · 17.2MB |
-| 钓鱼助手 | 1.2 | `com.fishball.assist` | 星布谷地 · 自动收线 |
 | 飞机 | 1.0 | `appinventor.ai_admin.feijidazhan` | 安卓4+ · 4.7MB |
 
 ### 桌面（43）
@@ -571,18 +566,16 @@ tools/build_index.py     # 索引生成器
 | 百度浏览器 | 5.6.4.201 | `com.baidu.browser.apps_sj` | 安卓2.1+ · 8.1MB |
 | 飞视浏览器 | 4.41 | `com.ifacetv.browser` | 安卓4.1+ · 9.8MB |
 
-### 办公（12）
+### 办公（10）
 
 | 应用 | 版本 | 包名 | 说明 |
 | --- | --- | --- | --- |
 | Microsoft Outlook | 4.2044.3 | `com.microsoft.office.outlook` | 邮件 · 日历 · 附件 |
 | Outlook Lite | 3.59.0-minApi22 | `com.microsoft.outlooklite` | 轻量邮件客户端 |
 | WPS Office | 11.0 | `cn.wps.moffice_eng` | 安卓4+ · 32位 · 17.4MB |
-| 手表办公 | 1.53.0 | `com.watchoffice.suite` | WPS 三件套 · 离线编辑 |
 | 日历 | 1.4.50.Develop_AW_Calendar_J31_Gcceb332_D24bc90fd | `com.xtc.calendar` | 安卓4.4+ · 32位 · 3.7MB |
 | 智器阅读 | 7.4.1 | `com.smartdevices` | 安卓2.3+ · 32位 · 7.7MB |
 | 极简日历 | 1.0.20151008.8f20263 | `com.jeejen.calendar` | 安卓2.2+ · 32位 · 2.4MB |
-| 腕上办公 | 1.8.0 | `com.watch.office` | 日历 · 日程 · 图表 · 联系人 |
 | 蓝奏云 | 0.0.15 | `com.lanzou.gwa` | 安卓2.3+ · 32位 · 1.1MB |
 | 锤子日历 | 1.8 | `com.chuizirili.SS` | 安卓4+ · 32位 · 6.7MB |
 | 電子郵件 | 2.403 | `com.fsck.k9` | 安卓1.5+ · 747KB |

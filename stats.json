@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21T20:06:22+08:00",
+ "updated": "2026-12-21T20:33:14+08:00",
  "weekWindowDays": 7,
  "apps": {
   "clockcalendar": {
@@ -46,93 +46,44 @@
    "last": ""
   },
   "landrop": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "watchoffice": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "wristoffice": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "wsproxy": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "physicslab": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "lighttube": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "watchdict": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "yunpan": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "bilitask": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "fishing": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "vidcompress": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "liteplayer": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "fileworkshop": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },

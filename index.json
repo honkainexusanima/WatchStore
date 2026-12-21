@@ -3,7 +3,7 @@
  "name": "腕表商店",
  "repo": "honkainexusanima/WatchStore",
  "updated": "2026-12-21",
- "rev": "2026122120",
+ "rev": "2026122121",
  "apps": [
   {
    "id": "clockcalendar",
@@ -586,50 +586,6 @@
    ]
   },
   {
-   "id": "watchoffice",
-   "name": "手表办公",
-   "pkg": "com.watchoffice.suite",
-   "category": "办公",
-   "tagline": "WPS 三件套 · 离线编辑",
-   "desc": "手表端离线办公三件套：文字、表格、演示，离线复刻 WPS 的编辑能力，按 240×320 小屏重做操作区，本地新建保存、撤销重做、查找替换，内置软件更新检查。",
-   "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.watchoffice.suite.png",
-   "developer": "honkainexusanima · GitHub",
-   "versionCode": 54,
-   "versionName": "1.53.0",
-   "size": 106788,
-   "sha256": "d6cfcc67d4111206dc47fde7fec1b673d7a3d30f41b629f6f7383184a2670a92",
-   "updated": "2026-12-21",
-   "minSdk": 21,
-   "notes": "1.53.0\n· 文字 / 表格 / 演示三件套离线编辑\n· 240×320 小屏布局\n· 内置更新检查",
-   "urls": [
-    "https://aka.doubaocdn.com/s/j0fiL2Uetm",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-m/com.watchoffice.suite-54.apk"
-   ],
-   "history": []
-  },
-  {
-   "id": "wristoffice",
-   "name": "腕上办公",
-   "pkg": "com.watch.office",
-   "category": "办公",
-   "tagline": "日历 · 日程 · 图表 · 联系人",
-   "desc": "小屏办公套件合集：计算器、日历、日程、世界时钟、图表（柱状/折线/饼/雷达等十余种）、云文档与联系人，单包 78KB，无第三方依赖。",
-   "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.watch.office.png",
-   "developer": "honkainexusanima · GitHub",
-   "versionCode": 9,
-   "versionName": "1.8.0",
-   "size": 78301,
-   "sha256": "be3e7fdaaa20c9e7a79c3071fd16776059f5e52f999af3502c0f4c7e3f9fd806",
-   "updated": "2026-12-21",
-   "minSdk": 21,
-   "notes": "1.8.0\n· 计算器 / 日历 / 日程 / 世界时钟\n· 十余种图表\n· 云文档与本地文件、联系人",
-   "urls": [
-    "https://aka.doubaocdn.com/s/kvqUV7Rm68",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-m/com.watch.office-9.apk"
-   ],
-   "history": []
-  },
-  {
    "id": "wsproxy",
    "name": "WSProxy",
    "pkg": "com.wsproxy.app",
@@ -674,28 +630,6 @@
    "history": []
   },
   {
-   "id": "lighttube",
-   "name": "LightTube",
-   "pkg": "com.lighttube.watch",
-   "category": "影音",
-   "tagline": "B站 + YouTube 双站客户端",
-   "desc": "低配手表专用的轻量双站客户端：哔哩哔哩与 YouTube 合一，纯 Java 零三方依赖，内置深色模式，支持 Android 4.0 起的老设备。",
-   "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.lighttube.watch.png",
-   "developer": "honkainexusanima · GitHub",
-   "versionCode": 1,
-   "versionName": "1.0",
-   "size": 340969,
-   "sha256": "0b19f0a03f258a29595d1f31f6a864cf2038a42408eef052d21b3078ccff2d0f",
-   "updated": "2026-12-21",
-   "minSdk": 14,
-   "notes": "1.0\n· B站 / YouTube 双站\n· 支持 Android 4.0+、armeabi-v7a",
-   "urls": [
-    "https://aka.doubaocdn.com/s/wtEPjSO1sN",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-m/com.lighttube.watch-1.apk"
-   ],
-   "history": []
-  },
-  {
    "id": "watchdict",
    "name": "英汉手表词典",
    "pkg": "com.doubao.watchdict",
@@ -714,94 +648,6 @@
    "urls": [
     "https://aka.doubaocdn.com/s/SbdL8L1xot",
     "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-m/com.doubao.watchdict-1.apk"
-   ],
-   "history": []
-  },
-  {
-   "id": "yunpan",
-   "name": "云盘",
-   "pkg": "com.yunpan.client",
-   "category": "工具",
-   "tagline": "私有云盘客户端 · 多账号",
-   "desc": "自建私有云盘的安卓客户端（30KB WebView 壳）：连自己的服务器，多账号保存与一键切换，文件夹与多级目录、上传下载与预览，账号与网页版互通。",
-   "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.yunpan.client.png",
-   "developer": "honkainexusanima · GitHub",
-   "versionCode": 1,
-   "versionName": "1.0",
-   "size": 29145,
-   "sha256": "30a906e246bfc207038b1ba7603d97de3bc0b43173494ab068233faa5480836a",
-   "updated": "2026-12-21",
-   "minSdk": 21,
-   "notes": "1.0\n· 多账号切换\n· 文件夹 / 多级目录 / 上传下载",
-   "urls": [
-    "https://aka.doubaocdn.com/s/VAwXU8PfES",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-m/com.yunpan.client-1.apk"
-   ],
-   "history": []
-  },
-  {
-   "id": "bilitask",
-   "name": "B站日常",
-   "pkg": "com.doubao.bilitask",
-   "category": "工具",
-   "tagline": "一键升经验",
-   "desc": "36KB 小工具：点一次按钮，通过无障碍节点与手势替你在 B 站客户端完成每日经验任务（进任务页、看视频、分享、可选投币、领经验签到），不需要账号密码。",
-   "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.doubao.bilitask.png",
-   "developer": "honkainexusanima · GitHub",
-   "versionCode": 1,
-   "versionName": "1.0",
-   "size": 36432,
-   "sha256": "d2bb44fdac5112fecd8260fdcdbbd1bfdd04ebf67c8d78b2a809e8acc2e0c65e",
-   "updated": "2026-12-21",
-   "minSdk": 26,
-   "notes": "1.0\n· 无障碍一键跑完每日经验\n· 可选用投币、自动签到",
-   "urls": [
-    "https://aka.doubaocdn.com/s/gwUlTFiWTG",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-m/com.doubao.bilitask-1.apk"
-   ],
-   "history": []
-  },
-  {
-   "id": "fishing",
-   "name": "钓鱼助手",
-   "pkg": "com.fishball.assist",
-   "category": "游戏",
-   "tagline": "星布谷地 · 自动收线",
-   "desc": "钓鱼小游戏辅助：用无障碍手势模拟长按与点按完成自动收线，开启后即时生效，可随时在系统设置里关闭，不含任何账号与网络请求。",
-   "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.fishball.assist.png",
-   "developer": "honkainexusanima · GitHub",
-   "versionCode": 1,
-   "versionName": "1.2",
-   "size": 37444,
-   "sha256": "9d3219fac1ab8113b9d1f679d3b30c025f23b4f570fffca2db36a7af040a550d",
-   "updated": "2026-12-21",
-   "minSdk": 26,
-   "notes": "1.2\n· 自动收线\n· 仅本地手势模拟，无联网",
-   "urls": [
-    "https://aka.doubaocdn.com/s/aPzoDEHUMd",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-m/com.fishball.assist-1.apk"
-   ],
-   "history": []
-  },
-  {
-   "id": "vidcompress",
-   "name": "视频压缩",
-   "pkg": "com.vidmini.compress",
-   "category": "工具",
-   "tagline": "转格式 · 降画质 · 多档位",
-   "desc": "本地视频压缩：四档画质（720p/480p/360p/240p）与体积优先、极限压缩模式，可选换容器编码保画质，压缩后直接播放或分享，附最近压缩记录。",
-   "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/com.vidmini.compress.png",
-   "developer": "honkainexusanima · GitHub",
-   "versionCode": 1,
-   "versionName": "1.0",
-   "size": 45521,
-   "sha256": "25a5b9b91f90e9a4acfd18c2c99e0d2f4eb3b106b1d4298c33c52704e4c82644",
-   "updated": "2026-12-21",
-   "minSdk": 23,
-   "notes": "1.0\n· 四档画质 + 体积优先 / 极限压缩\n· 换容器或降码率两种路线\n· 压缩记录",
-   "urls": [
-    "https://aka.doubaocdn.com/s/y4plFbAfqw",
-    "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-m/com.vidmini.compress-1.apk"
    ],
    "history": []
   },
@@ -11929,13 +11775,13 @@
   }
  ],
  "store": {
-  "versionCode": 15,
-  "versionName": "1.3.2",
+  "versionCode": 16,
+  "versionName": "1.3.3",
   "size": 0,
   "sha256": "",
   "urls": [
-   "https://github.com/honkainexusanima/WatchStore/releases/download/v1.3.2/WatchStore-1.3.2.apk"
+   "https://github.com/honkainexusanima/WatchStore/releases/download/v1.3.3/WatchStore-1.3.3.apk"
   ],
-  "notes": "自研应用全量同步：新增 12 款手表应用（手表办公、腕上办公、WSProxy、物理实验室、LightTube、英汉手表词典、云盘、B站日常、钓鱼助手、视频压缩、媒体播放器、文件工坊），局域网快传升到 1.2，哔哩哔哩手表版升到 2.9.227（含兼容版）；全部重新校验包名、版本、签名与 SHA-256。"
+  "notes": "按需求撤回 7 款应用：钓鱼助手、视频压缩、B站日常、腕上办公、手表办公、LightTube、云盘，已从索引与应用列表移除。商店现存 457 款。"
  }
 }
