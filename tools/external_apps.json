@@ -67,25 +67,39 @@
   },
   {
     "id": "wps",
-    "name": "WPS Office",
+    "name": "WPS Office 纯净版",
     "pkg": "cn.wps.moffice_eng",
     "category": "办公",
-    "tagline": "文档 · 表格 · 演示（老设备）",
-    "desc": "经典版金山 WPS Office：Word / Excel / PPT 查看与编辑、PDF 阅读，体积小、依赖低，适配 Android 2.1 及以上的老设备、手表与电视盒子，适合小屏应急查看文档。",
-    "icon": "https://aka.doubaocdn.com/s/bVmilbaSh8",
+    "tagline": "无广告 · 文档编辑",
+    "desc": "WPS Office 纯净版：去广告的文档办公套件，支持 Word/Excel/PPT/PDF 查看与编辑、云同步与投屏，适配低配设备。",
+    "icon": "https://aka.doubaocdn.com/s/eryRSUYMoD",
     "developer": "Kingsoft",
-    "versionCode": 60,
-    "versionName": "5.5.3",
-    "size": 14545005,
-    "sha256": "0adc8f5a97f7cca18ff75bc5f99d987771f2cfb10215aeb755e9131c16df3a15",
+    "versionCode": 94,
+    "versionName": "6.3.3",
+    "size": 20961124,
+    "sha256": "9cd3c964f27a4b6ecfcd6905302d4978c32016e84ffe755468b7ab6f8a30f3bf",
     "updated": "2026-12-21",
-    "minSdk": 7,
-    "notes": "5.5.3\n· 支持 Android 2.1+ 老设备\n· 文档 / 表格 / 演示 / PDF\n· 体积小，占用低",
+    "minSdk": 9,
+    "notes": "6.3.3",
     "urls": [
-      "https://aka.doubaocdn.com/s/wzvoK1ujQG",
-      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12/wps-office-5.5.3.apk"
+      "https://aka.doubaocdn.com/s/hTUgeixH1S",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/wps-6.3.3.apk"
     ],
-    "history": []
+    "history": [
+      {
+        "label": "5.5.3",
+        "versionCode": 60,
+        "versionName": "5.5.3",
+        "size": 14545005,
+        "sha256": "0adc8f5a97f7cca18ff75bc5f99d987771f2cfb10215aeb755e9131c16df3a15",
+        "date": "2026-12-21",
+        "urls": [
+          "https://aka.doubaocdn.com/s/wzvoK1ujQG",
+          "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12/wps-office-5.5.3.apk"
+        ],
+        "notes": "5.5.3\n· 支持 Android 2.1+ 老设备\n· 文档 / 表格 / 演示 / PDF\n· 体积小，占用低"
+      }
+    ]
   },
   {
     "id": "lanyun",
@@ -356,22 +370,36 @@
     "name": "搜狗输入法",
     "pkg": "com.sohu.inputmethod.sogou",
     "category": "输入",
-    "tagline": "26 键拼音 · 手写 · 语音",
-    "desc": "经典轻量版搜狗输入法：26 键拼音、手写、语音输入与词库联想，界面简洁、占用低，兼容 Android 2.1+ 老设备。",
-    "icon": "https://aka.doubaocdn.com/s/YLeCMXbqPQ",
+    "tagline": "26 键 · 手写 · 语音",
+    "desc": "搜狗输入法：26 键拼音、手写、语音输入与云词库联想，支持皮肤与快捷短语，兼容低版本安卓。",
+    "icon": "https://aka.doubaocdn.com/s/AoKw3ik5mM",
     "developer": "第三方 · 原件分发",
-    "versionCode": 150,
-    "versionName": "4.1",
-    "size": 6420590,
-    "sha256": "e8b49c5047e9f338ad00668bd852c6fcc8d699482446f4035c9a54df1dd430b0",
+    "versionCode": 1234,
+    "versionName": "10.11.4",
+    "size": 54452256,
+    "sha256": "3ee7d5be8b20488fe154d294f659e7a1867bb7dff7d170d8af5a184336ee33f9",
     "updated": "2026-12-21",
-    "minSdk": 7,
-    "notes": "4.1",
+    "minSdk": 16,
+    "notes": "10.11.4",
     "urls": [
-      "https://aka.doubaocdn.com/s/A3TmV3N2kt",
-      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/sogou-input-4.1.apk"
+      "https://aka.doubaocdn.com/s/2RyWWsvueE",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/sogou-input-10.11.4.apk"
     ],
-    "history": []
+    "history": [
+      {
+        "label": "4.1",
+        "versionCode": 150,
+        "versionName": "4.1",
+        "size": 6420590,
+        "sha256": "e8b49c5047e9f338ad00668bd852c6fcc8d699482446f4035c9a54df1dd430b0",
+        "date": "2026-12-21",
+        "urls": [
+          "https://aka.doubaocdn.com/s/A3TmV3N2kt",
+          "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/sogou-input-4.1.apk"
+        ],
+        "notes": "4.1"
+      }
+    ]
   },
   {
     "id": "com-UCMobile",
@@ -702,20 +730,34 @@
     "category": "学习",
     "tagline": "图形计算器套件",
     "desc": "GeoGebra 计算器套件：图形、几何、3D、CAS、表格与概率六大模块合一，适合中学到大学数学学习。",
-    "icon": "https://aka.doubaocdn.com/s/UkRKJlYb8f",
+    "icon": "https://aka.doubaocdn.com/s/neUDH4T5g7",
     "developer": "第三方 · 原件分发",
-    "versionCode": 89312,
-    "versionName": "5.2.893.1",
-    "size": 46050779,
-    "sha256": "a9613672de96cd19de5348543d0047866b541cf5211407bc002ce135deab1aca",
+    "versionCode": 92530,
+    "versionName": "5.4.925.3",
+    "size": 43765754,
+    "sha256": "6a95eb24b35c7d9131f5b24b6379aead17f428698513906dc6a2a8676614e9b7",
     "updated": "2026-12-21",
     "minSdk": 23,
-    "notes": "5.2.893.1",
+    "notes": "5.4.925.3",
     "urls": [
-      "https://aka.doubaocdn.com/s/KX4JL6okHZ",
-      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/geogebra-5.2.893.apk"
+      "https://aka.doubaocdn.com/s/jDTAKPcVTN",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/geogebra-5.4.925.apk"
     ],
-    "history": []
+    "history": [
+      {
+        "label": "5.2.893.1",
+        "versionCode": 89312,
+        "versionName": "5.2.893.1",
+        "size": 46050779,
+        "sha256": "a9613672de96cd19de5348543d0047866b541cf5211407bc002ce135deab1aca",
+        "date": "2026-12-21",
+        "urls": [
+          "https://aka.doubaocdn.com/s/KX4JL6okHZ",
+          "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/geogebra-5.2.893.apk"
+        ],
+        "notes": "5.2.893.1"
+      }
+    ]
   },
   {
     "id": "org-meoproj-musicdownloader",
@@ -898,22 +940,36 @@
     "name": "Via 浏览器",
     "pkg": "mark.via",
     "category": "浏览",
-    "tagline": "523KB 极简浏览器",
-    "desc": "Via 浏览器：仅 500 多 KB 的极简浏览器，支持广告拦截、脚本、多标签与下载，启动极快。",
-    "icon": "",
+    "tagline": "极简浏览器 · 广告拦截",
+    "desc": "Via 浏览器：体积小巧的极简浏览器，支持广告拦截、脚本、多标签与下载管理，启动飞快。",
+    "icon": "https://aka.doubaocdn.com/s/8sXjwVQTdY",
     "developer": "第三方 · 原件分发",
-    "versionCode": 20200428,
-    "versionName": "3.9.10",
-    "size": 536170,
-    "sha256": "d32c479cb8005d2d049e7a1696613fb1364a73e24032c326a0cca83931ddd486",
+    "versionCode": 20260410,
+    "versionName": "7.1.0",
+    "size": 2612223,
+    "sha256": "31a9b93703ce1d9c3de644e6d697e57cf33863d876944f43fa675063260eef30",
     "updated": "2026-12-21",
-    "minSdk": 9,
-    "notes": "3.9.10",
+    "minSdk": 19,
+    "notes": "7.1.0",
     "urls": [
-      "https://aka.doubaocdn.com/s/EkaY7Bsi5L",
-      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/via-3.9.10.apk"
+      "https://aka.doubaocdn.com/s/pXHjJEx6Yn",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/via-7.1.0.apk"
     ],
-    "history": []
+    "history": [
+      {
+        "label": "3.9.10",
+        "versionCode": 20200428,
+        "versionName": "3.9.10",
+        "size": 536170,
+        "sha256": "d32c479cb8005d2d049e7a1696613fb1364a73e24032c326a0cca83931ddd486",
+        "date": "2026-12-21",
+        "urls": [
+          "https://aka.doubaocdn.com/s/EkaY7Bsi5L",
+          "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/via-3.9.10.apk"
+        ],
+        "notes": "3.9.10"
+      }
+    ]
   },
   {
     "id": "videoeditor-videorecorder-screenrecorder",
@@ -1924,6 +1980,446 @@
     "urls": [
       "https://aka.doubaocdn.com/s/9Jn5uxheku",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/apktool-m-2.4.0.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-xiaomi-market",
+    "name": "小米应用商店",
+    "pkg": "com.xiaomi.market",
+    "category": "工具",
+    "tagline": "小米官方应用市场",
+    "desc": "小米应用商店：小米官方应用市场客户端，下载安装与更新应用、游戏专区与福利活动，支持静默安装（需 MIUI）。",
+    "icon": "https://aka.doubaocdn.com/s/gIUZusBRHp",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 40005542,
+    "versionName": "4.75.2",
+    "size": 55549479,
+    "sha256": "304df285aa9612d94f479fa48558fab9ba83a878c05759a11d70b09e98cb6404",
+    "updated": "2026-12-21",
+    "minSdk": 23,
+    "notes": "4.75.2",
+    "urls": [
+      "https://aka.doubaocdn.com/s/TzfzHsHlDF",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/xiaomi-market-4.75.2.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-baidu-voicesearch",
+    "name": "小度",
+    "pkg": "com.baidu.voicesearch",
+    "category": "效率",
+    "tagline": "语音助手 · 问答",
+    "desc": "小度：百度语音助手，支持语音唤醒、问答搜索、生活服务与智能设备控制，可用语音完成查天气、设提醒等操作。",
+    "icon": "https://aka.doubaocdn.com/s/4xoxj4mlxq",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 655100,
+    "versionName": "6.5.5.100_r_112617_JXW",
+    "size": 13809067,
+    "sha256": "116eb2b074beed75e3c22164c86758f2ecd859f329b8ec4eed9b5cd973e740cd",
+    "updated": "2026-12-21",
+    "minSdk": 19,
+    "notes": "6.5.5.100_r_112617_JXW",
+    "urls": [
+      "https://aka.doubaocdn.com/s/fT3y9ykeP5",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/xiaodu-6.5.5.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "tool-android-hd-camera",
+    "name": "相机",
+    "pkg": "tool.android.hd.camera",
+    "category": "图像",
+    "tagline": "轻量相机 · 扫码",
+    "desc": "轻量相机应用：拍照、录像、扫码与简单滤镜，界面极简、启动快，适合低配设备补足相机功能。",
+    "icon": "https://aka.doubaocdn.com/s/jBUg6eOOnZ",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 4242,
+    "versionName": "4.2.4.2",
+    "size": 3100900,
+    "sha256": "46f587a37aedc4fbe389fa3df2738a1949add441c3b925795d36e465911e8685",
+    "updated": "2026-12-21",
+    "minSdk": 14,
+    "notes": "4.2.4.2",
+    "urls": [
+      "https://aka.doubaocdn.com/s/PBSBUT0U7d",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/camera-4.2.4.2.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-farmerbb-taskbar",
+    "name": "任务栏",
+    "pkg": "com.farmerbb.taskbar",
+    "category": "系统",
+    "tagline": "桌面模式任务栏",
+    "desc": "Taskbar：在屏幕底部/侧边显示 Windows 式任务栏，可放常用应用与最近任务，配合外接鼠标键盘当小电脑用。",
+    "icon": "https://aka.doubaocdn.com/s/dEtVdMlAc5",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 204,
+    "versionName": "6.2",
+    "size": 2469041,
+    "sha256": "f59bcabf492be68b0238c7bae14216c2e5c93800c9fecb4ee858bc5a472fb2a2",
+    "updated": "2026-12-21",
+    "minSdk": 21,
+    "notes": "6.2",
+    "urls": [
+      "https://aka.doubaocdn.com/s/YySiBH5NTP",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/taskbar-6.2.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-ting-mp3-qianqian-android",
+    "name": "千千静听",
+    "pkg": "com.ting.mp3.qianqian.android",
+    "category": "影音",
+    "tagline": "经典本地音乐播放器",
+    "desc": "千千静听（百度音乐版）：经典本地音乐播放器，支持列表管理、歌词显示、均衡器与睡眠定时，兼容老设备。",
+    "icon": "https://aka.doubaocdn.com/s/O8RcATvhXU",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 19,
+    "versionName": "2.1.0",
+    "size": 5470314,
+    "sha256": "c92fb757367d7e2ec73d9e70fe904c4e356aab9c435b2ac9d1b5605365885d8d",
+    "updated": "2026-12-21",
+    "minSdk": 5,
+    "notes": "2.1.0",
+    "urls": [
+      "https://aka.doubaocdn.com/s/2jOGlGtwvU",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/qianqian-2.1.0.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-huangxj-reboot",
+    "name": "关机重启",
+    "pkg": "com.huangxj.reboot",
+    "category": "工具",
+    "tagline": "一键关机 / 重启",
+    "desc": "关机重启：一键关机、重启、进 Recovery 或 Bootloader，需要 root 权限执行，免去长按电源键。",
+    "icon": "https://aka.doubaocdn.com/s/SXShuIkSMO",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 30002,
+    "versionName": "3.2",
+    "size": 210465,
+    "sha256": "dfdf5f9f6503b033d7a4efc729dede697bf2b992afc8d7ff96d8ed4d6d1b286a",
+    "updated": "2026-12-21",
+    "minSdk": 0,
+    "notes": "3.2\n· 需 root",
+    "urls": [
+      "https://aka.doubaocdn.com/s/WwnuqEKE8X",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/reboot-3.2.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "tv-danmaku-bili",
+    "name": "哔哩哔哩",
+    "pkg": "tv.danmaku.bili",
+    "category": "影音",
+    "tagline": "B 站官方客户端（v7a 版）",
+    "desc": "哔哩哔哩官方客户端 6.53：首页推荐、番剧、直播、动态与离线缓存，armeabi-v7a 版本可在多数手表上安装，界面适配一般，小屏建议用手表版。",
+    "icon": "https://aka.doubaocdn.com/s/6YR8rKluyd",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 6530500,
+    "versionName": "6.53.0",
+    "size": 84060070,
+    "sha256": "17b6d9726a02dc5e1ed7f3ac76ff912699aa0372441b5be032a494d020d20295",
+    "updated": "2026-12-21",
+    "minSdk": 17,
+    "notes": "6.53.0\n· 官方版 · 小屏适配一般",
+    "urls": [
+      "https://aka.doubaocdn.com/s/fzzdteojnt",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/bilibili-6.53.0.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-vivo-easyshare",
+    "name": "互传",
+    "pkg": "com.vivo.easyshare",
+    "category": "工具",
+    "tagline": "vivo 官方互传",
+    "desc": "vivo 互传：同网段免流量传文件，支持与手机、电脑互传照片视频与应用，也可跨品牌使用网页版。",
+    "icon": "https://aka.doubaocdn.com/s/U4tGIN7dhF",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 8404015,
+    "versionName": "6.4.4.8",
+    "size": 36293958,
+    "sha256": "8b11e1baee4a5fc9d014b0b65d200ac32ce4fbb7e65d32700298b10de3ddb855",
+    "updated": "2026-12-21",
+    "minSdk": 21,
+    "notes": "6.4.4.8",
+    "urls": [
+      "https://aka.doubaocdn.com/s/XVdEPFi9i5",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/easyshare-6.4.4.8.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-mulin-mlsuperfloat",
+    "name": "万能悬浮球",
+    "pkg": "com.mulin.mlsuperfloat",
+    "category": "系统",
+    "tagline": "自定义悬浮菜单",
+    "desc": "万能悬浮球：悬浮球/悬浮菜单自定义，集合返回、主页、截屏、锁屏、应用快捷方式，可调大小、透明度与手势。",
+    "icon": "https://aka.doubaocdn.com/s/tFPwuR2ZrN",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 5,
+    "versionName": "V1.0.5",
+    "size": 17599482,
+    "sha256": "960caa191c0b7d7c12692db1fa11e77c8c8d71ee03d65248e6398b8571e7bbeb",
+    "updated": "2026-12-21",
+    "minSdk": 21,
+    "notes": "V1.0.5",
+    "urls": [
+      "https://aka.doubaocdn.com/s/eZUoySeDWg",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/super-float-V1.0.5.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-apowersoft-mirror",
+    "name": "ApowerMirror",
+    "pkg": "com.apowersoft.mirror",
+    "category": "工具",
+    "tagline": "手机投屏到电脑",
+    "desc": "ApowerMirror：把手机屏幕镜像到电脑或电视，支持反向控制、录屏与截图，同网段即可连接。",
+    "icon": "https://aka.doubaocdn.com/s/x2UgVOvvc3",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 1763,
+    "versionName": "1.7.29",
+    "size": 37868355,
+    "sha256": "5756823f917ec0ea298fb8771b02d975b98ac97b3179749f4f66c64ae6a7a1a9",
+    "updated": "2026-12-21",
+    "minSdk": 21,
+    "notes": "1.7.29",
+    "urls": [
+      "https://aka.doubaocdn.com/s/HBudHCiUVf",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/apowermirror-1.7.29.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-tencent-android-qqdownloader",
+    "name": "应用宝",
+    "pkg": "com.tencent.android.qqdownloader",
+    "category": "工具",
+    "tagline": "腾讯应用市场",
+    "desc": "应用宝：腾讯应用市场客户端，应用与游戏下载、更新管理、清理加速与手机备份，资源较全。",
+    "icon": "https://aka.doubaocdn.com/s/zrIbFGEVo2",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 9022130,
+    "versionName": "9.0.2",
+    "size": 30209281,
+    "sha256": "c98e971a8f1a02a59718ad3360d0beea3e47ebbb659784183087e879207b80d0",
+    "updated": "2026-12-21",
+    "minSdk": 21,
+    "notes": "9.0.2",
+    "urls": [
+      "https://aka.doubaocdn.com/s/inKoNeNc4P",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/qqdownloader-9.0.2.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-baidu-appsearch",
+    "name": "百度手机助手",
+    "pkg": "com.baidu.appsearch",
+    "category": "工具",
+    "tagline": "百度应用市场",
+    "desc": "百度手机助手：应用与游戏下载市场，支持安装包管理、更新提醒与一键清理。",
+    "icon": "https://aka.doubaocdn.com/s/wf7bua9AI1",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 16798463,
+    "versionName": "9.6.2.8",
+    "size": 12867948,
+    "sha256": "dfe6db8bf531fc6ae252a129f0bd2e9499608e21aeb3f594f6339656aeb0a80d",
+    "updated": "2026-12-21",
+    "minSdk": 19,
+    "notes": "9.6.2.8",
+    "urls": [
+      "https://aka.doubaocdn.com/s/fH65EPt8ZW",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/baidu-appsearch-9.6.2.8.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-ximalaya-ting-android",
+    "name": "喜马拉雅",
+    "pkg": "com.ximalaya.ting.android",
+    "category": "影音",
+    "tagline": "有声书 · 播客 · 电台",
+    "desc": "喜马拉雅：有声书、播客、相声评书与电台，支持离线下载、倍速播放与定时关闭，通勤听书常用。",
+    "icon": "https://aka.doubaocdn.com/s/wwnUCVHYoA",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 10569,
+    "versionName": "9.3.79.3",
+    "size": 102448443,
+    "sha256": "3fa0e302e9ccf95a3f5a8ad1e8c64615b88cf992579cd5680299dcd88065e1f5",
+    "updated": "2026-12-21",
+    "minSdk": 21,
+    "notes": "9.3.79.3",
+    "urls": [
+      "https://aka.doubaocdn.com/s/kPKZwTk72j",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/ximalaya-9.3.79.3.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-tencent-mm",
+    "name": "微信",
+    "pkg": "com.tencent.mm",
+    "category": "效率",
+    "tagline": "聊天 · 支付 · 小程序",
+    "desc": "微信 8.0（armeabi-v7a 兼容版）：聊天、朋友圈、支付与小程序，可在 32 位设备与手表上安装，小屏操作体验有限。",
+    "icon": "https://aka.doubaocdn.com/s/iqjzHw2lrb",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 1840,
+    "versionName": "8.0.0",
+    "size": 181606459,
+    "sha256": "ceb3a7064336f8a4544333c71e0a8e128bbb4ba4ba1645101e00904f224530fa",
+    "updated": "2026-12-21",
+    "minSdk": 21,
+    "notes": "8.0.0\n· 官方版 · 小屏适配一般",
+    "urls": [
+      "https://aka.doubaocdn.com/s/43eUObTXaw",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/wechat-8.0.0.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-microsoft-launcher",
+    "name": "Microsoft Launcher",
+    "pkg": "com.microsoft.launcher",
+    "category": "桌面",
+    "tagline": "微软桌面 · 跨设备",
+    "desc": "Microsoft Launcher：微软桌面，支持图标包、手势、日程卡片与电脑/手机接力，界面清爽流畅。",
+    "icon": "https://aka.doubaocdn.com/s/yt4QdMZYwU",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 93346,
+    "versionName": "6.2.201202.93346",
+    "size": 35372616,
+    "sha256": "fe370960c0ea3897f9c03b3481175ea7e5574cecf4d61005cf3cddd7f90c05fc",
+    "updated": "2026-12-21",
+    "minSdk": 21,
+    "notes": "6.2.201202.93346",
+    "urls": [
+      "https://aka.doubaocdn.com/s/DsjEpxQJjN",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/ms-launcher-6.2.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-wandoujia-phoenix2",
+    "name": "豌豆荚",
+    "pkg": "com.wandoujia.phoenix2",
+    "category": "工具",
+    "tagline": "老牌应用市场",
+    "desc": "豌豆荚：老牌应用市场，应用搜索下载、安装包管理与备份还原，界面简单、占用低。",
+    "icon": "https://aka.doubaocdn.com/s/q1kjVuTKHT",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 19061,
+    "versionName": "6.13.31",
+    "size": 14541897,
+    "sha256": "a24f89c66becc93f7e6979d6afaa5ceb8c1b0eae7733dfa928cb523e139b4078",
+    "updated": "2026-12-21",
+    "minSdk": 14,
+    "notes": "6.13.31",
+    "urls": [
+      "https://aka.doubaocdn.com/s/Km9JsEoKrb",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/wandoujia-6.13.31.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-cz-mfs",
+    "name": "字体缩放器",
+    "pkg": "com.cz.mfs",
+    "category": "系统",
+    "tagline": "免 root 改字体大小",
+    "desc": "字体缩放器：无需 root 调整系统字体缩放比例，可单独放大某个应用的界面文字，缓解小屏看不清的问题。",
+    "icon": "https://aka.doubaocdn.com/s/V0gyPjKbVR",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 21,
+    "versionName": "2.1",
+    "size": 3023319,
+    "sha256": "e2d43c9986157aa79c4781d6d00bc263e6bf069f0ca5ac287740b948c2cfc888",
+    "updated": "2026-12-21",
+    "minSdk": 23,
+    "notes": "2.1",
+    "urls": [
+      "https://aka.doubaocdn.com/s/U3WQrkmnAQ",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/font-scaler-2.1.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "com-gzapp-volumeman",
+    "name": "Volume Man",
+    "pkg": "com.gzapp.volumeman",
+    "category": "系统",
+    "tagline": "音量精细调节",
+    "desc": "Volume Man：精细调节各类音量（媒体/通话/闹钟/铃声），支持快捷面板与一键静音，替代系统音量键。",
+    "icon": "",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 28,
+    "versionName": "1.2.8",
+    "size": 1783079,
+    "sha256": "01e3e2a0d96d5e61696560b8d453f0b72ce693def5d7693da8f8c7dad59a4a40",
+    "updated": "2026-12-21",
+    "minSdk": 19,
+    "notes": "1.2.8",
+    "urls": [
+      "https://aka.doubaocdn.com/s/fwxYD5lCZK",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/volumeman-1.2.8.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "amirz-rootless-nexuslauncher",
+    "name": "Rootless Pixel Launcher",
+    "pkg": "amirz.rootless.nexuslauncher",
+    "category": "桌面",
+    "tagline": "Pixel 桌面 · 免 root",
+    "desc": "Rootless Pixel Launcher：免 root 的 Pixel 风格桌面，含 At a Glance、图标包与手势，接近原生 Pixel 体验。",
+    "icon": "https://aka.doubaocdn.com/s/kULzawMwVi",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 30911,
+    "versionName": "3.9.1",
+    "size": 1688794,
+    "sha256": "a9e81f7cb820b5e761f33934d3a8b1967a3de4a64cc7330af5476e6a01a755af",
+    "updated": "2026-12-21",
+    "minSdk": 21,
+    "notes": "3.9.1",
+    "urls": [
+      "https://aka.doubaocdn.com/s/BXTKKRX6b1",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/rootless-pixel-3.9.1.apk"
+    ],
+    "history": []
+  },
+  {
+    "id": "org-videolan-vlc",
+    "name": "VLC",
+    "pkg": "org.videolan.vlc",
+    "category": "影音",
+    "tagline": "全格式播放器",
+    "desc": "VLC for Android：支持几乎全部音视频格式与字幕，网络串流、投屏与均衡器，armeabi-v7a 版本适配老设备。",
+    "icon": "https://aka.doubaocdn.com/s/5cqBmM5zYc",
+    "developer": "第三方 · 原件分发",
+    "versionCode": 13060505,
+    "versionName": "3.6.5",
+    "size": 47194511,
+    "sha256": "ce1c025ed804a6ae87ebbc2bf1cfc61f1a7d0ddfdddfb2ce6ac9bfbbf13925c4",
+    "updated": "2026-12-21",
+    "minSdk": 17,
+    "notes": "3.6.5",
+    "urls": [
+      "https://aka.doubaocdn.com/s/CNdDe9uhQE",
+      "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/vlc-3.6.5.apk"
     ],
     "history": []
   }
