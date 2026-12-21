@@ -3,6 +3,7 @@
   "name": "腕表商店",
   "repo": "honkainexusanima/WatchStore",
   "updated": "2026-12-21",
+  "rev": 2026122118,
   "apps": [
     {
       "id": "clockcalendar",
@@ -11,20 +12,31 @@
       "category": "工具",
       "tagline": "闹钟 · 日历 · 秒表 · 节气",
       "desc": "对标系统时钟与日历的手表应用：闹钟、世界时钟、计时器、秒表、月历日程（可写入系统日历提醒），支持农历与二十四节气、待办、桌面小部件。繁體中文 / English / 日本語 语言包、9 款在线字体与主题可在应用内按需下载；纯 Java 手写，约 110KB，适配 240×320。",
-      "icon": "https://aka.doubaocdn.com/s/JZsVelbQ3N",
+      "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/clockcalendar.png",
       "developer": "honkainexusanima · GitHub",
-      "versionCode": 6,
-      "versionName": "1.5.0",
-      "size": 115427,
-      "sha256": "a038cd8f3269e3c22181695b8e3b9f1b091090a0f2254c939a04c28e82129260",
+      "versionCode": 7,
+      "versionName": "1.6.0",
+      "size": 123917,
+      "sha256": "f3b852afe9b8c4bbe74db14cde89feb1eeb06ee8c2c3f6954fd39acae88dda7e",
       "updated": "2026-12-21",
       "minSdk": 19,
-      "notes": "1.5.0\n· 二十四节气：时钟页、日视图、周视图显示节气（中/英/日/繁）\n· 日程冲突提醒：保存前提示与其它日程的时间重叠，可选择仍然保存或返回修改\n· 备份与恢复：闹钟/日程/待办/设置导出为 JSON，可从文件恢复（覆盖前确认）\n· 桌面小部件：时间 + 日期 + 农历/节气 + 下一个闹钟或今日日程数，每分钟刷新\n· 秒表跨进程保留：离开或被回收后继续按真实时间计时\n· 体积压缩：R8 裁剪 + 去掉调试信息，131,669 → 115,427 字节（-12%）",
+      "notes": "桌面组件三件套：时钟 / 月历 / 今日日程；设置内一键添加到桌面；语言包 1.6.0 补齐组件文案",
       "urls": [
-        "https://aka.doubaocdn.com/s/hFV9sPPqoE",
-        "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.5.0/ClockCalendar-1.5.0.apk"
+        "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.6.0/ClockCalendar-1.6.0.apk"
       ],
       "history": [
+        {
+          "label": "1.5.0",
+          "versionCode": 6,
+          "versionName": "1.5.0",
+          "size": 115427,
+          "sha256": "a038cd8f3269e3c22181695b8e3b9f1b091090a0f2254c939a04c28e82129260",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.5.0/ClockCalendar-1.5.0.apk"
+          ],
+          "notes": "1.5.0\n· 二十四节气：时钟页、日视图、周视图显示节气（中/英/日/繁）\n· 日程冲突提醒：保存前提示与其它日程的时间重叠，可选择仍然保存或返回修改\n· 备份与恢复：闹钟/日程/待办/设置导出为 JSON，可从文件恢复（覆盖前确认）\n· 桌面小部件：时间 + 日期 + 农历/节气 + 下一个闹钟或今日日程数，每分钟刷新\n· 秒表跨进程保留：离开或被回收后继续按真实时间计时\n· 体积压缩：R8 裁剪 + 去掉调试信息，131,669 → 115,427 字节（-12%）"
+        },
         {
           "label": "1.4.0",
           "versionCode": 5,
@@ -94,20 +106,31 @@
       "category": "输入",
       "tagline": "26 键拼音 · 词库 · 主题",
       "desc": "Android 手表中文输入法：26 键拼音、8.3 万常用词 + 可下载扩展词库、3.4 万生僻字、连续联想、简繁输出，适配 240×320 / 240×240。主题、字体、语言包与 40 组在线词库（古诗 / 时政 / 物理 / 化学 / 游戏等）可在输入法设置里按需下载。",
-      "icon": "https://aka.doubaocdn.com/s/3ZdbvibDeI",
+      "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/wanyuime.png",
       "developer": "honkainexusanima · GitHub",
-      "versionCode": 22,
-      "versionName": "1.8.0",
+      "versionCode": 23,
+      "versionName": "1.8.1",
       "size": 730284,
-      "sha256": "210118ab388d12ef7a23db04749d929562f60015f033097d53e1cd9684659e13",
+      "sha256": "16c9d3d66596bd5b8278289f5f2eb6b1a481df31b115141fc62a47c7051350a0",
       "updated": "2026-12-21",
       "minSdk": 21,
-      "notes": "1.8.0 加了九键、五笔、仓颉、手写、语音\n\n中文输入方式：长按顶栏「中」键弹出方式面板，或在设置 → 输入方式里切。\n· 九键拼音：内置，数字键带字母，候选按拼音词频。\n· 五笔 86：下载码表后可用，1~4 码逐级出候选，单字 7.5 万条 + 常用词 1.2 万条。\n· 仓颉五代码表：下载后可用，两万九千字，按常用字频排序。\n· 手写：下载模板后可用，9574 字（含繁体），笔迹和模板比对取前 12 个候选，可撤销上一笔。\n· 语音：走系统识别服务，语言可选 zh-CN / zh-TW / 粤语 / en-US / ja-JP / ko-KR 等 11 种，需在设置里给录音权限。\n\n设置里新增「输入方式」页：切换方式、看每项的下载状态、下载五笔/仓颉/手写包（走豆包 CDN，带 sha256 校验）、选语音语言、看系统有没有识别服务。\n\n包体仍然很小：安装包 730,284 字节，码表与手写模板都是按需下载，不进 APK。",
+      "notes": "1.8.1 九键键帽补上字母\n· 九键的数字键下面显示 abc/def 之类的字母，不再只有数字。\n· 其余同 1.8.0：五笔、仓颉、手写、语音输入按需下载。",
       "urls": [
-        "https://aka.doubaocdn.com/s/JsmqYjdIB1",
-        "https://github.com/honkainexusanima/WatchIME/releases/download/v1.8.0/WanYuIME.apk"
+        "https://github.com/honkainexusanima/WatchIME/releases/download/v1.8.1/WanYuIME.apk"
       ],
       "history": [
+        {
+          "label": "1.8.0",
+          "versionCode": 22,
+          "versionName": "1.8.0",
+          "size": 730284,
+          "sha256": "210118ab388d12ef7a23db04749d929562f60015f033097d53e1cd9684659e13",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/WatchIME/releases/download/v1.8.0/WanYuIME.apk"
+          ],
+          "notes": "1.8.0 加了九键、五笔、仓颉、手写、语音\n\n中文输入方式：长按顶栏「中」键弹出方式面板，或在设置 → 输入方式里切。\n· 九键拼音：内置，数字键带字母，候选按拼音词频。\n· 五笔 86：下载码表后可用，1~4 码逐级出候选，单字 7.5 万条 + 常用词 1.2 万条。\n· 仓颉五代码表：下载后可用，两万九千字，按常用字频排序。\n· 手写：下载模板后可用，9574 字（含繁体），笔迹和模板比对取前 12 个候选，可撤销上一笔。\n· 语音：走系统识别服务，语言可选 zh-C"
+        },
         {
           "label": "1.7.0",
           "versionCode": 21,
@@ -203,18 +226,6 @@
             "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.2/WanYuIME.apk"
           ],
           "notes": "v1.5.2\n\nnhao → 你好。\n· 混拼：一段里可以前一个字只给声母、后面仍是整音节（nhao、wmen、whui），DP 里单字母段和整音节段一起参与打分\n· 成词加权：拼出来的结果如果本身就是词库里的词，按整词词频重新给分，所以 nhao 出「你好」而不是「年好」\n· 候选组合数从每组 3 个放到 6 个，不再把正确的那个提前剪掉\n· 词频校正：你好 原本只有 725、输入法 19，比同音字串还低，所以简拼 nh 排到南海后面。现在给 60 多个常用词设了下限，nh"
-        },
-        {
-          "label": "1.5.1",
-          "versionCode": 13,
-          "versionName": "1.5.1",
-          "size": 943081,
-          "sha256": "137eb5b0fb129fb0c9e825673f8ff21b214e5ccad1db4e975e878414cdbdad8e",
-          "date": "2026-12-21",
-          "urls": [
-            "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.1/WanYuIME.apk"
-          ],
-          "notes": "v1.5.1\n\n候选按词频排。\n· 原因：前缀检索只扫了 pinyin 排序上的前 1500 条就停，输入 s 时扫到的全是 sa/san/sang 开头的词，是(shi) 根本没进候选\n· 改成扫完整个前缀区间，再用定长数组按词频取前几十条，不再截断\n· 实测：s → 是、上、说、时、所；d → 的、到、都；b → 不、把、被；y → 有、也、一；z → 在、这、中；n → 年、你、那"
         }
       ]
     },
@@ -225,7 +236,7 @@
       "category": "影音",
       "tagline": "信息流 · 弹幕 · 直播 · 后台播",
       "desc": "非官方 B 站手表客户端：首页信息流、热门、直播、搜索，播放器支持弹幕 / 倍速 / 清晰度 / 后台播放，评论与动态可发图，含私信、收藏、历史与媒体中心（收音机 1551 台、电视直播 240 路、在线音乐）。常规版适配 Android 7.0+，兼容版适配 Android 5.0+。",
-      "icon": "https://aka.doubaocdn.com/s/Kl2UxhWpAb",
+      "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/biliwatch.png",
       "developer": "honkainexusanima · GitHub",
       "versionCode": 251,
       "versionName": "2.9.221",
@@ -235,7 +246,6 @@
       "minSdk": 24,
       "notes": "2.9.221 — 修「扫码确认完又刷一张码」+ lite 下探到 Android 4.4\n\n扫码登录\n· 网页扫码成功后登录态其实有两路交回：poll 的 data.url 查询串，以及同一响应的 Set-Cookie。2.9.218 只读前者，一旦解析为空就当成「没登录」，下一次轮询把码判过期，于是界面刷出一张新二维码。现在两路都收，解析不到就用 nav() 探一次登录态。\n· 码过期（86038）时先查会话：手机上确认得晚、码先过期但登录已经生效的情况，直接按成功收尾，不再换码。\n· 轮询线程改成「一张码一个线程」；旧版换码时若旧线程还在等待会直接跳过新码轮询，这也是「换了还是不动」的隐藏原因。\n· 扫码过程写 bw/qr.log（每次 poll 的结果码），以后再出问题能看出断在哪一步。\n· 安卓端同步：已确认但码先过期时先探登录态，失败提示「点换一张重扫」，不再自动刷码。\n\n低安卓兼容版\n· lite 从 Android 5.0 下探到 Android 4.4（minSdk 19 / API 19）；老系统默认不开 TLS 1.2，网络层补了 SSLContext(\"TLSv1.2\") 兜底。\n· Android 2.x（API 9/10）做不到：那代系统只有 TLS 1.0，B 站只接受 TLS 1.2+，证书链与 MediaSession 也缺失，属平台层限制，不是代码能绕过的。\n\n其它\n· 桌面版同步（QrLogin 轮询与成功判定重写），自检 SELFTEST_OK。\n· 常规 APK 426,401 B（minSdk 24）、lite 438,888 B（minSdk 19），两包同签名可互相覆盖。",
       "urls": [
-        "https://aka.doubaocdn.com/s/WyewwnAjN9",
         "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.221/BiliWatch-2.9.221.apk"
       ],
       "history": [
@@ -360,7 +370,6 @@
           "minSdk": 19,
           "date": "2026-12-21",
           "urls": [
-            "https://aka.doubaocdn.com/s/KB8DHGHU97",
             "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.221/BiliWatch-2.9.221-lite.apk"
           ]
         }
@@ -377,7 +386,6 @@
           "minSdk": 21,
           "date": "2026-12-21",
           "urls": [
-            "https://aka.doubaocdn.com/s/zDGN6Oz3nV",
             "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.221/BiliWatch-YouTube-ext-1.2.apk"
           ]
         },
@@ -392,7 +400,6 @@
           "minSdk": 19,
           "date": "2026-12-21",
           "urls": [
-            "https://aka.doubaocdn.com/s/7nGH63iknA",
             "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.221/-1.3.apk"
           ]
         }
@@ -405,20 +412,31 @@
       "category": "社区",
       "tagline": "社区 · 签到 · 消息 · 游戏中心",
       "desc": "第三方米游社手表客户端：社区浏览、签到工具、搜索历史、游戏中心、消息中心与私信，内置二维码解码（无需另装扫码应用）。原生 Java，无 .so，适配 armeabi-v7a 及兼容设备；语言包与在线字体可在应用内下载。",
-      "icon": "https://aka.doubaocdn.com/s/qCV8fQBnb7",
+      "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/miyoushe.png",
       "developer": "honkainexusanima · GitHub",
-      "versionCode": 122,
-      "versionName": "2.1.99",
+      "versionCode": 123,
+      "versionName": "2.2.00",
       "size": 343682,
-      "sha256": "da6854aabb174913123c5460cd4155515f0df3fa8cc99aef8c88d77fb012f0b2",
-      "updated": "2026-12-20",
+      "sha256": "f065bde0be900f61e58b12957a41e6f66c8430c87413eafd505bbe42f2e6e869",
+      "updated": "2026-12-21",
       "minSdk": 19,
-      "notes": "2.1.99（versionCode 122）\n· 修复「系统消息已读仍显示未读 99+」：角标与「系统」栏不再使用 /notification/api/getUserUnreadCount 里那个陈旧的 system 聚合值（它只能由已失效的 wapi 清除接口归零），改读 v2 通知首页各频道未读数之和（系统通知、各游戏推送、福利资讯等）。\n· 「系统」栏的「全部标记已读」改用 v2 的 clearUserAllUnread，可真正清零，不再返回 -100 not login。\n· 桌面版同步同一套计数与清除逻辑。",
+      "notes": "v2.2.00（versionCode 123）\n\n签到方案：部分完成不再算失败，重试只补剩下的\n· 之前「部分 1/2」「部分 4/10」这类跑了一半的经验任务，既不算完成也不算失败：摘要里看不出没做完，「重试失败任务」按钮也不会带上它们，结果只能整天卡在半成品状态，或者干脆从头整体重跑。\n· 现在「部分 x/y」统一按未完成处理：摘要显示「今日已完成 X · 未完成 Y」，按钮改名为「重试未完成 N 项」，这些半成品会被纳入重试集合。\n· 点重试时接着做剩下的，不再从头来：发帖 1/2 只补发第 2 篇，评论 2/3 只补发第 3 条，点赞 4/10 只补剩余 6 个；日志会提示「今天已发 1/2 篇，只补发剩余 1 篇」。\n· 点赞时会跳过已经赞过的帖子，避免重复计数把 10 个赞虚报成更多。\n· 签到记录新增「部分」一项单独统计：成功 / 失败 / 部分 / 极验，部分完成不再被记成失败，也不会被算成成功。\n\n平台\nAndroid 手表版（armv7a，minSdk 19）、Windows x64（内置 JRE）、Debian/Ubuntu amd64、Linux 便携包、通用 jar、macOS Intel x64、macOS Apple 芯片 arm64（两个 mac 包各自内置对应架构 JRE，桌面端均内置检查更新）。",
       "urls": [
-        "https://aka.doubaocdn.com/s/EOy6pmLtwp",
-        "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.99/MiyousheWatch-armv7a.apk"
+        "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.2.00/MiyousheWatch-armv7a.apk"
       ],
       "history": [
+        {
+          "label": "2.1.99",
+          "versionCode": 122,
+          "versionName": "2.1.99",
+          "size": 343682,
+          "sha256": "da6854aabb174913123c5460cd4155515f0df3fa8cc99aef8c88d77fb012f0b2",
+          "date": "2026-12-20",
+          "urls": [
+            "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.99/MiyousheWatch-armv7a.apk"
+          ],
+          "notes": "2.1.99（versionCode 122）\n· 修复「系统消息已读仍显示未读 99+」：角标与「系统」栏不再使用 /notification/api/getUserUnreadCount 里那个陈旧的 system 聚合值（它只能由已失效的 wapi 清除接口归零），改读 v2 通知首页各频道未读数之和（系统通知、各游戏推送、福利资讯等）。\n· 「系统」栏的「全部标记已读」改用 v2 的 clearUserAllUnread，可真正清零，不再返回 -100 not log"
+        },
         {
           "label": "2.1.98",
           "versionCode": 121,
@@ -514,18 +532,6 @@
             "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.91/MiyousheWatch-armv7a.apk"
           ],
           "notes": "补齐网页版有、手表端缺的两块：举报与私信。举报入口在帖子右上「⋯ → 举报本帖」和每条评论的「举报」；原因列表直连官方 /misc/api/reasonList，提交走 /post/api/tipPostReply（帖子带 post_id，评论带 post_id+reply_id）。私信入口在「我的 → 私信」，可看会话列表和聊天记录（/chat/api/getChatList、/chat/api/getMessageList），贴吧式气泡、按天分组；发送接口暂未接通，页面已"
-        },
-        {
-          "label": "2.1.90",
-          "versionCode": 113,
-          "versionName": "2.1.90",
-          "size": 335490,
-          "sha256": "36e71bb9e49861869555ccc4381db6bdfc0860b884dc6da084ee8d46dc2b1c66",
-          "date": "2026-12-19",
-          "urls": [
-            "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.90/MiyousheWatch-armv7a.apk"
-          ],
-          "notes": "修复社区签到仍提示 not login / 登录失效：签到工具的扫码登录常常只拿到 stoken+mid，社区接口只认 ltoken + cookie_token，直接签到就被服务端拒。现在签到前做登录态体检，缺票先用 stoken 自动换票；仍失败或签到中回 not login 时，自动回落到主客户端账号的 Cookie 重试，社区 9 版块全部走通；服务端返回的英文 not login 统一改写成中文提示。版本 2.1.90 / versionCode 113，33549"
         }
       ]
     },
@@ -1064,20 +1070,34 @@
       "category": "游戏",
       "tagline": "地图 · 攻略 · 材料",
       "desc": "《绝区零》辅助工具：地图点位、材料分布、角色培养与活动攻略，可离线查看。",
-      "icon": "https://aka.doubaocdn.com/s/iR547pqtsD",
+      "icon": "https://aka.doubaocdn.com/s/oC5lKPQqcU",
       "developer": "第三方 · 原件分发",
-      "versionCode": 110,
-      "versionName": "1.1.0",
-      "size": 27138348,
-      "sha256": "3917ba2041f35c612a1559ce01a8b9bab46df3c9241a50b135c54d7391d43d97",
+      "versionCode": 160,
+      "versionName": "1.6.0",
+      "size": 21404189,
+      "sha256": "984f8d6c2a1ccd55e1afe49254fcdb83f27f3cfe02fd37724d7d491689e8f222",
       "updated": "2026-12-21",
-      "minSdk": 19,
-      "notes": "1.1.0",
+      "minSdk": 21,
+      "notes": "1.6.0",
       "urls": [
-        "https://aka.doubaocdn.com/s/Zt4n2mal3W",
-        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/zzz-map-1.1.0.apk"
+        "https://aka.doubaocdn.com/s/w9wOS9apBi",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/zzz-map-1.6.0.apk"
       ],
-      "history": []
+      "history": [
+        {
+          "label": "1.1.0",
+          "versionCode": 110,
+          "versionName": "1.1.0",
+          "size": 27138348,
+          "sha256": "3917ba2041f35c612a1559ce01a8b9bab46df3c9241a50b135c54d7391d43d97",
+          "date": "2026-12-21",
+          "urls": [
+            "https://aka.doubaocdn.com/s/Zt4n2mal3W",
+            "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/zzz-map-1.1.0.apk"
+          ],
+          "notes": "1.1.0"
+        }
+      ]
     },
     {
       "id": "com-lenovo-android-calendar",
@@ -1650,17 +1670,808 @@
         "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/pvz-1.3.apk"
       ],
       "history": []
+    },
+    {
+      "id": "com-google-android-calendar",
+      "name": "Google 日历",
+      "pkg": "com.google.android.calendar",
+      "category": "效率",
+      "tagline": "日程 · 多账户同步",
+      "desc": "Google 日历：月/周/日程视图、多账户同步、目标与提醒，支持自然语言输入与农历插件，界面清爽。",
+      "icon": "https://aka.doubaocdn.com/s/4jLRPr9qDM",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 2017836102,
+      "versionName": "2025.29.1-785400396-release",
+      "size": 17847489,
+      "sha256": "d6be9b3cdce352d693867487e23ea54004b2979b2956b22c1a1e156086cf0f35",
+      "updated": "2026-12-21",
+      "minSdk": 23,
+      "notes": "2025.29.1-785400396-release\n· 第三方改签名",
+      "urls": [
+        "https://aka.doubaocdn.com/s/tVWJ9eWLOM",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/google-calendar-2025.29.1.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-google-android-calculator",
+      "name": "Google 计算器",
+      "pkg": "com.google.android.calculator",
+      "category": "工具",
+      "tagline": "科学计算 · 单位换算",
+      "desc": "Google 计算器：四则运算、科学计算、单位与汇率换算，支持横屏展开高级函数与历史记录。",
+      "icon": "",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 82001798,
+      "versionName": "8.2 (453324893)",
+      "size": 3116484,
+      "sha256": "02011fff4dfc929894d468d55c96da265bde258e94631fdfcac759c102b2ed3a",
+      "updated": "2026-12-21",
+      "minSdk": 23,
+      "notes": "8.2 (453324893)",
+      "urls": [
+        "https://aka.doubaocdn.com/s/Sbd877wBGH",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/google-calculator-8.2.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-google-android-apps-googleassistant",
+      "name": "Google 助理",
+      "pkg": "com.google.android.apps.googleassistant",
+      "category": "效率",
+      "tagline": "语音助手 · 免手动",
+      "desc": "Google 助理：语音问答、日程与提醒、设备控制与实时翻译，需要 Google 服务框架支持。",
+      "icon": "https://aka.doubaocdn.com/s/2PDZyN6ivx",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 48,
+      "versionName": "0.1.452181178",
+      "size": 1139956,
+      "sha256": "60b9ed42cf6e37cf1393c5872b267610a0854d371201d41c06a7e561418eca62",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "0.1.452181178\n· 需 GMS 环境",
+      "urls": [
+        "https://aka.doubaocdn.com/s/4laaFbkUeL",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/google-assistant-0.1.45.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-goplaycn-googleinstall",
+      "name": "Go 安装器",
+      "pkg": "com.goplaycn.googleinstall",
+      "category": "工具",
+      "tagline": "一键补 GMS",
+      "desc": "Go 安装器：为国产 ROM 一键安装 Google 服务框架、Play 商店与账号管理，自动匹配机型版本。",
+      "icon": "https://aka.doubaocdn.com/s/yK1AzMFV3n",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 487,
+      "versionName": "4.8.7",
+      "size": 11751373,
+      "sha256": "0543f829e3450179cd295f9fbfa756cc1669dcd74cb253671caea0b77a80f0a5",
+      "updated": "2026-12-21",
+      "minSdk": 18,
+      "notes": "4.8.7",
+      "urls": [
+        "https://aka.doubaocdn.com/s/eB0mVuUb49",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/go-installer-4.8.7.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-gmsinstaller",
+      "name": "GMS 安装器",
+      "pkg": "com.gmsinstaller",
+      "category": "工具",
+      "tagline": "轻量 GMS 引导",
+      "desc": "GMS 安装器：仅数百 KB 的引导工具，按机型选择并安装 Google 服务框架各组件。",
+      "icon": "https://aka.doubaocdn.com/s/gnaxmOuuz7",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 400,
+      "versionName": "4.0",
+      "size": 56336,
+      "sha256": "8973c70d7beecec8fa53292cc858834a80b7796b92976727d7e630f55cb9eb6d",
+      "updated": "2026-12-21",
+      "minSdk": 14,
+      "notes": "4.0",
+      "urls": [
+        "https://aka.doubaocdn.com/s/UDVmNHyYlf",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/gms-installer-4.0.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-howie-gserverinstall",
+      "name": "GMS Installer",
+      "pkg": "com.howie.gserverinstall",
+      "category": "工具",
+      "tagline": "GMS 三件套安装",
+      "desc": "GMS Installer：一键安装 Google 服务框架、Play 服务与商店，带设备检测与版本选择。",
+      "icon": "https://aka.doubaocdn.com/s/iQ0mVliFgu",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 448,
+      "versionName": "4.4.8",
+      "size": 2708909,
+      "sha256": "9178f49f56ed1bb678ed9ca1b9bc36d6757b97c15b1515da52311a1c29da55be",
+      "updated": "2026-12-21",
+      "minSdk": 19,
+      "notes": "4.4.8",
+      "urls": [
+        "https://aka.doubaocdn.com/s/YASU3NyBLQ",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/gms-installer-4.4.8.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-lrshared",
+      "name": "分屏互动",
+      "pkg": "com.lrshared",
+      "category": "工具",
+      "tagline": "双窗口分屏",
+      "desc": "分屏互动：把屏幕切成上下/左右两个窗口分别运行应用，可调比例，适合小屏多任务。",
+      "icon": "https://aka.doubaocdn.com/s/hNEnLTY2Eb",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "size": 6931765,
+      "sha256": "b757ec039c21d4623c2fa2c11b5409d6ae44a3312c6000616bd69407c5c34cdb",
+      "updated": "2026-12-21",
+      "minSdk": 8,
+      "notes": "1.0",
+      "urls": [
+        "https://aka.doubaocdn.com/s/p2TzRvx2fF",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/split-screen-1.0.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "org-mozilla-firefox",
+      "name": "Firefox",
+      "pkg": "org.mozilla.firefox",
+      "category": "浏览",
+      "tagline": "开源浏览器 · 广告拦截",
+      "desc": "Firefox 68 长期支持版：开源内核、隐私浏览、附加组件与阅读模式，支持广告拦截扩展。",
+      "icon": "https://aka.doubaocdn.com/s/9FonMNUjWS",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 2015717577,
+      "versionName": "68.12.0",
+      "size": 43554882,
+      "sha256": "a4dd16858aa75c1450b6b3dc4830cc221ed9f4ec481248c529dadf5fc04e04d9",
+      "updated": "2026-12-21",
+      "minSdk": 16,
+      "notes": "68.12.0",
+      "urls": [
+        "https://aka.doubaocdn.com/s/jaaXW7uOMw",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/firefox-68.12.0.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "eu-depau-etchdroid",
+      "name": "EtchDroid",
+      "pkg": "eu.depau.etchdroid",
+      "category": "工具",
+      "tagline": "写系统镜像到 U 盘",
+      "desc": "EtchDroid：免 root 把 ISO/IMG 镜像写入 U 盘或 SD 卡，做启动盘、刷机盘都方便。",
+      "icon": "https://aka.doubaocdn.com/s/6XOi2KEbDj",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 25,
+      "versionName": "2.0",
+      "size": 5025835,
+      "sha256": "4a9a2eba1c0c8d477b49cab3e65e206889e94f1fae34deaf5507d0e4f4cd47a4",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "2.0",
+      "urls": [
+        "https://aka.doubaocdn.com/s/T6oaSiLReQ",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/etchdroid-2.0.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-miHoYo-cloudgames-ys",
+      "name": "云·原神",
+      "pkg": "com.miHoYo.cloudgames.ys",
+      "category": "游戏",
+      "tagline": "云游戏 · 免下载",
+      "desc": "米哈游官方云游戏客户端：免下载本体即可云端游玩《原神》，支持画质与操作设置，省存储省电。",
+      "icon": "https://aka.doubaocdn.com/s/Bob7XUedtC",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 400000037,
+      "versionName": "6.0.0",
+      "size": 81069676,
+      "sha256": "f438fdb2089691a65af7cce27de7857a86ffe4fa78b8d0425a100aabe328b2ca",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "6.0.0\n· 需米哈游账号",
+      "urls": [
+        "https://aka.doubaocdn.com/s/9UxyR63yUh",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/cloud-genshin-6.0.0.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-miHoYo-cloudgames-hkrpg",
+      "name": "云·星穹铁道",
+      "pkg": "com.miHoYo.cloudgames.hkrpg",
+      "category": "游戏",
+      "tagline": "云游戏 · 免下载",
+      "desc": "米哈游官方云游戏客户端：免下载游玩《崩坏：星穹铁道》，支持画质档位与虚拟摇杆设置。",
+      "icon": "https://aka.doubaocdn.com/s/mIk6LkfJyS",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 400000031,
+      "versionName": "3.3.0",
+      "size": 83899503,
+      "sha256": "318fa284c9aebdd2c0b34d55d5f49c0c9f55a82d1254a9e66a8488111fb6185b",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "3.3.0\n· 需米哈游账号",
+      "urls": [
+        "https://aka.doubaocdn.com/s/cixSLSzqIV",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/cloud-starrail-3.3.0.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-bulapps-buttonapppro",
+      "name": "底部导航栏",
+      "pkg": "com.bulapps.buttonapppro",
+      "category": "系统",
+      "tagline": "虚拟导航栏替代",
+      "desc": "底部导航栏：用悬浮按钮组替代系统导航栏，可自定义返回/主页/多任务与长按动作，支持隐藏原导航栏。",
+      "icon": "https://aka.doubaocdn.com/s/g1j4ZglT3g",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 439,
+      "versionName": "8.4.3.9",
+      "size": 4881314,
+      "sha256": "0bb83732be0e5928827a5677f76239fc1a98244938969e8953c1c14f1b86be4c",
+      "updated": "2026-12-21",
+      "minSdk": 19,
+      "notes": "8.4.3.9",
+      "urls": [
+        "https://aka.doubaocdn.com/s/YJqXunVtSw",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/bottom-navbar-8.4.3.9.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-smartisan-calendar",
+      "name": "锤子日历",
+      "pkg": "com.smartisan.calendar",
+      "category": "效率",
+      "tagline": "农历 · 节假日",
+      "desc": "锤子日历：月/周/日程视图、农历节气与调休、日程提醒与纪念日，拟物风格清爽耐看。",
+      "icon": "https://aka.doubaocdn.com/s/RrtGihFXW7",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 20170628,
+      "versionName": "1.7.4",
+      "size": 8563272,
+      "sha256": "52770059b4ad6589323792c69de1383bbff5c70ccc2281535b741900d52b8116",
+      "updated": "2026-12-21",
+      "minSdk": 14,
+      "notes": "1.7.4",
+      "urls": [
+        "https://aka.doubaocdn.com/s/EePjIckd1F",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/smartisan-calendar-1.7.4.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-cxinventor-file-explorer",
+      "name": "CX 文件管理器",
+      "pkg": "com.cxinventor.file.explorer",
+      "category": "工具",
+      "tagline": "双栏 · 免 root",
+      "desc": "CX 文件管理器：双栏浏览、分类整理、压缩解压、局域网与 FTP 访问，免 root 也能访问多数目录。",
+      "icon": "https://aka.doubaocdn.com/s/fH9yPUXuel",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 242,
+      "versionName": "2.4.2",
+      "size": 17832675,
+      "sha256": "59c122a7d6c83335bb525d181706463cc220fbfb080307161479485cfc640788",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "2.4.2",
+      "urls": [
+        "https://aka.doubaocdn.com/s/RXXvO73Fhb",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/cx-explorer-2.4.2.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-yezi-ball",
+      "name": "悬浮球",
+      "pkg": "com.yezi.ball",
+      "category": "系统",
+      "tagline": "仿 Flyme 悬浮球",
+      "desc": "仿 Flyme 风格悬浮球：单击返回、长按主页、滑动多任务，可调大小、透明度与位置，替代导航栏。",
+      "icon": "https://aka.doubaocdn.com/s/o1z4MdK3G9",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 3,
+      "versionName": "1.2",
+      "size": 1647154,
+      "sha256": "f8497ee9fa21a7c1edbaba998073fc673dc699cc01e666e26f3e0d3bb94989dc",
+      "updated": "2026-12-21",
+      "minSdk": 14,
+      "notes": "1.2",
+      "urls": [
+        "https://aka.doubaocdn.com/s/gPMYytHu2V",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/float-ball-flyme-1.2.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-qznet-floatball",
+      "name": "安卓悬浮球",
+      "pkg": "com.qznet.floatball",
+      "category": "系统",
+      "tagline": "快捷操作悬浮球",
+      "desc": "安卓悬浮球：悬浮按钮提供返回、主页、锁屏、截屏等快捷操作，支持自定义菜单与手势。",
+      "icon": "https://aka.doubaocdn.com/s/8oQWox7GoH",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 10000,
+      "versionName": "1.0.0",
+      "size": 14061607,
+      "sha256": "22d9b0b6358456f227680d648b5d26988769e9d7745b68f88227ff058636dd91",
+      "updated": "2026-12-21",
+      "minSdk": 23,
+      "notes": "1.0.0",
+      "urls": [
+        "https://aka.doubaocdn.com/s/CxGwR3g4VV",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/float-ball-1.0.0.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-xiehao-developer",
+      "name": "开发者选项",
+      "pkg": "com.xiehao.developer",
+      "category": "工具",
+      "tagline": "直达开发设置",
+      "desc": "开发者选项快捷入口：一键打开系统开发者选项与 USB 调试、动画缩放等常用开关，只有几十 KB。",
+      "icon": "https://aka.doubaocdn.com/s/7bNS4p5kms",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "size": 32613,
+      "sha256": "bafdead45e3d9ff430c811b2a4eb13d4a878b282590c4a2e9f02b5bf5001f161",
+      "updated": "2026-12-21",
+      "minSdk": 8,
+      "notes": "1.0",
+      "urls": [
+        "https://aka.doubaocdn.com/s/fFdnfdvPJE",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/dev-options-1.0.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-xiaomi-mibrain-speech",
+      "name": "小米语音引擎",
+      "pkg": "com.xiaomi.mibrain.speech",
+      "category": "工具",
+      "tagline": "离线语音合成",
+      "desc": "小米语音引擎：提供离线中文语音合成与识别能力，供阅读、导航等应用调用，音色自然。",
+      "icon": "https://aka.doubaocdn.com/s/MC434AZVBJ",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 41,
+      "versionName": "1.4.6",
+      "size": 36584381,
+      "sha256": "c084845ec99e8ad4609b6a728b4611d37ec33a796ed1d6e439643291d85a4b2f",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "1.4.6",
+      "urls": [
+        "https://aka.doubaocdn.com/s/aAi5k8Q1Yu",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/mi-speech-1.4.6.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-tldev-expandbar",
+      "name": "展开通知栏",
+      "pkg": "com.tldev.expandbar",
+      "category": "工具",
+      "tagline": "一键下拉通知栏",
+      "desc": "展开通知栏：点一下图标即展开系统通知栏，方便单手操作小屏设备，体积极小。",
+      "icon": "https://aka.doubaocdn.com/s/n3HKKUdhGa",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 2,
+      "versionName": "1.1",
+      "size": 20194,
+      "sha256": "0e4067a8a713b0f5cc00203ae2cc347cbd99f2da1caefef87befc2b600988393",
+      "updated": "2026-12-21",
+      "minSdk": 23,
+      "notes": "1.1",
+      "urls": [
+        "https://aka.doubaocdn.com/s/mwZ9OArJxr",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/expand-bar-1.1.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-tianxingjian-screenshot",
+      "name": "超级截屏",
+      "pkg": "com.tianxingjian.screenshot",
+      "category": "工具",
+      "tagline": "截屏 · 录屏 · 标注",
+      "desc": "超级截屏：长截屏、区域截屏、录屏与图片标注，支持悬浮球快捷触发与分享。",
+      "icon": "https://aka.doubaocdn.com/s/yTXWCrtmGa",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 250808,
+      "versionName": "5.0.8.8",
+      "size": 41106784,
+      "sha256": "45839b837a063c66ff6f29a1aae1fba59c6f9b4a223bd2686ed1783190df9398",
+      "updated": "2026-12-21",
+      "minSdk": 22,
+      "notes": "5.0.8.8",
+      "urls": [
+        "https://aka.doubaocdn.com/s/uw11hGouiR",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/super-screenshot-5.0.8.8.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-thinkyeah-message",
+      "name": "短信备份",
+      "pkg": "com.thinkyeah.message",
+      "category": "工具",
+      "tagline": "短信导出与还原",
+      "desc": "短信备份与还原：把短信导出为 XML/文本备份，可恢复到本机或新设备，支持按联系人与时间筛选。",
+      "icon": "https://aka.doubaocdn.com/s/q8MVVyHslU",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 5,
+      "versionName": "1.2.0",
+      "size": 3278637,
+      "sha256": "982df50c4427c813fac73dfa311368243902245d3aec973d5bcf6225a166befd",
+      "updated": "2026-12-21",
+      "minSdk": 16,
+      "notes": "1.2.0",
+      "urls": [
+        "https://aka.doubaocdn.com/s/TtuJpiUCYM",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/message-classic-1.2.0.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-qyinter-yuanshenlink",
+      "name": "原神链接",
+      "pkg": "com.qyinter.yuanshenlink",
+      "category": "游戏",
+      "tagline": "抽卡记录 · 战绩查询",
+      "desc": "原神链接工具：一键获取祈愿抽卡链接，导入抽卡记录并统计出货率，查看角色与深渊战绩。",
+      "icon": "https://aka.doubaocdn.com/s/F33LMwVmYx",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 3,
+      "versionName": "1.2.4",
+      "size": 4829382,
+      "sha256": "90f58efab1a509a6835c24ba35102d9adc017dd593887caaeb3b395c95159c40",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "1.2.4",
+      "urls": [
+        "https://aka.doubaocdn.com/s/dUuBZa3amM",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/yuanshenlink-1.2.4.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-qyinter-miyou_link",
+      "name": "米游 Link",
+      "pkg": "com.qyinter.miyou_link",
+      "category": "游戏",
+      "tagline": "米游社工具集",
+      "desc": "米游 Link：米哈游账号工具集，签到、抽卡记录、战绩与活动查询一站搞定，支持多账号。",
+      "icon": "https://aka.doubaocdn.com/s/tVeMzP3bpL",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 1,
+      "versionName": "1.2.0",
+      "size": 23706597,
+      "sha256": "025b321513354b63a118fbaddbc320a3436257759bb7beb5bd8c2ed8993cf4ef",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "1.2.0",
+      "urls": [
+        "https://aka.doubaocdn.com/s/aGSrG2VyAn",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/miyou-link-1.2.0.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-lelaer-yshelper",
+      "name": "YShelper",
+      "pkg": "com.lelaer.yshelper",
+      "category": "游戏",
+      "tagline": "原神辅助工具集",
+      "desc": "YShelper：原神玩家工具箱，地图资源、材料计算、角色面板与抽卡分析，支持离线查询。",
+      "icon": "https://aka.doubaocdn.com/s/TdeQjVJEv8",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 397,
+      "versionName": "3.9.7",
+      "size": 64620289,
+      "sha256": "10bc098444d3507a62c1566a89a8a0ed095c5166cd54756d62ff9a4233abc79a",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "3.9.7",
+      "urls": [
+        "https://aka.doubaocdn.com/s/rURxq3LEIS",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/yshelper-3.9.7.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-laydev-bilibili",
+      "name": "Bili Saver",
+      "pkg": "com.laydev.bilibili",
+      "category": "影音",
+      "tagline": "B 站视频下载",
+      "desc": "Bili Saver：解析并下载 B 站视频、番剧与音频，支持清晰度与音轨选择，可后台下载。",
+      "icon": "https://aka.doubaocdn.com/s/eZWY3Y6QHZ",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 2,
+      "versionName": "1.0.2",
+      "size": 21023839,
+      "sha256": "4e634cbbd466d0e4a213a020cedfefb1c6e03fa56897f1b3107f66d820cc617b",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "1.0.2",
+      "urls": [
+        "https://aka.doubaocdn.com/s/0VLDUsP14e",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/bili-saver-1.0.2.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-imcys-bilibilias",
+      "name": "BILIBILIAS",
+      "pkg": "com.imcys.bilibilias",
+      "category": "影音",
+      "tagline": "B 站缓存导出",
+      "desc": "BILIBILIAS：把 B 站已缓存视频导出为 mp4、合并音画与弹幕，方便离线保存与转存。",
+      "icon": "https://aka.doubaocdn.com/s/qt53aZF0xW",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 215,
+      "versionName": "2.1.5",
+      "size": 40911907,
+      "sha256": "66f069ed4db4f4f15f7fe87dfa977c724401c69449fe5ff10529b42508b855c4",
+      "updated": "2026-12-21",
+      "minSdk": 23,
+      "notes": "2.1.5\n· 第三方改签名",
+      "urls": [
+        "https://aka.doubaocdn.com/s/RB8SUmVS6Q",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/bilibilias-2.1.5.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-google-android-apps-authenticator2",
+      "name": "Authenticator",
+      "pkg": "com.google.android.apps.authenticator2",
+      "category": "工具",
+      "tagline": "两步验证码",
+      "desc": "Google Authenticator：为账号生成两步验证动态码，支持扫码添加、多账户与时间校正，可离线使用。",
+      "icon": "https://aka.doubaocdn.com/s/R8krYKl30t",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 7001038,
+      "versionName": "7.0",
+      "size": 6242259,
+      "sha256": "9146848547880ec7471d4cc91f10411acd167e3c7aa9358dbe7c1bbc82f69bcf",
+      "updated": "2026-12-21",
+      "minSdk": 23,
+      "notes": "7.0",
+      "urls": [
+        "https://aka.doubaocdn.com/s/GlPXLGafjZ",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/authenticator-7.0.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-farplace-qingzhuo",
+      "name": "清浊",
+      "pkg": "com.farplace.qingzhuo",
+      "category": "工具",
+      "tagline": "一键清理 · 规则自定义",
+      "desc": "清浊：垃圾清理工具，可自定义清理规则、查看存储占用、批量卸载与文件粉碎，界面简洁无广告。",
+      "icon": "https://aka.doubaocdn.com/s/TFnq99TyoQ",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 94,
+      "versionName": "newYear",
+      "size": 3952504,
+      "sha256": "2b57973bd5941bc9aa12cc12906be629f5f6476933e31a00dffdb9f2cd3508a1",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "newYear",
+      "urls": [
+        "https://aka.doubaocdn.com/s/mgLs9W39ni",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/qingzhuo-newyear.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-clover-daysmatter",
+      "name": "倒数日",
+      "pkg": "com.clover.daysmatter",
+      "category": "效率",
+      "tagline": "纪念日 · 正倒数",
+      "desc": "倒数日 Days Matter：记录生日、纪念日与截止日，正数/倒数显示、桌面小组件与提醒，支持分类与云备份。",
+      "icon": "https://aka.doubaocdn.com/s/ShvN2XjbMy",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 106,
+      "versionName": "1.10.14",
+      "size": 21783446,
+      "sha256": "4aca9823478201ea62fc04d298ad6227ffbd084a835d61512eed5390e10488b7",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "1.10.14",
+      "urls": [
+        "https://aka.doubaocdn.com/s/lO67csaSEm",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/daysmatter-1.10.14.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-nd-sms",
+      "name": "安卓短信",
+      "pkg": "com.nd.sms",
+      "category": "工具",
+      "tagline": "轻量短信客户端",
+      "desc": "安卓短信：轻量短信应用，支持会话视图、双卡选择、快捷回复与短信备份，占用极小，兼容老设备。",
+      "icon": "https://aka.doubaocdn.com/s/ONSxgYnen5",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 37,
+      "versionName": "3.5.2",
+      "size": 6591294,
+      "sha256": "6bf44780bd9d0c33657eeb92d4cfdc1709dabe20e9914f32bbbe22f21df3c600",
+      "updated": "2026-12-21",
+      "minSdk": 7,
+      "notes": "3.5.2",
+      "urls": [
+        "https://aka.doubaocdn.com/s/goIgGC1140",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/sms-3.5.2.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-baidu-input",
+      "name": "百度输入法",
+      "pkg": "com.baidu.input",
+      "category": "输入",
+      "tagline": "26 键 · 手写 · 语音",
+      "desc": "百度输入法经典版：26 键拼音、手写、语音输入与词库联想，皮肤简洁、占用低，兼容低版本安卓。",
+      "icon": "https://aka.doubaocdn.com/s/Tmb2isbbcV",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 62,
+      "versionName": "4.2.5.5",
+      "size": 7604366,
+      "sha256": "dbab6bd0913e12d6464bb0bb0ce029ffd3761b1606e4e096c15bb874cf7163a3",
+      "updated": "2026-12-21",
+      "minSdk": 7,
+      "notes": "4.2.5.5",
+      "urls": [
+        "https://aka.doubaocdn.com/s/40rVD7svG5",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/baidu-ime-4.2.5.5.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-baidu-padinput",
+      "name": "百度输入法 PAD 版",
+      "pkg": "com.baidu.padinput",
+      "category": "输入",
+      "tagline": "平板布局 · 悬浮键盘",
+      "desc": "百度输入法平板版：为横屏与大屏优化的键盘布局，支持悬浮键盘、手写与语音输入。",
+      "icon": "https://aka.doubaocdn.com/s/812QxMtoNM",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 35,
+      "versionName": "3.0.5.6",
+      "size": 4252616,
+      "sha256": "58d4d1a4a74865a1bc475215838e69535c27573641eda55709e3cc926e04d7ed",
+      "updated": "2026-12-21",
+      "minSdk": 8,
+      "notes": "3.0.5.6",
+      "urls": [
+        "https://aka.doubaocdn.com/s/UaKnANLzBl",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/baidu-ime-pad-3.0.5.6.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "com-nhstudio-icalendar-calendarios-iphonecalendar",
+      "name": "iCalendar",
+      "pkg": "com.nhstudio.icalendar.calendarios.iphonecalendar",
+      "category": "效率",
+      "tagline": "仿 iOS 日历",
+      "desc": "iCalendar：仿 iOS 风格的日历应用，月视图与日程列表、农历显示、日程提醒，界面干净。",
+      "icon": "https://aka.doubaocdn.com/s/JlBK7xEkRp",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 12,
+      "versionName": "1.1.0",
+      "size": 6703434,
+      "sha256": "075b3a7c6322eaa9c17aa1c7d3cbf5e87aa3a494a73d017aa5dfad11c2c6d8d3",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "1.1.0",
+      "urls": [
+        "https://aka.doubaocdn.com/s/oZtP3atm32",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/icalendar-1.1.0.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "bos-consoar-countdown",
+      "name": "TheDay",
+      "pkg": "bos.consoar.countdown",
+      "category": "效率",
+      "tagline": "倒计时 · 纪念日",
+      "desc": "TheDay 倒计时：多类型倒计时与纪念日，支持正计时、农历生日、桌面小组件与自定义背景。",
+      "icon": "https://aka.doubaocdn.com/s/KRHoNgNzgE",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 26,
+      "versionName": "0.2.14",
+      "size": 3097951,
+      "sha256": "3f50155437bedcb8933abb62688cf8ab0007d5f6bf3e0ec4acc8e1e8090b0cf2",
+      "updated": "2026-12-21",
+      "minSdk": 15,
+      "notes": "0.2.14",
+      "urls": [
+        "https://aka.doubaocdn.com/s/lEm1exPfPq",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/theday-0.2.14.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "audioeditor-musiceditor-soundeditor-songeditor",
+      "name": "音频剪辑",
+      "pkg": "audioeditor.musiceditor.soundeditor.songeditor",
+      "category": "影音",
+      "tagline": "剪切 · 合并 · 变声",
+      "desc": "音频剪辑工具：音频剪切、拼接、混音、变速变调与格式转换，支持导入本地音乐与录音。",
+      "icon": "https://aka.doubaocdn.com/s/dj8lF1DXEK",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 10131,
+      "versionName": "2.01.03.0805",
+      "size": 66182631,
+      "sha256": "88b1c08788413cd9e078a73d8bfb002df7abe50543597b3783f21f35c5fdf127",
+      "updated": "2026-12-21",
+      "minSdk": 23,
+      "notes": "2.01.03.0805",
+      "urls": [
+        "https://aka.doubaocdn.com/s/KiXicLcAV1",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/audio-editor-2.01.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "ru-maximoff-apktool",
+      "name": "Apktool M",
+      "pkg": "ru.maximoff.apktool",
+      "category": "工具",
+      "tagline": "APK 反编译 · 签名",
+      "desc": "Apktool M：手机上反编译与重打包 APK、编辑资源与清单、签名与优化，玩机改包利器。",
+      "icon": "https://aka.doubaocdn.com/s/mae34yKxuJ",
+      "developer": "第三方 · 原件分发",
+      "versionCode": 2025062701,
+      "versionName": "2.4.0-250627",
+      "size": 15884561,
+      "sha256": "a0282c6c6d390ef1442317105da19218eeee7c340bd8bded2ab2de8da68d63ef",
+      "updated": "2026-12-21",
+      "minSdk": 14,
+      "notes": "2.4.0-250627",
+      "urls": [
+        "https://aka.doubaocdn.com/s/9Jn5uxheku",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/apktool-m-2.4.0.apk"
+      ],
+      "history": []
     }
   ],
-  "rev": 2026122116,
   "store": {
-    "versionCode": 5,
-    "versionName": "1.2.1",
+    "versionCode": 6,
+    "versionName": "1.2.2",
     "size": 0,
     "sha256": "",
     "urls": [
-      "https://github.com/honkainexusanima/WatchStore/releases/download/v1.2.1/WatchStore-1.2.1.apk"
+      "https://github.com/honkainexusanima/WatchStore/releases/download/v1.2.2/WatchStore-1.2.2.apk"
     ],
-    "notes": "新增 36 款第三方应用（桌面/工具/影音/游戏/办公等）；索引扩到 55 款；继续修复多源缓存导致的列表不全。"
+    "notes": "新增 35 款第三方应用（日历/输入法/游戏工具/截屏/悬浮球等），工坊助手升级 1.6.0；索引扩到 91 款。"
   }
 }
