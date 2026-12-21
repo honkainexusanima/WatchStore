@@ -255,6 +255,15 @@ public class DetailActivity extends Activity {
             content.addView(st);
         }
 
+        // 与当前设备是否兼容
+        if (!Compat.ok(app)) {
+            TextView cw = Ui.text(this, "⚠ 本机可能无法安装：" + Compat.reason(app)
+                    + "（当前 " + Compat.deviceLine(this) + "）", 8.5f, Ui.WARN, false);
+            cw.setPadding(Ui.dp(this, 2), Ui.dp(this, 5), Ui.dp(this, 2), 0);
+            cw.setLineSpacing(Ui.dp(this, 1), 1.15f);
+            content.addView(cw);
+        }
+
         // 应用介绍
         if (app.desc.length() > 0) {
             LinearLayout card = Ui.column(this);
@@ -597,7 +606,7 @@ public class DetailActivity extends Activity {
         }
     }
 
-    private static String sdkName(int sdk) {
+    public static String sdkName(int sdk) {
         switch (sdk) {
             case 7:
                 return "2.1";

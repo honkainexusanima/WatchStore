@@ -20,7 +20,7 @@ public final class StoreIndex {
     public static final String K_JSON_TIME = "index_updated";
 
     /** 索引镜像（豆包 CDN 上的静态副本），构建时写入。 */
-    public static final String CDN_MIRROR = "https://aka.doubaocdn.com/s/ix9DnrtIU6";
+    public static final String CDN_MIRROR = "https://aka.doubaocdn.com/s/wYil5601VE";
     public static final String GITHUB_RAW =
             "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/index.json";
     /** 源名称，供设置页与提示文案使用。 */
@@ -82,6 +82,8 @@ public final class StoreIndex {
         public String updated = "";
         public String notes = "";
         public int minSdk = 0;
+        /** 安装包内包含的 CPU 架构；空表示通用包。 */
+        public List<String> abis = new ArrayList<>();
         public ApkFile main = new ApkFile();
         public List<ApkFile> variants = new ArrayList<>();
         public List<ApkFile> history = new ArrayList<>();
@@ -252,6 +254,13 @@ public final class StoreIndex {
                 it.updated = a.optString("updated", "");
                 it.notes = a.optString("notes", "");
                 it.minSdk = a.optInt("minSdk", 0);
+                JSONArray ab = a.optJSONArray("abis");
+                if (ab != null) {
+                    for (int j = 0; j < ab.length(); j++) {
+                        String v = ab.optString(j, "");
+                        if (v.length() > 0) it.abis.add(v);
+                    }
+                }
 
                 it.main.kind = "main";
                 it.main.pkg = it.pkg;

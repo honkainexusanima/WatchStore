@@ -99,7 +99,8 @@
         ],
         "notes": "5.5.3\n· 支持 Android 2.1+ 老设备\n· 文档 / 表格 / 演示 / PDF\n· 体积小，占用低"
       }
-    ]
+    ],
+    "abis": []
   },
   {
     "id": "lanyun",
@@ -121,7 +122,10 @@
       "https://aka.doubaocdn.com/s/0GsaM7DRuX",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12/lanyun-1.3.2.9-armv7a.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "deepseek",
@@ -187,7 +191,10 @@
       "https://aka.doubaocdn.com/s/VfbYLkwBUV",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12/chrome-119.0.6045.134-armv7a.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "hiddify",
@@ -209,7 +216,10 @@
       "https://aka.doubaocdn.com/s/E988nlQfNj",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12/hiddify-next-0.1.0-armv7a.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "shadowsocks",
@@ -253,7 +263,10 @@
       "https://aka.doubaocdn.com/s/AI02kXsJxN",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12/lx-music-1.8.4-arm64.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a"
+    ]
   },
   {
     "id": "radio",
@@ -297,7 +310,10 @@
       "https://aka.doubaocdn.com/s/WQoLK4s1lN",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-b/bedlam-1.7.1-armv7a.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "nekobox",
@@ -319,7 +335,10 @@
       "https://aka.doubaocdn.com/s/ON1GOoOs4o",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-b/nekobox-1.4.2-armv7a.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "sstv",
@@ -341,7 +360,13 @@
       "https://aka.doubaocdn.com/s/1ZJAi3p0iP",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-b/shadowsocks-tv-5.3.4.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ]
   },
   {
     "id": "org-aospstudio-launcher3",
@@ -363,7 +388,8 @@
       "https://aka.doubaocdn.com/s/sVV82F3DII",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/launcher3-aosp-10.0.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-sohu-inputmethod-sogou",
@@ -399,6 +425,10 @@
         ],
         "notes": "4.1"
       }
+    ],
+    "abis": [
+      "",
+      "armeabi"
     ]
   },
   {
@@ -421,7 +451,10 @@
       "https://aka.doubaocdn.com/s/Hx2gVdLq0U",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/uc-browser-11.9.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-miHoYo-cloudgames-Nap",
@@ -443,7 +476,11 @@
       "https://aka.doubaocdn.com/s/yBbYwk35Jz",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/cloud-zzz-2.2.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-google-android-apps-cloudprint",
@@ -465,7 +502,8 @@
       "https://aka.doubaocdn.com/s/QVyycXb5iY",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/cloudprint-1.47.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-google-android-contacts",
@@ -487,7 +525,8 @@
       "https://aka.doubaocdn.com/s/uV1vstyw1i",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/google-contacts-3.57.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-google-android-apps-inbox",
@@ -509,7 +548,10 @@
       "https://aka.doubaocdn.com/s/g6zEDfcN4G",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/inbox-1.31.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi"
+    ]
   },
   {
     "id": "com-ericxiang-googleinstaller",
@@ -531,7 +573,8 @@
       "https://aka.doubaocdn.com/s/5DKPpDNwsx",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/googleinstaller-3.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-binary-hyperdroid",
@@ -553,7 +596,8 @@
       "https://aka.doubaocdn.com/s/iQdmDLWAgc",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/hyperdroid-1.4.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-bitlingqi-zzzmap",
@@ -589,6 +633,10 @@
         ],
         "notes": "1.1.0"
       }
+    ],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
     ]
   },
   {
@@ -611,7 +659,16 @@
       "https://aka.doubaocdn.com/s/bTMFZAz7k6",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/lenovo-calendar-2.19.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi",
+      "armeabi-v7a",
+      "mips",
+      "mips64",
+      "x86",
+      "x86_64"
+    ]
   },
   {
     "id": "me-twrp-twrpapp",
@@ -633,7 +690,8 @@
       "https://aka.doubaocdn.com/s/puJV6Rtrfu",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/twrp-1.22.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-android-calendar",
@@ -655,7 +713,10 @@
       "https://aka.doubaocdn.com/s/KfDS2hryQY",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/aosp-calendar-15.7.3.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi"
+    ]
   },
   {
     "id": "bin-mt-plus",
@@ -677,7 +738,13 @@
       "https://aka.doubaocdn.com/s/oRt760x4XW",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/mt-manager-2.19.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ]
   },
   {
     "id": "cn-nubia-calendar-preset",
@@ -699,7 +766,8 @@
       "https://aka.doubaocdn.com/s/v335JyE4U2",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/nubia-calendar-4.1.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-treydev-ons",
@@ -721,7 +789,8 @@
       "https://aka.doubaocdn.com/s/C9zTKyl5UE",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/oneshade-2.3.5.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "org-geogebra-android-calculator-suite",
@@ -757,6 +826,9 @@
         ],
         "notes": "5.2.893.1"
       }
+    ],
+    "abis": [
+      "armeabi-v7a"
     ]
   },
   {
@@ -779,7 +851,11 @@
       "https://aka.doubaocdn.com/s/JxclAE8Cvx",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/music-downloader-2.0.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-microsoft-office-outlook",
@@ -801,7 +877,10 @@
       "https://aka.doubaocdn.com/s/dxXlUY1deF",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/outlook-4.2044.3.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a"
+    ]
   },
   {
     "id": "com-microsoft-outlooklite",
@@ -823,7 +902,10 @@
       "https://aka.doubaocdn.com/s/E3TVx0HIH1",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/outlook-lite-3.59.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-ea-game-pvzfree_row",
@@ -845,7 +927,10 @@
       "https://aka.doubaocdn.com/s/6wODMqWcKW",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/pvz2-2.9.10.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "st-android-android11-android-eleven-wallpapers-theme-launcher",
@@ -867,7 +952,8 @@
       "https://aka.doubaocdn.com/s/VKaQgeS7mK",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/android11-launcher-1.0.1.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-tombayley-statusbar",
@@ -889,7 +975,13 @@
       "https://aka.doubaocdn.com/s/h9veCvx5rK",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/super-statusbar-2.9.1.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ]
   },
   {
     "id": "com-allakore-swapnoroot",
@@ -911,7 +1003,10 @@
       "https://aka.doubaocdn.com/s/MzdS646w19",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/swap-noroot-4.7.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a"
+    ]
   },
   {
     "id": "me-ag2s-tts",
@@ -933,7 +1028,8 @@
       "https://aka.doubaocdn.com/s/N16meaB7Ej",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/tts-ag2s-0.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "mark-via",
@@ -969,7 +1065,8 @@
         ],
         "notes": "3.9.10"
       }
-    ]
+    ],
+    "abis": []
   },
   {
     "id": "videoeditor-videorecorder-screenrecorder",
@@ -991,7 +1088,10 @@
       "https://aka.doubaocdn.com/s/A1pq2LFJVc",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/xrecorder-2.4.4.1.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a"
+    ]
   },
   {
     "id": "com-kingfore-TextToVoice",
@@ -1013,7 +1113,10 @@
       "https://aka.doubaocdn.com/s/qopZ9nIIkU",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/tts-kingfore-1.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi"
+    ]
   },
   {
     "id": "com-xiaomi-aischedule",
@@ -1035,7 +1138,10 @@
       "https://aka.doubaocdn.com/s/4wohVAUBd9",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/xiaomi-schedule-1.1.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-xiaomi-xiaoailite",
@@ -1057,7 +1163,11 @@
       "https://aka.doubaocdn.com/s/71F3lvi1O0",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/xiaoai-lite-2.12.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-miui-voiceassist",
@@ -1079,7 +1189,11 @@
       "https://aka.doubaocdn.com/s/ebmt73kRYX",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/xiaoai-6.124.3.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-aesq-iwzhe",
@@ -1101,7 +1215,10 @@
       "https://aka.doubaocdn.com/s/KCB8cVz4FY",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/xinghuo-tv-1.0.50.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-hdeva-launcher",
@@ -1123,7 +1240,8 @@
       "https://aka.doubaocdn.com/s/rmLhNC4Xsv",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/lean-launcher-1.1.7.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "ru-zdevs-zarchiver",
@@ -1145,7 +1263,10 @@
       "https://aka.doubaocdn.com/s/KpQp2VJxbb",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/zarchiver-0.8.5.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-zhaozhao-zhang-chinalaw",
@@ -1167,7 +1288,8 @@
       "https://aka.doubaocdn.com/s/qaxv2rMq0y",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/chinalaw-9.6.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-popcap-pvz",
@@ -1189,7 +1311,10 @@
       "https://aka.doubaocdn.com/s/51tRjYTrFe",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-c/pvz-1.3.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi"
+    ]
   },
   {
     "id": "com-google-android-calendar",
@@ -1211,7 +1336,10 @@
       "https://aka.doubaocdn.com/s/tVWJ9eWLOM",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/google-calendar-2025.29.1.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a"
+    ]
   },
   {
     "id": "com-google-android-calculator",
@@ -1233,7 +1361,8 @@
       "https://aka.doubaocdn.com/s/Sbd877wBGH",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/google-calculator-8.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-google-android-apps-googleassistant",
@@ -1255,7 +1384,8 @@
       "https://aka.doubaocdn.com/s/4laaFbkUeL",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/google-assistant-0.1.45.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-goplaycn-googleinstall",
@@ -1277,7 +1407,13 @@
       "https://aka.doubaocdn.com/s/eB0mVuUb49",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/go-installer-4.8.7.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi",
+      "armeabi-v7a",
+      "x86"
+    ]
   },
   {
     "id": "com-gmsinstaller",
@@ -1299,7 +1435,8 @@
       "https://aka.doubaocdn.com/s/UDVmNHyYlf",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/gms-installer-4.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-howie-gserverinstall",
@@ -1321,7 +1458,8 @@
       "https://aka.doubaocdn.com/s/YASU3NyBLQ",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/gms-installer-4.4.8.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-lrshared",
@@ -1343,7 +1481,8 @@
       "https://aka.doubaocdn.com/s/p2TzRvx2fF",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/split-screen-1.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "org-mozilla-firefox",
@@ -1365,7 +1504,11 @@
       "https://aka.doubaocdn.com/s/jaaXW7uOMw",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/firefox-68.12.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "eu-depau-etchdroid",
@@ -1387,7 +1530,13 @@
       "https://aka.doubaocdn.com/s/T6oaSiLReQ",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/etchdroid-2.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ]
   },
   {
     "id": "com-miHoYo-cloudgames-ys",
@@ -1409,7 +1558,11 @@
       "https://aka.doubaocdn.com/s/9UxyR63yUh",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/cloud-genshin-6.0.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-miHoYo-cloudgames-hkrpg",
@@ -1431,7 +1584,11 @@
       "https://aka.doubaocdn.com/s/cixSLSzqIV",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/cloud-starrail-3.3.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-bulapps-buttonapppro",
@@ -1453,7 +1610,8 @@
       "https://aka.doubaocdn.com/s/YJqXunVtSw",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/bottom-navbar-8.4.3.9.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-smartisan-calendar",
@@ -1475,7 +1633,16 @@
       "https://aka.doubaocdn.com/s/EePjIckd1F",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/smartisan-calendar-1.7.4.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi",
+      "armeabi-v7a",
+      "mips",
+      "mips64",
+      "x86",
+      "x86_64"
+    ]
   },
   {
     "id": "com-cxinventor-file-explorer",
@@ -1497,7 +1664,8 @@
       "https://aka.doubaocdn.com/s/RXXvO73Fhb",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/cx-explorer-2.4.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-yezi-ball",
@@ -1519,7 +1687,13 @@
       "https://aka.doubaocdn.com/s/gPMYytHu2V",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/float-ball-flyme-1.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi",
+      "armeabi-v7a",
+      "mips",
+      "x86"
+    ]
   },
   {
     "id": "com-qznet-floatball",
@@ -1541,7 +1715,12 @@
       "https://aka.doubaocdn.com/s/CxGwR3g4VV",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/float-ball-1.0.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-xiehao-developer",
@@ -1563,7 +1742,8 @@
       "https://aka.doubaocdn.com/s/fFdnfdvPJE",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/dev-options-1.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-xiaomi-mibrain-speech",
@@ -1585,7 +1765,11 @@
       "https://aka.doubaocdn.com/s/aAi5k8Q1Yu",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/mi-speech-1.4.6.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-tldev-expandbar",
@@ -1607,7 +1791,8 @@
       "https://aka.doubaocdn.com/s/mwZ9OArJxr",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/expand-bar-1.1.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-tianxingjian-screenshot",
@@ -1629,7 +1814,11 @@
       "https://aka.doubaocdn.com/s/uw11hGouiR",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/super-screenshot-5.0.8.8.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-thinkyeah-message",
@@ -1651,7 +1840,8 @@
       "https://aka.doubaocdn.com/s/TtuJpiUCYM",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/message-classic-1.2.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-qyinter-yuanshenlink",
@@ -1673,7 +1863,8 @@
       "https://aka.doubaocdn.com/s/dUuBZa3amM",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/yuanshenlink-1.2.4.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-qyinter-miyou_link",
@@ -1695,7 +1886,12 @@
       "https://aka.doubaocdn.com/s/aGSrG2VyAn",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/miyou-link-1.2.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+    ]
   },
   {
     "id": "com-lelaer-yshelper",
@@ -1717,7 +1913,11 @@
       "https://aka.doubaocdn.com/s/rURxq3LEIS",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/yshelper-3.9.7.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-laydev-bilibili",
@@ -1739,7 +1939,13 @@
       "https://aka.doubaocdn.com/s/0VLDUsP14e",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/bili-saver-1.0.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ]
   },
   {
     "id": "com-imcys-bilibilias",
@@ -1761,7 +1967,12 @@
       "https://aka.doubaocdn.com/s/RB8SUmVS6Q",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/bilibilias-2.1.5.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+    ]
   },
   {
     "id": "com-google-android-apps-authenticator2",
@@ -1783,7 +1994,8 @@
       "https://aka.doubaocdn.com/s/GlPXLGafjZ",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/authenticator-7.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-farplace-qingzhuo",
@@ -1805,7 +2017,13 @@
       "https://aka.doubaocdn.com/s/mgLs9W39ni",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/qingzhuo-newyear.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ]
   },
   {
     "id": "com-clover-daysmatter",
@@ -1827,7 +2045,13 @@
       "https://aka.doubaocdn.com/s/lO67csaSEm",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/daysmatter-1.10.14.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ]
   },
   {
     "id": "com-nd-sms",
@@ -1849,7 +2073,8 @@
       "https://aka.doubaocdn.com/s/goIgGC1140",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/sms-3.5.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-baidu-input",
@@ -1871,7 +2096,10 @@
       "https://aka.doubaocdn.com/s/40rVD7svG5",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/baidu-ime-4.2.5.5.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi"
+    ]
   },
   {
     "id": "com-baidu-padinput",
@@ -1893,7 +2121,10 @@
       "https://aka.doubaocdn.com/s/UaKnANLzBl",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/baidu-ime-pad-3.0.5.6.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi"
+    ]
   },
   {
     "id": "com-nhstudio-icalendar-calendarios-iphonecalendar",
@@ -1915,7 +2146,8 @@
       "https://aka.doubaocdn.com/s/oZtP3atm32",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/icalendar-1.1.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "bos-consoar-countdown",
@@ -1937,7 +2169,8 @@
       "https://aka.doubaocdn.com/s/lEm1exPfPq",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/theday-0.2.14.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "audioeditor-musiceditor-soundeditor-songeditor",
@@ -1959,7 +2192,11 @@
       "https://aka.doubaocdn.com/s/KiXicLcAV1",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/audio-editor-2.01.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "ru-maximoff-apktool",
@@ -1981,7 +2218,13 @@
       "https://aka.doubaocdn.com/s/9Jn5uxheku",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-d/apktool-m-2.4.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ]
   },
   {
     "id": "com-xiaomi-market",
@@ -2003,7 +2246,11 @@
       "https://aka.doubaocdn.com/s/TzfzHsHlDF",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/xiaomi-market-4.75.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-baidu-voicesearch",
@@ -2025,7 +2272,10 @@
       "https://aka.doubaocdn.com/s/fT3y9ykeP5",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/xiaodu-6.5.5.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "tool-android-hd-camera",
@@ -2047,7 +2297,10 @@
       "https://aka.doubaocdn.com/s/PBSBUT0U7d",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/camera-4.2.4.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi"
+    ]
   },
   {
     "id": "com-farmerbb-taskbar",
@@ -2069,7 +2322,8 @@
       "https://aka.doubaocdn.com/s/YySiBH5NTP",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/taskbar-6.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-ting-mp3-qianqian-android",
@@ -2091,7 +2345,10 @@
       "https://aka.doubaocdn.com/s/2jOGlGtwvU",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/qianqian-2.1.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi"
+    ]
   },
   {
     "id": "com-huangxj-reboot",
@@ -2113,7 +2370,8 @@
       "https://aka.doubaocdn.com/s/WwnuqEKE8X",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/reboot-3.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "tv-danmaku-bili",
@@ -2135,7 +2393,11 @@
       "https://aka.doubaocdn.com/s/fzzdteojnt",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/bilibili-6.53.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a",
+      "x86"
+    ]
   },
   {
     "id": "com-vivo-easyshare",
@@ -2157,7 +2419,11 @@
       "https://aka.doubaocdn.com/s/XVdEPFi9i5",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/easyshare-6.4.4.8.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-mulin-mlsuperfloat",
@@ -2179,7 +2445,11 @@
       "https://aka.doubaocdn.com/s/eZUoySeDWg",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/super-float-V1.0.5.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-apowersoft-mirror",
@@ -2201,7 +2471,10 @@
       "https://aka.doubaocdn.com/s/HBudHCiUVf",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/apowermirror-1.7.29.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-tencent-android-qqdownloader",
@@ -2223,7 +2496,11 @@
       "https://aka.doubaocdn.com/s/inKoNeNc4P",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/qqdownloader-9.0.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi"
+    ]
   },
   {
     "id": "com-baidu-appsearch",
@@ -2245,7 +2522,12 @@
       "https://aka.doubaocdn.com/s/fH65EPt8ZW",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/baidu-appsearch-9.6.2.8.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "",
+      "arm64-v8a",
+      "armeabi"
+    ]
   },
   {
     "id": "com-ximalaya-ting-android",
@@ -2267,7 +2549,10 @@
       "https://aka.doubaocdn.com/s/kPKZwTk72j",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/ximalaya-9.3.79.3.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-tencent-mm",
@@ -2289,7 +2574,10 @@
       "https://aka.doubaocdn.com/s/43eUObTXaw",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/wechat-8.0.0.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-microsoft-launcher",
@@ -2311,7 +2599,11 @@
       "https://aka.doubaocdn.com/s/DsjEpxQJjN",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/ms-launcher-6.2.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ]
   },
   {
     "id": "com-wandoujia-phoenix2",
@@ -2333,7 +2625,10 @@
       "https://aka.doubaocdn.com/s/Km9JsEoKrb",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/wandoujia-6.13.31.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi"
+    ]
   },
   {
     "id": "com-cz-mfs",
@@ -2355,7 +2650,8 @@
       "https://aka.doubaocdn.com/s/U3WQrkmnAQ",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/font-scaler-2.1.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "com-gzapp-volumeman",
@@ -2377,7 +2673,8 @@
       "https://aka.doubaocdn.com/s/fwxYD5lCZK",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/volumeman-1.2.8.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "amirz-rootless-nexuslauncher",
@@ -2399,7 +2696,8 @@
       "https://aka.doubaocdn.com/s/BXTKKRX6b1",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/rootless-pixel-3.9.1.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": []
   },
   {
     "id": "org-videolan-vlc",
@@ -2421,6 +2719,9 @@
       "https://aka.doubaocdn.com/s/CNdDe9uhQE",
       "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-e/vlc-3.6.5.apk"
     ],
-    "history": []
+    "history": [],
+    "abis": [
+      "armeabi-v7a"
+    ]
   }
 ]

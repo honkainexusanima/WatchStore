@@ -7,15 +7,20 @@ import android.content.Intent;
 import android.content.pm.PackageInfo;
 import android.net.Uri;
 import android.os.Build;
-import android.graphics.Typeface;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.text.Editable;
+import android.text.InputType;
+import android.text.TextWatcher;
 import android.util.TypedValue;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.inputmethod.EditorInfo;
+import android.widget.EditText;
 import android.widget.FrameLayout;
+import android.widget.HorizontalScrollView;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
@@ -25,11 +30,16 @@ import java.io.File;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
+import java.util.Map;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 public class MainActivity extends Activity {
+
+    public static final String K_HIDE_INCOMPAT = "hide_incompat";
 
     private final Handler ui = new Handler(Looper.getMainLooper());
     private final ExecutorService pool = Executors.newSingleThreadExecutor();
@@ -39,18 +49,44 @@ public class MainActivity extends Activity {
     private TextView refreshBtn;
     private TextView selfUp;
     private TextView footer;
-    private TextView[] tabs;
+    private EditText search;
+    private LinearLayout chipRow;
     private ScrollView scroll;
 
     private StoreIndex index;
-    private int filter = 0;
+    /** 0 全部 / 1 可更新 / 2 已安装 */
+    private int tab = 0;
+    /** 分类筛选，空表示不过滤 */
+    private String cat = "";
+    private String query = "";
+    private String chipSig = "";
+    private final List<TextView> chips = new ArrayList<>();
     private boolean loading = false;
 
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
         setContentView(buildUi());
+        handleIntent(getIntent());
+        Notifier.ensureChannel(this);
+        Notifier.askPermission(this);
+        UpdateJobService.schedule(this);
         load(false);
+    }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        handleIntent(intent);
+    }
+
+    private void handleIntent(Intent i) {
+        if (i != null && i.getIntExtra("filter", -1) >= 0) {
+            tab = Math.min(2, i.getIntExtra("filter", 0));
+            cat = "";
+            if (index != null) render();
+        }
     }
 
     @Override
@@ -69,8 +105,8 @@ public class MainActivity extends Activity {
 
         // 标题栏
         LinearLayout head = Ui.row(this);
-        head.setPadding(Ui.dp(this, 13), Ui.dp(this, 10), Ui.dp(this, 8), Ui.dp(this, 1));
-        TextView title = Ui.text(this, "腕表商店", 16f, Ui.TEXT, true);
+        head.setPadding(Ui.dp(this, 13), Ui.dp(this, 8), Ui.dp(this, 8), Ui.dp(this, 1));
+        TextView title = Ui.text(this, "腕表商店", 15f, Ui.TEXT, true);
         head.addView(title, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
         refreshBtn = Ui.text(this, "↻", 17f, Ui.ACCENT2, true);
         refreshBtn.setGravity(Gravity.CENTER);
@@ -84,9 +120,9 @@ public class MainActivity extends Activity {
         head.addView(refreshBtn);
         col.addView(head);
 
-        // 副标题
-        sub = Ui.text(this, "正在连接索引源…", 9f, Ui.DIM, false);
-        sub.setPadding(Ui.dp(this, 13), 0, Ui.dp(this, 12), Ui.dp(this, 4));
+        // 副标题：设备信息 + 数量
+        sub = Ui.text(this, "正在读取设备信息…", 8.5f, Ui.DIM, false);
+        sub.setPadding(Ui.dp(this, 13), 0, Ui.dp(this, 12), Ui.dp(this, 3));
         sub.setSingleLine(true);
         sub.setEllipsize(android.text.TextUtils.TruncateAt.END);
         col.addView(sub);
@@ -99,7 +135,7 @@ public class MainActivity extends Activity {
         LinearLayout.LayoutParams slp = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
         slp.leftMargin = Ui.dp(this, 13);
-        slp.bottomMargin = Ui.dp(this, 4);
+        slp.bottomMargin = Ui.dp(this, 3);
         col.addView(selfUp, slp);
         selfUp.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -108,36 +144,80 @@ public class MainActivity extends Activity {
             }
         });
 
-        // 过滤标签
-        LinearLayout tabRow = Ui.row(this);
-        tabRow.setPadding(Ui.dp(this, 12), 0, Ui.dp(this, 12), Ui.dp(this, 4));
-        tabs = new TextView[3];
-        String[] names = {"全部", "可更新", "已安装"};
-        for (int i = 0; i < names.length; i++) {
-            final int idx = i;
-            TextView t = Ui.text(this, names[i], 9.5f, Ui.DIM, true);
-            t.setGravity(Gravity.CENTER);
-            t.setPadding(0, Ui.dp(this, 3), 0, Ui.dp(this, 3));
-            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
-            if (i > 0) lp.leftMargin = Ui.dp(this, 6);
-            t.setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View v) {
-                    filter = idx;
+        // 搜索框
+        LinearLayout searchRow = Ui.row(this);
+        searchRow.setPadding(Ui.dp(this, 12), 0, Ui.dp(this, 12), Ui.dp(this, 3));
+
+        FrameLayout box = new FrameLayout(this);
+        box.setBackground(Ui.round(this, Ui.withAlpha(0xFFFFFFFF, 0.05f), 10f, Ui.LINE, 0.6f));
+
+        search = new EditText(this);
+        search.setSingleLine(true);
+        search.setHint("搜索应用 / 包名 / 分类");
+        search.setHintTextColor(Ui.FAINT);
+        search.setTextColor(Ui.TEXT);
+        search.setTextSize(TypedValue.COMPLEX_UNIT_SP, 9.5f);
+        search.setBackgroundColor(0x00000000);
+        search.setInputType(InputType.TYPE_CLASS_TEXT);
+        search.setImeOptions(EditorInfo.IME_ACTION_SEARCH);
+        search.setPadding(Ui.dp(this, 8), Ui.dp(this, 4), Ui.dp(this, 22), Ui.dp(this, 4));
+        search.setIncludeFontPadding(false);
+        search.addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int a, int b, int c) {
+            }
+
+            @Override
+            public void onTextChanged(CharSequence s, int a, int b, int c) {
+            }
+
+            @Override
+            public void afterTextChanged(Editable e) {
+                String q = e == null ? "" : e.toString().trim();
+                if (!q.equals(query)) {
+                    query = q;
                     render();
                 }
-            });
-            tabs[i] = t;
-            tabRow.addView(t, lp);
-        }
-        col.addView(tabRow);
+            }
+        });
+        box.addView(search, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, Ui.dp(this, 24), Gravity.CENTER_VERTICAL));
+
+        TextView clearBtn = Ui.text(this, "✕", 10f, Ui.FAINT, true);
+        clearBtn.setGravity(Gravity.CENTER);
+        clearBtn.setPadding(Ui.dp(this, 4), 0, Ui.dp(this, 6), 0);
+        FrameLayout.LayoutParams clp = new FrameLayout.LayoutParams(
+                Ui.dp(this, 20), Ui.dp(this, 24), Gravity.RIGHT | Gravity.CENTER_VERTICAL);
+        box.addView(clearBtn, clp);
+        clearBtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                search.setText("");
+                query = "";
+                render();
+            }
+        });
+
+        searchRow.addView(box, new LinearLayout.LayoutParams(0, Ui.dp(this, 24), 1f));
+        col.addView(searchRow);
+
+        // 筛选标签（横向滚动）：全部 / 可更新 / 已安装 / 各分类
+        HorizontalScrollView hs = new HorizontalScrollView(this);
+        hs.setHorizontalScrollBarEnabled(false);
+        hs.setFillViewport(false);
+        chipRow = Ui.row(this);
+        chipRow.setPadding(Ui.dp(this, 10), 0, Ui.dp(this, 10), Ui.dp(this, 3));
+        hs.addView(chipRow, new HorizontalScrollView.LayoutParams(
+                HorizontalScrollView.LayoutParams.WRAP_CONTENT, HorizontalScrollView.LayoutParams.WRAP_CONTENT));
+        col.addView(hs, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
 
         // 列表
         scroll = new ScrollView(this);
         scroll.setVerticalScrollBarEnabled(false);
         scroll.setFillViewport(true);
         listBox = Ui.column(this);
-        listBox.setPadding(Ui.dp(this, 10), Ui.dp(this, 2), Ui.dp(this, 10), Ui.dp(this, 8));
+        listBox.setPadding(Ui.dp(this, 10), Ui.dp(this, 0), Ui.dp(this, 10), Ui.dp(this, 8));
         scroll.addView(listBox, new ScrollView.LayoutParams(
                 ScrollView.LayoutParams.MATCH_PARENT, ScrollView.LayoutParams.WRAP_CONTENT));
         col.addView(scroll, new LinearLayout.LayoutParams(
@@ -145,7 +225,7 @@ public class MainActivity extends Activity {
 
         // 底栏
         LinearLayout bottom = Ui.row(this);
-        bottom.setPadding(Ui.dp(this, 13), Ui.dp(this, 2), Ui.dp(this, 13), Ui.dp(this, 6));
+        bottom.setPadding(Ui.dp(this, 13), Ui.dp(this, 2), Ui.dp(this, 13), Ui.dp(this, 5));
         footer = Ui.text(this, "", 8f, Ui.FAINT, false);
         footer.setSingleLine(true);
         footer.setEllipsize(android.text.TextUtils.TruncateAt.END);
@@ -162,6 +242,69 @@ public class MainActivity extends Activity {
         col.addView(bottom);
 
         return root;
+    }
+
+    /** 分类集合变了才重建标签，避免每次输入都重建视图。 */
+    private void rebuildChips() {
+        Map<String, Integer> cats = new LinkedHashMap<>();
+        for (StoreIndex.AppItem a : index.apps) {
+            String c = a.category == null ? "" : a.category.trim();
+            if (c.length() == 0) c = "其他";
+            Integer n = cats.get(c);
+            cats.put(c, n == null ? 1 : n + 1);
+        }
+        StringBuilder sig = new StringBuilder();
+        for (String k : cats.keySet()) sig.append(k).append(',');
+        if (sig.toString().equals(chipSig) && !chips.isEmpty()) return;
+        chipSig = sig.toString();
+
+        chipRow.removeAllViews();
+        chips.clear();
+        addChip("全部", -1, null);
+        addChip("可更新", 1, null);
+        addChip("已安装", 2, null);
+        for (String c : cats.keySet()) addChip(c, -2, c);
+    }
+
+    private void addChip(String label, final int kind, final String category) {
+        TextView t = Ui.text(this, label, 9f, Ui.DIM, true);
+        t.setGravity(Gravity.CENTER);
+        t.setPadding(Ui.dp(this, 8), Ui.dp(this, 3), Ui.dp(this, 8), Ui.dp(this, 3));
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        lp.rightMargin = Ui.dp(this, 5);
+        t.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (kind == -2) {
+                    tab = 0;
+                    cat = category.equals(cat) ? "" : category;
+                } else {
+                    tab = Math.max(0, kind);
+                    cat = "";
+                }
+                render();
+            }
+        });
+        chipRow.addView(t, lp);
+        chips.add(t);
+    }
+
+    private void styleChips() {
+        if (chips.isEmpty()) return;
+        int i = 0;
+        for (TextView t : chips) {
+            boolean sel;
+            if (i == 0) sel = tab == 0 && cat.length() == 0;
+            else if (i == 1) sel = tab == 1;
+            else if (i == 2) sel = tab == 2;
+            else sel = tab == 0 && cat.length() > 0 && t.getText().toString().equals(cat);
+            t.setTextColor(sel ? Ui.ACCENT2 : Ui.DIM);
+            t.setBackground(sel
+                    ? Ui.round(this, Ui.withAlpha(Ui.ACCENT2, 0.13f), 9f, Ui.withAlpha(Ui.ACCENT2, 0.35f), 0.6f)
+                    : Ui.round(this, Ui.withAlpha(0xFFFFFFFF, 0.04f), 9f, 0x00000000, 0f));
+            i++;
+        }
     }
 
     private void load(final boolean force) {
@@ -185,6 +328,7 @@ public class MainActivity extends Activity {
             public void run() {
                 try {
                     final StoreIndex s = StoreIndex.fetch(MainActivity.this);
+                    final int ups = Notifier.notifyUpdates(MainActivity.this, s, false);
                     ui.post(new Runnable() {
                         @Override
                         public void run() {
@@ -193,6 +337,9 @@ public class MainActivity extends Activity {
                             refreshBtn.setText("↻");
                             refreshBtn.setTextColor(Ui.ACCENT2);
                             render();
+                            if (ups > 0 && tab != 1) {
+                                footer.setText(footer.getText() + " · 已提醒 " + ups + " 个更新");
+                            }
                         }
                     });
                 } catch (final Exception e) {
@@ -223,37 +370,48 @@ public class MainActivity extends Activity {
         return m;
     }
 
+    private boolean hideIncompat() {
+        return StoreIndex.prefs(this).getBoolean(K_HIDE_INCOMPAT, true);
+    }
+
     private void render() {
         if (index == null) return;
-        sub.setTextColor(index.fromCache ? Ui.WARN : Ui.DIM);
-        String head = (index.fromCache ? "缓存 · " : "") + index.apps.size() + " 款应用";
-        if (index.updated.length() > 0) head += " · 索引 " + Ui.shortDate(index.updated);
-        sub.setText(head);
+        rebuildChips();
+        styleChips();
 
-        for (int i = 0; i < tabs.length; i++) {
-            boolean sel = i == filter;
-            tabs[i].setTextColor(sel ? Ui.ACCENT2 : Ui.DIM);
-            tabs[i].setBackground(sel
-                    ? Ui.round(this, Ui.withAlpha(Ui.ACCENT2, 0.13f), 9f, Ui.withAlpha(Ui.ACCENT2, 0.35f), 0.6f)
-                    : Ui.round(this, Ui.withAlpha(0xFFFFFFFF, 0.04f), 9f, 0x00000000, 0f));
-        }
-
+        int compat = 0;
         long updatable = 0;
         for (StoreIndex.AppItem a : index.apps) {
+            boolean ok = Compat.ok(a);
+            if (ok) compat++;
             if (Pkg.state(this, a.pkg, a.main.versionCode) == Pkg.UPDATE) updatable++;
         }
 
+        sub.setTextColor(index.fromCache ? Ui.WARN : Ui.DIM);
+        String head = Compat.deviceLine(this) + " · " + (index.fromCache ? "缓存 " : "") + index.apps.size() + " 款";
+        if (compat < index.apps.size()) head += " · " + compat + " 款适配";
+        sub.setText(head);
+
         listBox.removeAllViews();
+        String q = query.toLowerCase(Locale.US);
+        boolean hide = hideIncompat();
         List<StoreIndex.AppItem> list = new ArrayList<>();
         for (StoreIndex.AppItem a : index.apps) {
             int st = Pkg.state(this, a.pkg, a.main.versionCode);
-            if (filter == 1 && st != Pkg.UPDATE) continue;
-            if (filter == 2 && st == Pkg.NONE) continue;
+            if (tab == 1 && st != Pkg.UPDATE) continue;
+            if (tab == 2 && st == Pkg.NONE) continue;
+            if (cat.length() > 0) {
+                String c = a.category == null ? "" : a.category;
+                if (!cat.equals(c)) continue;
+            }
+            if (q.length() > 0 && !matches(a, q)) continue;
+            if (hide && !Compat.ok(a)) continue;
             list.add(a);
         }
         Collections.sort(list, new Comparator<StoreIndex.AppItem>() {
             @Override
             public int compare(StoreIndex.AppItem a, StoreIndex.AppItem b) {
+                if (query.length() > 0) return a.name.compareToIgnoreCase(b.name);
                 int sa = rank(a), sb = rank(b);
                 if (sa != sb) return sa - sb;
                 return a.name.compareTo(b.name);
@@ -266,15 +424,30 @@ public class MainActivity extends Activity {
         });
 
         if (list.isEmpty()) {
-            addHint(filter == 1 ? "没有可更新的应用" : (filter == 2 ? "还没有安装商店里的应用" : "索引里还没有应用"));
+            if (q.length() > 0) addHint("没有找到「" + query + "」");
+            else if (tab == 1) addHint("没有可更新的应用\n下拉或点 ↻ 重新检查");
+            else if (tab == 2) addHint("还没有安装商店里的应用");
+            else if (cat.length() > 0) addHint("「" + cat + "」分类下暂无应用");
+            else addHint("索引里还没有应用");
         }
         for (StoreIndex.AppItem a : list) {
             listBox.addView(makeRow(a));
         }
 
         String source = sourceLabel(index.loadedFrom);
-        footer.setText("源 " + source + (updatable > 0 ? " · " + updatable + " 个可更新" : " · 全部最新"));
+        String line = "源 " + source + (updatable > 0 ? " · " + updatable + " 个可更新" : " · 全部最新");
+        if (!hide) line += " · 含不适配";
+        footer.setText(line);
         updateSelf();
+    }
+
+    private boolean matches(StoreIndex.AppItem a, String q) {
+        if (a.name != null && a.name.toLowerCase(Locale.US).contains(q)) return true;
+        if (a.pkg != null && a.pkg.toLowerCase(Locale.US).contains(q)) return true;
+        if (a.tagline != null && a.tagline.toLowerCase(Locale.US).contains(q)) return true;
+        if (a.category != null && a.category.toLowerCase(Locale.US).contains(q)) return true;
+        if (a.developer != null && a.developer.toLowerCase(Locale.US).contains(q)) return true;
+        return false;
     }
 
     private String sourceLabel(String url) {
@@ -294,6 +467,7 @@ public class MainActivity extends Activity {
 
     private View makeRow(final StoreIndex.AppItem a) {
         int state = Pkg.state(this, a.pkg, a.main.versionCode);
+        boolean ok = Compat.ok(a);
 
         LinearLayout row = Ui.row(this);
         row.setBackground(Ui.round(this, Ui.CARD, 14f, Ui.LINE, 0.6f));
@@ -301,7 +475,7 @@ public class MainActivity extends Activity {
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
         rlp.bottomMargin = Ui.dp(this, 6);
         row.setLayoutParams(rlp);
-        row.setPadding(Ui.dp(this, 8), Ui.dp(this, 7), Ui.dp(this, 8), Ui.dp(this, 7));
+        row.setPadding(Ui.dp(this, 8), Ui.dp(this, 6), Ui.dp(this, 8), Ui.dp(this, 6));
         row.setClickable(true);
         row.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -313,20 +487,21 @@ public class MainActivity extends Activity {
         });
 
         ImageView icon = new ImageView(this);
-        LinearLayout.LayoutParams ilp = new LinearLayout.LayoutParams(Ui.dp(this, 38), Ui.dp(this, 38));
+        LinearLayout.LayoutParams ilp = new LinearLayout.LayoutParams(Ui.dp(this, 36), Ui.dp(this, 36));
         row.addView(icon, ilp);
-        IconLoader.load(icon, a.icon, a.name, Ui.dp(this, 38));
+        IconLoader.load(icon, a.icon, a.name, Ui.dp(this, 36));
 
         LinearLayout tw = Ui.column(this);
         LinearLayout.LayoutParams tlp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
         tlp.leftMargin = Ui.dp(this, 8);
-        TextView name = Ui.text(this, a.name, 12f, Ui.TEXT, true);
+        TextView name = Ui.text(this, a.name, 11.5f, Ui.TEXT, true);
         name.setSingleLine(true);
         name.setEllipsize(android.text.TextUtils.TruncateAt.END);
         tw.addView(name);
         String meta = "v" + a.main.versionName + " · " + Ui.sizeText(a.main.size);
-        if (a.tagline != null && a.tagline.length() > 0) meta += " · " + a.tagline;
-        TextView mt = Ui.text(this, meta, 8f, Ui.DIM, false);
+        if (!ok) meta += " · " + Compat.reason(a);
+        else if (a.tagline != null && a.tagline.length() > 0) meta += " · " + a.tagline;
+        TextView mt = Ui.text(this, meta, 8f, ok ? Ui.DIM : Ui.FAINT, false);
         mt.setSingleLine(true);
         mt.setEllipsize(android.text.TextUtils.TruncateAt.END);
         LinearLayout.LayoutParams mlp = new LinearLayout.LayoutParams(
@@ -335,7 +510,7 @@ public class MainActivity extends Activity {
         tw.addView(mt, mlp);
         row.addView(tw, tlp);
 
-        TextView badge = makeBadge(state, a);
+        TextView badge = makeBadge(state, ok);
         LinearLayout.LayoutParams blp = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
         blp.leftMargin = Ui.dp(this, 6);
@@ -343,7 +518,8 @@ public class MainActivity extends Activity {
         return row;
     }
 
-    private TextView makeBadge(int state, StoreIndex.AppItem a) {
+    private TextView makeBadge(int state, boolean compat) {
+        if (!compat) return Ui.pill(this, "不适配", Ui.FAINT);
         if (state == Pkg.UPDATE) return Ui.pill(this, "更新", Ui.WARN);
         if (state == Pkg.INSTALLED) return Ui.pill(this, "已装", Ui.OK);
         return Ui.pill(this, "安装", Ui.ACCENT2);
@@ -359,8 +535,38 @@ public class MainActivity extends Activity {
                 .setPositiveButton("关闭", null)
                 .create();
 
+        TextView dev = Ui.text(this, "本机 " + Compat.deviceLine(this) + "\n按机型自动过滤装不上的版本",
+                8.5f, Ui.FAINT, false);
+        dev.setPadding(Ui.dp(this, 4), Ui.dp(this, 2), Ui.dp(this, 4), Ui.dp(this, 6));
+        dev.setLineSpacing(Ui.dp(this, 1), 1.15f);
+        box.addView(dev);
+
+        box.addView(toggleRow("隐藏不适配的应用", hideIncompat(), new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                boolean now = hideIncompat();
+                StoreIndex.prefs(MainActivity.this).edit().putBoolean(K_HIDE_INCOMPAT, !now).apply();
+                dlg.dismiss();
+                render();
+            }
+        }));
+
+        box.addView(toggleRow("有更新时发系统通知", Notifier.enabled(this), new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                boolean on = !Notifier.enabled(MainActivity.this);
+                StoreIndex.prefs(MainActivity.this).edit().putBoolean(Notifier.K_NOTIFY_ON, on).apply();
+                if (on) {
+                    Notifier.askPermission(MainActivity.this);
+                    UpdateJobService.schedule(MainActivity.this);
+                }
+                dlg.dismiss();
+                Tip.show(MainActivity.this, on ? "已开启更新提醒" : "已关闭更新提醒");
+            }
+        }));
+
         TextView cap = Ui.text(this, "索引源", 9f, Ui.FAINT, true);
-        cap.setPadding(Ui.dp(this, 4), Ui.dp(this, 4), 0, Ui.dp(this, 4));
+        cap.setPadding(Ui.dp(this, 4), Ui.dp(this, 8), 0, Ui.dp(this, 4));
         box.addView(cap);
 
         final int mode = StoreIndex.prefs(this).getInt(StoreIndex.K_SOURCE, 0);
@@ -369,8 +575,8 @@ public class MainActivity extends Activity {
         for (int i = 0; i < names.length; i++) {
             final int m = i;
             boolean sel = m == mode;
-            TextView t = Ui.text(this, (sel ? "●  " : "○  ") + names[i], 10.5f, sel ? Ui.ACCENT2 : Ui.TEXT, sel);
-            t.setPadding(Ui.dp(this, 4), Ui.dp(this, 7), Ui.dp(this, 4), Ui.dp(this, 7));
+            TextView t = Ui.text(this, (sel ? "●  " : "○  ") + names[i], 10f, sel ? Ui.ACCENT2 : Ui.TEXT, sel);
+            t.setPadding(Ui.dp(this, 4), Ui.dp(this, 6), Ui.dp(this, 4), Ui.dp(this, 6));
             t.setBackground(Ui.round(this, sel ? Ui.withAlpha(Ui.ACCENT2, 0.10f) : 0x00000000, 9f));
             t.setOnClickListener(new View.OnClickListener() {
                 @Override
@@ -390,8 +596,8 @@ public class MainActivity extends Activity {
         dlp.bottomMargin = Ui.dp(this, 6);
         box.addView(div, dlp);
 
-        TextView clear = Ui.text(this, "清理缓存（" + Ui.sizeText(cacheSize()) + "）", 10.5f, Ui.TEXT, false);
-        clear.setPadding(Ui.dp(this, 4), Ui.dp(this, 7), Ui.dp(this, 4), Ui.dp(this, 7));
+        TextView clear = Ui.text(this, "清理缓存（" + Ui.sizeText(cacheSize()) + "）", 10f, Ui.TEXT, false);
+        clear.setPadding(Ui.dp(this, 4), Ui.dp(this, 6), Ui.dp(this, 4), Ui.dp(this, 6));
         clear.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -402,13 +608,31 @@ public class MainActivity extends Activity {
         });
         box.addView(clear);
 
-        String about = "腕表商店 v1.2.3\n索引仓库 honkainexusanima/WatchStore\n下载源：" + StoreIndex.NAME_CDN + " / " + StoreIndex.NAME_GITHUB;
-        TextView ab = Ui.text(this, about, 8.5f, Ui.FAINT, false);
-        ab.setPadding(Ui.dp(this, 4), Ui.dp(this, 10), Ui.dp(this, 4), Ui.dp(this, 2));
+        String about = "腕表商店 v" + myVersionName() + "\n索引仓库 honkainexusanima/WatchStore\n下载源："
+                + StoreIndex.NAME_CDN + " / " + StoreIndex.NAME_GITHUB
+                + "\n通知：" + (Notifier.canPost(this) ? "已授权" : "未授权");
+        TextView ab = Ui.text(this, about, 8f, Ui.FAINT, false);
+        ab.setPadding(Ui.dp(this, 4), Ui.dp(this, 8), Ui.dp(this, 4), Ui.dp(this, 2));
         ab.setLineSpacing(Ui.dp(this, 1), 1.2f);
         box.addView(ab);
 
         dlg.show();
+    }
+
+    private View toggleRow(String label, boolean on, View.OnClickListener l) {
+        LinearLayout row = Ui.row(this);
+        row.setPadding(Ui.dp(this, 4), Ui.dp(this, 6), Ui.dp(this, 4), Ui.dp(this, 6));
+        row.setClickable(true);
+        row.setOnClickListener(l);
+        TextView t = Ui.text(this, label, 10f, Ui.TEXT, false);
+        row.addView(t, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        TextView sw = Ui.text(this, on ? "开" : "关", 9f, on ? Ui.ACCENT2 : Ui.FAINT, true);
+        sw.setPadding(Ui.dp(this, 7), Ui.dp(this, 1), Ui.dp(this, 7), Ui.dp(this, 1));
+        sw.setGravity(Gravity.CENTER);
+        sw.setBackground(Ui.round(this, Ui.withAlpha(on ? Ui.ACCENT2 : 0xFFFFFFFF, 0.14f), 20f,
+                Ui.withAlpha(on ? Ui.ACCENT2 : 0xFFFFFFFF, 0.3f), 0.6f));
+        row.addView(sw);
+        return row;
     }
 
     private int myVersionCode() {
