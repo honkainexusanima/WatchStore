@@ -20,11 +20,12 @@ public final class StoreIndex {
     public static final String K_JSON_TIME = "index_updated";
 
     /** 索引镜像（豆包 CDN 上的静态副本），构建时写入。 */
-    public static final String CDN_MIRROR = "https://aka.doubaocdn.com/s/XKJKMX7UqL";
+    public static final String CDN_MIRROR = "https://aka.doubaocdn.com/s/gSFzhx9gpJ";
     public static final String GITHUB_RAW =
             "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/index.json";
-    public static final String JSDELIVR =
-            "https://cdn.jsdelivr.net/gh/honkainexusanima/WatchStore@main/index.json";
+    /** 源名称，供设置页与提示文案使用。 */
+    public static final String NAME_CDN = "豆包资料夹加速";
+    public static final String NAME_GITHUB = "GitHub 下载";
 
     public String name = "腕表商店";
     public String updated = "";
@@ -32,6 +33,18 @@ public final class StoreIndex {
     public int rev = 0;
     public String sourceRepo = "";
     public List<AppItem> apps = new ArrayList<>();
+
+    /** 商店自身的更新信息（index.json 的 store 字段）。 */
+    public static class StoreInfo {
+        public int versionCode = 0;
+        public String versionName = "";
+        public long size = 0;
+        public String sha256 = "";
+        public String notes = "";
+        public List<String> urls = new ArrayList<>();
+    }
+
+    public StoreInfo store = null;
 
     public String loadedFrom = "";
     public boolean fromCache = false;
@@ -92,16 +105,10 @@ public final class StoreIndex {
         List<String> l = new ArrayList<>();
         if (mode == 2) {
             l.add(GITHUB_RAW);
-            l.add(JSDELIVR);
             l.add(CDN_MIRROR);
-        } else if (mode == 1) {
-            l.add(CDN_MIRROR);
-            l.add(JSDELIVR);
-            l.add(GITHUB_RAW);
         } else {
-            l.add(JSDELIVR);
-            l.add(GITHUB_RAW);
             l.add(CDN_MIRROR);
+            l.add(GITHUB_RAW);
         }
         List<String> clean = new ArrayList<>();
         for (String s : l) {
@@ -216,6 +223,17 @@ public final class StoreIndex {
         s.name = o.optString("name", "腕表商店");
         s.updated = o.optString("updated", "");
         s.rev = o.optInt("rev", 0);
+        JSONObject st = o.optJSONObject("store");
+        if (st != null) {
+            StoreInfo si = new StoreInfo();
+            si.versionCode = st.optInt("versionCode", 0);
+            si.versionName = st.optString("versionName", "");
+            si.size = st.optLong("size", 0);
+            si.sha256 = st.optString("sha256", "");
+            si.notes = st.optString("notes", "");
+            si.urls = readUrls(st, "urls");
+            if (si.versionCode > 0 && !si.urls.isEmpty()) s.store = si;
+        }
         s.sourceRepo = o.optString("repo", "");
         JSONArray arr = o.optJSONArray("apps");
         if (arr != null) {

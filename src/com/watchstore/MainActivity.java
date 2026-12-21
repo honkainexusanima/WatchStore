@@ -4,6 +4,9 @@ import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.DialogInterface;
 import android.content.Intent;
+import android.content.pm.PackageInfo;
+import android.net.Uri;
+import android.os.Build;
 import android.graphics.Typeface;
 import android.os.Bundle;
 import android.os.Handler;
@@ -34,6 +37,7 @@ public class MainActivity extends Activity {
     private LinearLayout listBox;
     private TextView sub;
     private TextView refreshBtn;
+    private TextView selfUp;
     private TextView footer;
     private TextView[] tabs;
     private ScrollView scroll;
@@ -86,6 +90,23 @@ public class MainActivity extends Activity {
         sub.setSingleLine(true);
         sub.setEllipsize(android.text.TextUtils.TruncateAt.END);
         col.addView(sub);
+
+        // 商店自身更新提示
+        selfUp = Ui.text(this, "", 9f, Ui.ACCENT2, true);
+        selfUp.setPadding(Ui.dp(this, 9), Ui.dp(this, 3), Ui.dp(this, 9), Ui.dp(this, 3));
+        selfUp.setBackground(Ui.round(this, Ui.withAlpha(Ui.ACCENT2, 0.12f), 9f));
+        selfUp.setVisibility(View.GONE);
+        LinearLayout.LayoutParams slp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        slp.leftMargin = Ui.dp(this, 13);
+        slp.bottomMargin = Ui.dp(this, 4);
+        col.addView(selfUp, slp);
+        selfUp.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                promptSelfUpdate();
+            }
+        });
 
         // 过滤标签
         LinearLayout tabRow = Ui.row(this);
@@ -253,13 +274,13 @@ public class MainActivity extends Activity {
 
         String source = sourceLabel(index.loadedFrom);
         footer.setText("源 " + source + (updatable > 0 ? " · " + updatable + " 个可更新" : " · 全部最新"));
+        updateSelf();
     }
 
     private String sourceLabel(String url) {
         if (url == null) return "缓存";
-        if (url.contains("doubaocdn")) return "CDN";
-        if (url.contains("jsdelivr")) return "jsDelivr";
-        if (url.contains("github")) return "GitHub";
+        if (url.contains("doubaocdn")) return StoreIndex.NAME_CDN;
+        if (url.contains("github")) return StoreIndex.NAME_GITHUB;
         if (url.startsWith("cache")) return "本地缓存";
         return url;
     }
@@ -343,7 +364,8 @@ public class MainActivity extends Activity {
         box.addView(cap);
 
         final int mode = StoreIndex.prefs(this).getInt(StoreIndex.K_SOURCE, 0);
-        String[] names = {"自动（CDN → GitHub）", "CDN / jsDelivr 优先", "GitHub 优先"};
+        String[] names = {"自动（" + StoreIndex.NAME_CDN + " → " + StoreIndex.NAME_GITHUB + "）",
+                StoreIndex.NAME_CDN + " 优先", StoreIndex.NAME_GITHUB + " 优先"};
         for (int i = 0; i < names.length; i++) {
             final int m = i;
             boolean sel = m == mode;
@@ -380,13 +402,134 @@ public class MainActivity extends Activity {
         });
         box.addView(clear);
 
-        String about = "腕表商店 v1.1.1\n索引仓库 honkainexusanima/WatchStore\n安装包来自各项目 GitHub Release 与第三方原件分发";
+        String about = "腕表商店 v1.2.0\n索引仓库 honkainexusanima/WatchStore\n下载源：" + StoreIndex.NAME_CDN + " / " + StoreIndex.NAME_GITHUB;
         TextView ab = Ui.text(this, about, 8.5f, Ui.FAINT, false);
         ab.setPadding(Ui.dp(this, 4), Ui.dp(this, 10), Ui.dp(this, 4), Ui.dp(this, 2));
         ab.setLineSpacing(Ui.dp(this, 1), 1.2f);
         box.addView(ab);
 
         dlg.show();
+    }
+
+    private int myVersionCode() {
+        try {
+            PackageInfo pi = getPackageManager().getPackageInfo(getPackageName(), 0);
+            return pi.versionCode;
+        } catch (Exception e) {
+            return 0;
+        }
+    }
+
+    private String myVersionName() {
+        try {
+            PackageInfo pi = getPackageManager().getPackageInfo(getPackageName(), 0);
+            return pi.versionName == null ? "" : pi.versionName;
+        } catch (Exception e) {
+            return "";
+        }
+    }
+
+    /** 索引里带了商店新版本就显示升级条。 */
+    private void updateSelf() {
+        if (selfUp == null) return;
+        if (index == null || index.store == null || index.store.versionCode <= myVersionCode()) {
+            selfUp.setVisibility(View.GONE);
+            return;
+        }
+        selfUp.setText("商店可更新 v" + index.store.versionName + " · 点此升级");
+        selfUp.setVisibility(View.VISIBLE);
+    }
+
+    private void promptSelfUpdate() {
+        final StoreIndex.StoreInfo st = index == null ? null : index.store;
+        if (st == null) return;
+        String msg = "当前 v" + myVersionName() + "（" + myVersionCode() + "） → v"
+                + st.versionName + "（" + st.versionCode + "）";
+        if (st.size > 0) msg += " · " + Ui.sizeText(st.size);
+        if (st.notes != null && st.notes.length() > 0) msg += "\n\n" + st.notes;
+        new AlertDialog.Builder(this)
+                .setTitle("更新腕表商店")
+                .setMessage(msg)
+                .setPositiveButton("下载并安装", new DialogInterface.OnClickListener() {
+                    @Override
+                    public void onClick(DialogInterface d, int w) {
+                        doSelfUpdate(st);
+                    }
+                })
+                .setNegativeButton("稍后", null)
+                .show();
+    }
+
+    private void doSelfUpdate(final StoreIndex.StoreInfo st) {
+        if (Build.VERSION.SDK_INT >= 26 && !getPackageManager().canRequestPackageInstalls()) {
+            new AlertDialog.Builder(this)
+                    .setTitle("需要安装权限")
+                    .setMessage("请在系统设置中允许「腕表商店」安装未知应用，返回后再点升级。")
+                    .setPositiveButton("去设置", new DialogInterface.OnClickListener() {
+                        @Override
+                        public void onClick(DialogInterface d, int w) {
+                            Pkg.requestInstallPermission(MainActivity.this);
+                        }
+                    })
+                    .setNegativeButton("取消", null)
+                    .show();
+            return;
+        }
+        selfUp.setText("正在下载商店 v" + st.versionName + "…");
+        pool.execute(new Runnable() {
+            @Override
+            public void run() {
+                try {
+                    StoreIndex.ApkFile f = new StoreIndex.ApkFile();
+                    f.kind = "main";
+                    f.label = "腕表商店";
+                    f.pkg = getPackageName();
+                    f.versionCode = st.versionCode;
+                    f.versionName = st.versionName;
+                    f.size = st.size;
+                    f.sha256 = st.sha256;
+                    f.urls = st.urls;
+                    final File file = Net.download(MainActivity.this, f, null, null);
+                    ui.post(new Runnable() {
+                        @Override
+                        public void run() {
+                            selfUp.setText("正在打开安装器…");
+                            installApk(file);
+                        }
+                    });
+                } catch (final Exception e) {
+                    ui.post(new Runnable() {
+                        @Override
+                        public void run() {
+                            String m = e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage();
+                            selfUp.setText("更新失败，点此重试");
+                            Tip.show(MainActivity.this, "下载失败：" + m);
+                        }
+                    });
+                }
+            }
+        });
+    }
+
+    private void installApk(File file) {
+        Uri uri = ApkProvider.uriFor(file);
+        try {
+            Intent i = new Intent(Intent.ACTION_VIEW);
+            i.setDataAndType(uri, "application/vnd.android.package-archive");
+            i.setClipData(android.content.ClipData.newRawUri("apk", uri));
+            i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
+            startActivity(i);
+        } catch (Exception e) {
+            try {
+                Intent i = new Intent(Intent.ACTION_INSTALL_PACKAGE);
+                i.setData(uri);
+                i.setClipData(android.content.ClipData.newRawUri("apk", uri));
+                i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
+                startActivity(i);
+            } catch (Exception e2) {
+                Tip.show(this, "无法打开系统安装器：" + e.getMessage());
+            }
+        }
     }
 
     private long cacheSize() {

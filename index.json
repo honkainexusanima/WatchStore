@@ -792,7 +792,83 @@
         "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12/radio-2.2.2.apk"
       ],
       "history": []
+    },
+    {
+      "id": "bedlam",
+      "name": "Bedlam",
+      "pkg": "ru.shapovalov.bedlam",
+      "category": "网络",
+      "tagline": "代理客户端 · 订阅 · 分流",
+      "desc": "Bedlam 代理客户端（armv7a）：支持 VLESS / VMess / Trojan / Shadowsocks / Hysteria2 等协议、订阅链接导入、规则分流与延迟测速，界面简洁，适合小屏与低配设备。",
+      "icon": "https://aka.doubaocdn.com/s/AQS3YposxO",
+      "developer": "Vladislav Shapovalov · 开源",
+      "versionCode": 331,
+      "versionName": "1.7.1",
+      "size": 23165551,
+      "sha256": "c6e3c7ab7859bced9f37482f03f25adef7f17b5f21b6bc611af9b852bdc4e9ac",
+      "updated": "2026-12-21",
+      "minSdk": 29,
+      "notes": "1.7.1\n· 多协议 + 订阅导入\n· 分流规则 / 延迟测速\n· armv7a",
+      "urls": [
+        "https://aka.doubaocdn.com/s/WQoLK4s1lN",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-b/bedlam-1.7.1-armv7a.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "nekobox",
+      "name": "NekoBox",
+      "pkg": "moe.nb4a",
+      "category": "网络",
+      "tagline": "sing-box 内核 · 多协议 · 分应用",
+      "desc": "NekoBox for Android（armv7a）：基于 sing-box 内核，支持 VMess / VLESS / Trojan / Shadowsocks / TUIC / Hysteria 等协议与订阅，分应用代理、路由规则、测速齐全，体积轻、启动快。",
+      "icon": "https://aka.doubaocdn.com/s/BWWvHFGPdG",
+      "developer": "MatsuriDayo · 开源",
+      "versionCode": 230,
+      "versionName": "1.4.2",
+      "size": 15509280,
+      "sha256": "e21f4b1c09696e0fd8ff594db42fcec41d1ad1254b356e08c2fa6e9c5bfed10b",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "1.4.2\n· sing-box 内核\n· 订阅 / 分应用代理 / 路由规则\n· armv7a",
+      "urls": [
+        "https://aka.doubaocdn.com/s/ON1GOoOs4o",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-b/nekobox-1.4.2-armv7a.apk"
+      ],
+      "history": []
+    },
+    {
+      "id": "sstv",
+      "name": "Shadowsocks TV",
+      "pkg": "com.github.shadowsocks.tv",
+      "category": "网络",
+      "tagline": "电视版 · 遥控器操作 · 官方签名",
+      "desc": "Shadowsocks 电视版（com.github.shadowsocks.tv，官方签名）：针对 Android TV 与电视盒子的遥控器操作优化，功能与手机版一致，支持订阅、分应用代理与 UDP 转发。",
+      "icon": "https://aka.doubaocdn.com/s/Jd81GAyzqq",
+      "developer": "shadowsocks · 开源",
+      "versionCode": 5030400,
+      "versionName": "5.3.4",
+      "size": 14864033,
+      "sha256": "8dc9013f69429b62a180cc7f34e98a2cf90941a4af60de25ec2322f4dea43f5f",
+      "updated": "2026-12-21",
+      "minSdk": 23,
+      "notes": "5.3.4\n· 电视 / 盒子遥控器适配\n· 订阅 / 分应用代理 / UDP\n· 官方签名 universal",
+      "urls": [
+        "https://aka.doubaocdn.com/s/1ZJAi3p0iP",
+        "https://github.com/honkainexusanima/WatchStore/releases/download/catalog-2026.12-b/shadowsocks-tv-5.3.4.apk"
+      ],
+      "history": []
     }
   ],
-  "rev": 2026122112
+  "rev": 2026122114,
+  "store": {
+    "versionCode": 4,
+    "versionName": "1.2.0",
+    "size": 0,
+    "sha256": "",
+    "urls": [
+      "https://github.com/honkainexusanima/WatchStore/releases/download/v1.2.0/WatchStore-1.2.0.apk"
+    ],
+    "notes": "新增 Bedlam、NekoBox、Shadowsocks TV 三款应用；下载源改为「豆包资料夹加速」与「GitHub 下载」两路；商店自身支持检查更新与一键安装。"
+  }
 }
