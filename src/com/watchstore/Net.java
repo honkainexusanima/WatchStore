@@ -66,7 +66,7 @@ public final class Net {
 
     private static HttpURLConnection open(String url, int readTimeoutMs) throws IOException {
         HttpURLConnection conn = (HttpURLConnection) new URL(url).openConnection();
-        conn.setConnectTimeout(9000);
+        conn.setConnectTimeout(6000);
         conn.setReadTimeout(readTimeoutMs);
         conn.setInstanceFollowRedirects(true);
         conn.setRequestProperty("User-Agent", UA);

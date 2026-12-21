@@ -145,6 +145,16 @@ public class MainActivity extends Activity {
 
     private void load(final boolean force) {
         if (loading) return;
+        if (index == null && !force) {
+            long t = StoreIndex.cacheTime(this);
+            if (t > 0 && System.currentTimeMillis() - t < 12L * 3600 * 1000) {
+                StoreIndex c = StoreIndex.cached(this);
+                if (c != null && !c.apps.isEmpty()) {
+                    index = c;
+                    render();
+                }
+            }
+        }
         loading = true;
         refreshBtn.setText("…");
         refreshBtn.setTextColor(Ui.DIM);
@@ -195,7 +205,7 @@ public class MainActivity extends Activity {
     private void render() {
         if (index == null) return;
         sub.setTextColor(index.fromCache ? Ui.WARN : Ui.DIM);
-        String head = (index.fromCache ? "离线缓存 · " : "") + index.apps.size() + " 款应用";
+        String head = (index.fromCache ? "缓存 · " : "") + index.apps.size() + " 款应用";
         if (index.updated.length() > 0) head += " · 索引 " + Ui.shortDate(index.updated);
         sub.setText(head);
 

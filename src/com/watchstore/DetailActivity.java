@@ -577,14 +577,23 @@ public class DetailActivity extends Activity {
     }
 
     private void installApk(File file) {
+        Uri uri = ApkProvider.uriFor(file);
         try {
-            Uri uri = ApkProvider.uriFor(file);
             Intent i = new Intent(Intent.ACTION_VIEW);
             i.setDataAndType(uri, "application/vnd.android.package-archive");
+            i.setClipData(android.content.ClipData.newRawUri("apk", uri));
             i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
             startActivity(i);
         } catch (Exception e) {
-            Tip.show(this, "无法打开系统安装器：" + e.getMessage());
+            try {
+                Intent i = new Intent(Intent.ACTION_INSTALL_PACKAGE);
+                i.setData(uri);
+                i.setClipData(android.content.ClipData.newRawUri("apk", uri));
+                i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
+                startActivity(i);
+            } catch (Exception e2) {
+                Tip.show(this, "无法打开系统安装器：" + e.getMessage());
+            }
         }
     }
 
