@@ -20,7 +20,7 @@ public final class StoreIndex {
     public static final String K_JSON_TIME = "index_updated";
 
     /** 索引镜像（豆包 CDN 上的静态副本），构建时写入。 */
-    public static final String CDN_MIRROR = "https://aka.doubaocdn.com/s/KwRxJ23sIx";
+    public static final String CDN_MIRROR = "https://aka.doubaocdn.com/s/8Sx6AL0PVa";
     public static final String GITHUB_RAW =
             "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/index.json";
     public static final String JSDELIVR =
