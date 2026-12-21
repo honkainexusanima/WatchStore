@@ -1,0 +1,533 @@
+{
+  "schema": 1,
+  "name": "腕表商店",
+  "repo": "honkainexusanima/WatchStore",
+  "updated": "2026-12-21",
+  "apps": [
+    {
+      "id": "clockcalendar",
+      "name": "时钟日历",
+      "pkg": "com.clockcalendar.watch",
+      "category": "工具",
+      "tagline": "闹钟 · 日历 · 秒表 · 节气",
+      "desc": "对标系统时钟与日历的手表应用：闹钟、世界时钟、计时器、秒表、月历日程（可写入系统日历提醒），支持农历与二十四节气、待办、桌面小部件。繁體中文 / English / 日本語 语言包、9 款在线字体与主题可在应用内按需下载；纯 Java 手写，约 110KB，适配 240×320。",
+      "icon": "https://aka.doubaocdn.com/s/JZsVelbQ3N",
+      "developer": "honkainexusanima · GitHub",
+      "versionCode": 6,
+      "versionName": "1.5.0",
+      "size": 115427,
+      "sha256": "a038cd8f3269e3c22181695b8e3b9f1b091090a0f2254c939a04c28e82129260",
+      "updated": "2026-12-21",
+      "minSdk": 19,
+      "notes": "1.5.0\n· 二十四节气：时钟页、日视图、周视图显示节气（中/英/日/繁）\n· 日程冲突提醒：保存前提示与其它日程的时间重叠，可选择仍然保存或返回修改\n· 备份与恢复：闹钟/日程/待办/设置导出为 JSON，可从文件恢复（覆盖前确认）\n· 桌面小部件：时间 + 日期 + 农历/节气 + 下一个闹钟或今日日程数，每分钟刷新\n· 秒表跨进程保留：离开或被回收后继续按真实时间计时\n· 体积压缩：R8 裁剪 + 去掉调试信息，131,669 → 115,427 字节（-12%）",
+      "urls": [
+        "https://aka.doubaocdn.com/s/hFV9sPPqoE",
+        "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.5.0/ClockCalendar-1.5.0.apk"
+      ],
+      "history": [
+        {
+          "label": "1.4.0",
+          "versionCode": 5,
+          "versionName": "1.4.0",
+          "size": 131669,
+          "sha256": "c1b950d808aa47d9627c9baab30354b1d7ca4a67fa729e6218b98f33f2d173c9",
+          "date": "2026-12-20",
+          "urls": [
+            "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.4.0/ClockCalendar-1.4.0.apk"
+          ],
+          "notes": "1.4.0\n· 语言改为可选包：APK 只内置简体中文，繁體中文 / English / 日本語 按需下载、可删除\n· 语言包双下载源：豆包 CDN + GitHub，校验大小与 SHA-256，失败不切换语言\n· 新增语言管理页：当前语言、包大小、下载状态、一键切换与删除\n· 新增在线字体：9 款字体引用米游社手表版字体库（MiyousheWatch-update），压缩版走豆包镜像、原版走 GitHub\n· 新增字体管理页：预览、应用、删除、导入本地 TTF/OTF；删除"
+        },
+        {
+          "label": "1.3.0",
+          "versionCode": 4,
+          "versionName": "1.3.0",
+          "size": 135765,
+          "sha256": "40856613bb44b399985f2cf2535243091c7131d1589baccb194380595eb94394",
+          "date": "2026-12-20",
+          "urls": [
+            "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.3.0/ClockCalendar-1.3.0.apk"
+          ],
+          "notes": "1.3.0\n· 日历六段视图：月 / 周 / 日 / 年 / 议程 / 待办\n· 周视图竖排一周，含农历、节日、日程与待办数量，可翻周\n· 年视图 12 个月宫格，显示每月有日程的天数，点月直达\n· 日视图前后一天导航\n· 跳转日期支持直接输入年 / 月 / 日，跨月跨年自动进位，1–9999 无实际限制\n· 计时器支持手输时间：90（分）、1:30（分:秒）、1:05:30（时:分:秒）\n· 夜间模式：关闭 / 常开 / 自动 22:00–7:00，自动生效\n· 农历在月 "
+        },
+        {
+          "label": "1.2.0",
+          "versionCode": 3,
+          "versionName": "1.2.0",
+          "size": 131669,
+          "sha256": "2f81768cc51129e557d310081429dfe92a172983297ff280ebe413f1579b82d2",
+          "date": "2026-12-20",
+          "urls": [
+            "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.2.0/ClockCalendar-1.2.0.apk"
+          ],
+          "notes": "新增待办事项（日历待办视图、提醒、逾期分组）、多计时器并行（最多 4 个，独立通知）、闹钟跳过下一次、日程地点、日历跳转日期与周数、世界时钟本地时间与昼夜图标；时钟页改为 2×2 信息方块，导航与留白统一。"
+        },
+        {
+          "label": "1.1.0",
+          "versionCode": 2,
+          "versionName": "1.1.0",
+          "size": 115285,
+          "sha256": "1502dc00f8a7183f8a0b1c76c483dfbadce3967a2a0c468bc3195063a183426d",
+          "date": "2026-12-20",
+          "urls": [
+            "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.1.0/ClockCalendar-1.1.0.apk"
+          ],
+          "notes": "新增：夜间大字时钟、日程搜索、闹钟系统铃声选择与试听、响铃时长、音量渐强、日程颜色/自定义提醒/指定系统日历、月历滑动切月、议程视图、秒表最快最慢。\n界面：全新设计系统，四个页面与设置页全部重做，适配 240×320 小屏。\n翻译：英/日/繁文案补齐。"
+        },
+        {
+          "label": "1.0.0",
+          "versionCode": 1,
+          "versionName": "1.0.0",
+          "size": 98901,
+          "sha256": "4f2d2672e71af14f5d242cb8f209650d6d16949d37c32f570d34b5b63c05cafa",
+          "date": "2026-12-20",
+          "urls": [
+            "https://github.com/honkainexusanima/ClockCalendar/releases/download/v1.0.0/ClockCalendar-1.0.0.apk"
+          ],
+          "notes": "首个版本\n· 时钟：模拟表盘 + 农历/干支/节假日 + 世界时钟\n· 闹钟：重复、标签、稍后提醒、全屏响铃、开机恢复\n· 日历：月历 + 农历 + 日程，写入系统日历与提醒\n· 计时器 / 秒表\n· 简体中文 / 繁體中文 / English / 日本語，字体大小与导入字体、深色浅色主题\n· 应用内检查更新"
+        }
+      ]
+    },
+    {
+      "id": "wanyuime",
+      "name": "腕语输入法",
+      "pkg": "com.wanyu.ime",
+      "category": "输入",
+      "tagline": "26 键拼音 · 词库 · 主题",
+      "desc": "Android 手表中文输入法：26 键拼音、8.3 万常用词 + 可下载扩展词库、3.4 万生僻字、连续联想、简繁输出，适配 240×320 / 240×240。主题、字体、语言包与 40 组在线词库（古诗 / 时政 / 物理 / 化学 / 游戏等）可在输入法设置里按需下载。",
+      "icon": "https://aka.doubaocdn.com/s/3ZdbvibDeI",
+      "developer": "honkainexusanima · GitHub",
+      "versionCode": 22,
+      "versionName": "1.8.0",
+      "size": 730284,
+      "sha256": "210118ab388d12ef7a23db04749d929562f60015f033097d53e1cd9684659e13",
+      "updated": "2026-12-21",
+      "minSdk": 21,
+      "notes": "1.8.0 加了九键、五笔、仓颉、手写、语音\n\n中文输入方式：长按顶栏「中」键弹出方式面板，或在设置 → 输入方式里切。\n· 九键拼音：内置，数字键带字母，候选按拼音词频。\n· 五笔 86：下载码表后可用，1~4 码逐级出候选，单字 7.5 万条 + 常用词 1.2 万条。\n· 仓颉五代码表：下载后可用，两万九千字，按常用字频排序。\n· 手写：下载模板后可用，9574 字（含繁体），笔迹和模板比对取前 12 个候选，可撤销上一笔。\n· 语音：走系统识别服务，语言可选 zh-CN / zh-TW / 粤语 / en-US / ja-JP / ko-KR 等 11 种，需在设置里给录音权限。\n\n设置里新增「输入方式」页：切换方式、看每项的下载状态、下载五笔/仓颉/手写包（走豆包 CDN，带 sha256 校验）、选语音语言、看系统有没有识别服务。\n\n包体仍然很小：安装包 730,284 字节，码表与手写模板都是按需下载，不进 APK。",
+      "urls": [
+        "https://aka.doubaocdn.com/s/JsmqYjdIB1",
+        "https://github.com/honkainexusanima/WatchIME/releases/download/v1.8.0/WanYuIME.apk"
+      ],
+      "history": [
+        {
+          "label": "1.7.0",
+          "versionCode": 21,
+          "versionName": "1.7.0",
+          "size": 717996,
+          "sha256": "d017b02c40cfe317881b3d9001607ad5c8b396b70d4ae6c5281cc4d0b4e41311",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/WatchIME/releases/download/v1.7.0/WanYuIME.apk"
+          ],
+          "notes": "1.7.0 体积压缩，功能不减\n\n安装包从 984,233 字节降到 717,996 字节（-27%），卸载重装后行为与 1.6.2 一致。\n\n改动：\n· 词表改二进制存储：字符表 + 前缀压缩 + 变长词频，拼音仍在运行期按字表现算。多字词照旧，单字里常用字表内的按字频重排，表外的保留原词频。\n· 单字表 charpy.txt 换成 charpy.bin.gz（码点增量 + 拼音编号），4.4 万字全表保留。\n· 表情关键词里的拼接拼音串不再落盘，加载时用关键词现拼，搜索行"
+        },
+        {
+          "label": "1.6.2",
+          "versionCode": 20,
+          "versionName": "1.6.2",
+          "size": 984233,
+          "sha256": "2ad635f6975038f9788cc1717e0bcc97e746fbdbcda7839ef3f5d289f267c660",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/WatchIME/releases/download/v1.6.2/WanYuIME.apk"
+          ],
+          "notes": "v1.6.2\n\n已下载的词库能管了。\n· 词典页新增「已下载词库」，列出装过的学科词库和扩展词库，副标题带收词数、版本、体积\n· 点某一行进详情页：收词条数、版本、大小；线上有新版时多出「更新到 vN」；底部「删除词库」\n· 删除只删这个包当初导入的词，自己手动加的词不动。导入时把加进去的词记在旁边（dicts/xxx.txt.words），卸载按这份清单来；老版本导入过、没有清单的包，按词库文件内容推算\n· 扩展词库也能删，删完自动重建索引；现在会给它登记版本号，一行显示「"
+        },
+        {
+          "label": "1.6.1",
+          "versionCode": 19,
+          "versionName": "1.6.1",
+          "size": 980137,
+          "sha256": "0f37e1df73af3dd338ea6a0b226f3e21ee69e397d0e83a35c0933725f6653334",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/WatchIME/releases/download/v1.6.1/WanYuIME.apk"
+          ],
+          "notes": "v1.6.1\n\n设置改成一层层往里走的页面。\n· 首页每一行点进去都是整页，不再弹小窗：语言与输入方式、主题、偏好设置、文字纠正、字体、词典、剪贴板、表情符号、高级、关于\n· 顶栏标题跟着换，左上返回键逐层退回；系统返回键同样退一层，退到首页再按才退出设置\n· 键盘大小、键盘高度、剪贴板条数直接在页面上拖，滑块两侧 － ＋ 保留，数值实时写进去\n· 开关类行右侧显示「开 / 关」，在用的语言、主题、字体右侧打勾\n· 下载列表也变成页面：先选分类（词库分类页），再选具体包；语言"
+        },
+        {
+          "label": "1.6.0",
+          "versionCode": 18,
+          "versionName": "1.6.0",
+          "size": 967849,
+          "sha256": "8c82efce3c58f9a965ebd51a6a7b1aa6c03e410624176fba37431f9f77d610a0",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/WatchIME/releases/download/v1.6.0/WanYuIME.apk"
+          ],
+          "notes": "v1.6.0\n\n多音字。\n\n以前每个字只认一个读音，调只挂在 diao 下面，输入 tiao 打不出它；词语也一样，调 在词里一律按 diao 拼，tiaozheng 打不出调整。\n· 新增 assets/charpy2.txt：多音字的其它读音，共 138 字。这些读音是从词库里真实出现的词语反推出来的，不是词典里没人用的怪读音——刀 不会因此多出 diao，鸟 也不会多出 diao\n· 新增 assets/wordpy.txt：1333 个多音词的正确拼音覆盖表，用 py"
+        },
+        {
+          "label": "1.5.5",
+          "versionCode": 17,
+          "versionName": "1.5.5",
+          "size": 955434,
+          "sha256": "e180fcf169799f77d2a1da0719e066d6b2a2cdef1aa418146720e46b8af6227d",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.5/WanYuIME.apk"
+          ],
+          "notes": "v1.5.5\n\n数值设置改成无级调节。\n· 键盘大小：60%–145%，每 1% 一格，以前只有 70/85/100/115/130 五档\n· 键盘高度：70%–130%，每 1% 一格，以前的紧凑/标准/宽松被换算成百分比，老设置自动迁移\n· 剪贴板条数：5–200 条，每 1 条一格，以前只有 10/20/30/50/100\n· 滑块两侧各有一个「－」「＋」，点一下走一格，按住连续走；拖动滑块时数值实时生效"
+        },
+        {
+          "label": "1.5.4",
+          "versionCode": 16,
+          "versionName": "1.5.4",
+          "size": 955434,
+          "sha256": "26dc4027c15301675ddfec657a7e108a645d8e4e0518ebd1f62637ad9d95fa3a",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.4/WanYuIME.apk"
+          ],
+          "notes": "v1.5.4\n\n更新检查取版本号最高的那一份。\n· 三个源（GitHub API / jsDelivr / raw）任一被缓存住，以前会拿着旧的 update.json 就当成结果\n· 现在每份都解析，挑 versionCode 最大的用；有源失败不影响其它源"
+        },
+        {
+          "label": "1.5.3",
+          "versionCode": 15,
+          "versionName": "1.5.3",
+          "size": 955434,
+          "sha256": "7e58c66093a233f2cb7003fe0a417dd2b058bbd8460c988df4a98be5376be0d7",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.3/WanYuIME.apk"
+          ],
+          "notes": "v1.5.3\n\n单字候选按常用字频重排。\n· 新增 assets/charrank.txt：3500 个简体常用字按使用频率排一行，用 wordfreq 字频 + opencc 剔除繁体变体生成，脚本在 tools/gen_charrank.py\n· 单字词频按这张表重算，表外生僻字压到 500 以下；词库里个别字被统计歪掉的情况（山 23539、三 42542 却排在 是 后面）一并纠正\n· 单字母输入不再让“整音节”抢位：嗯(n)、呣(m) 这类字本身就是单音节，以前无论"
+        },
+        {
+          "label": "1.5.2",
+          "versionCode": 14,
+          "versionName": "1.5.2",
+          "size": 947177,
+          "sha256": "f08d21e0aad298f539f2609081eec6de4a4b31eaf1f19f1c0266459fb891a880",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.2/WanYuIME.apk"
+          ],
+          "notes": "v1.5.2\n\nnhao → 你好。\n· 混拼：一段里可以前一个字只给声母、后面仍是整音节（nhao、wmen、whui），DP 里单字母段和整音节段一起参与打分\n· 成词加权：拼出来的结果如果本身就是词库里的词，按整词词频重新给分，所以 nhao 出「你好」而不是「年好」\n· 候选组合数从每组 3 个放到 6 个，不再把正确的那个提前剪掉\n· 词频校正：你好 原本只有 725、输入法 19，比同音字串还低，所以简拼 nh 排到南海后面。现在给 60 多个常用词设了下限，nh"
+        },
+        {
+          "label": "1.5.1",
+          "versionCode": 13,
+          "versionName": "1.5.1",
+          "size": 943081,
+          "sha256": "137eb5b0fb129fb0c9e825673f8ff21b214e5ccad1db4e975e878414cdbdad8e",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.1/WanYuIME.apk"
+          ],
+          "notes": "v1.5.1\n\n候选按词频排。\n· 原因：前缀检索只扫了 pinyin 排序上的前 1500 条就停，输入 s 时扫到的全是 sa/san/sang 开头的词，是(shi) 根本没进候选\n· 改成扫完整个前缀区间，再用定长数组按词频取前几十条，不再截断\n· 实测：s → 是、上、说、时、所；d → 的、到、都；b → 不、把、被；y → 有、也、一；z → 在、这、中；n → 年、你、那"
+        }
+      ]
+    },
+    {
+      "id": "biliwatch",
+      "name": "哔哩哔哩手表版",
+      "pkg": "com.bili.watch",
+      "category": "影音",
+      "tagline": "信息流 · 弹幕 · 直播 · 后台播",
+      "desc": "非官方 B 站手表客户端：首页信息流、热门、直播、搜索，播放器支持弹幕 / 倍速 / 清晰度 / 后台播放，评论与动态可发图，含私信、收藏、历史与媒体中心（收音机 1551 台、电视直播 240 路、在线音乐）。常规版适配 Android 7.0+，兼容版适配 Android 5.0+。",
+      "icon": "https://aka.doubaocdn.com/s/Kl2UxhWpAb",
+      "developer": "honkainexusanima · GitHub",
+      "versionCode": 251,
+      "versionName": "2.9.221",
+      "size": 426401,
+      "sha256": "04797770bfaccc4dfef20cb8feb472d896666ad2fd1bc009a13e8860db5d312e",
+      "updated": "2026-12-21",
+      "minSdk": 24,
+      "notes": "2.9.221 — 修「扫码确认完又刷一张码」+ lite 下探到 Android 4.4\n\n扫码登录\n· 网页扫码成功后登录态其实有两路交回：poll 的 data.url 查询串，以及同一响应的 Set-Cookie。2.9.218 只读前者，一旦解析为空就当成「没登录」，下一次轮询把码判过期，于是界面刷出一张新二维码。现在两路都收，解析不到就用 nav() 探一次登录态。\n· 码过期（86038）时先查会话：手机上确认得晚、码先过期但登录已经生效的情况，直接按成功收尾，不再换码。\n· 轮询线程改成「一张码一个线程」；旧版换码时若旧线程还在等待会直接跳过新码轮询，这也是「换了还是不动」的隐藏原因。\n· 扫码过程写 bw/qr.log（每次 poll 的结果码），以后再出问题能看出断在哪一步。\n· 安卓端同步：已确认但码先过期时先探登录态，失败提示「点换一张重扫」，不再自动刷码。\n\n低安卓兼容版\n· lite 从 Android 5.0 下探到 Android 4.4（minSdk 19 / API 19）；老系统默认不开 TLS 1.2，网络层补了 SSLContext(\"TLSv1.2\") 兜底。\n· Android 2.x（API 9/10）做不到：那代系统只有 TLS 1.0，B 站只接受 TLS 1.2+，证书链与 MediaSession 也缺失，属平台层限制，不是代码能绕过的。\n\n其它\n· 桌面版同步（QrLogin 轮询与成功判定重写），自检 SELFTEST_OK。\n· 常规 APK 426,401 B（minSdk 24）、lite 438,888 B（minSdk 19），两包同签名可互相覆盖。",
+      "urls": [
+        "https://aka.doubaocdn.com/s/WyewwnAjN9",
+        "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.221/BiliWatch-2.9.221.apk"
+      ],
+      "history": [
+        {
+          "label": "2.9.220",
+          "versionCode": 250,
+          "versionName": "2.9.220",
+          "size": 426401,
+          "sha256": "3ae2a0bf1f4bf1c8f1319f97ed750f35f22e6a73a95abe3f34a4cf29e8cfcafd",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.220/BiliWatch-2.9.220.apk"
+          ],
+          "notes": "2.9.220 — 所有媒体播放都能后台播\n· 前台服务兜住播放：新增 PlayService（foregroundServiceType=mediaPlayback）+ MediaSession，收音机、电视直播、在线音乐、普通视频、直播间切到别的应用、熄屏、锁屏都不中断。\n· 视频切后台自动摘画面：setSurface(null) 只留声音继续解码，回到前台把画面接回去，进度和声音都不重来。\n· 通知栏 / 锁屏是标准媒体样式：上一集 / 暂停·继续 / 下一集 / 关闭"
+        },
+        {
+          "label": "2.9.219",
+          "versionCode": 249,
+          "versionName": "2.9.219",
+          "size": 426401,
+          "sha256": "d7d1aa21e581b0353cbfb2e6d6f7646b74a9715209cce0d93c792bc95eeeae06",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.219/BiliWatch-2.9.219.apk"
+          ],
+          "notes": "2.9.219 — 收音机 / 电视直播 / 在线音乐 原生集成\n· 丢弃网页 UI：删掉 assets 里的 watch-core.js、radio/tv/music 三套 js+css、index.html 与 hls.min.js，三个媒体模块全部改成应用自己的原生页面（玻璃皮肤、240×320 布局），和词典/设置等页面完全一致。\n· 数据进包：assets/media/radio.json 1551 个电台（国内 153 + 世界 1398，225 个国家/地区）、"
+        },
+        {
+          "label": "2.9.218",
+          "versionCode": 248,
+          "versionName": "2.9.218",
+          "size": 447352,
+          "sha256": "e267fd7643c8cfe5afc92169b4b7e26ec713f2038cf0021e907e2d5d91f04759",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.218/BiliWatch-2.9.218.apk"
+          ],
+          "notes": "2.9.218 扫码登录修好（真二维码），视频风控从根上治\n· 电脑版登录：以前只给一串链接和数字码，手机上根本扫不到。现在弹独立窗口，直接显示标准二维码，手机 B 站「扫一扫 → 确认登录」就能进，170 秒倒计时，过期自动换一张，也能手动「换一张 / 复制链接 / 关闭」。\n· 登录接口换成网页扫码（passport 的 web qrcode），不再依赖 TV 端 appkey——那条路 appkey 出问题就只能干等。TV 码保留兜底：网页码申请不到时自动降级，界面上把"
+        },
+        {
+          "label": "2.9.217",
+          "versionCode": 247,
+          "versionName": "2.9.217",
+          "size": 447352,
+          "sha256": "5c413c8562fd52e16cf7d33aa608052b686bd45c5d44704b3a3347e20fec455d",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.217/BiliWatch-2.9.217.apk"
+          ],
+          "notes": "2.9.217 电视直播改用系统播放器（省掉 240KB 内核），电台/频道全量体检换源\n· 电视直播不再打包 hls.js（体积 240KB 的播放内核从 APK 移除）：点频道直接把直播地址交给应用内的系统播放器（MediaPlayer 原生支持 HLS），画面、解码、后台听声音都走播放器那一套；桌面端在用浏览器打开，仍保留 hls.js。\n· APK 从 501 KB 降到 437 KB，功能没少（常规版 447,352 B / lite 451,647 B）。\n· 电"
+        },
+        {
+          "label": "2.9.216",
+          "versionCode": 246,
+          "versionName": "2.9.216",
+          "size": 512960,
+          "sha256": "c2ff9852d65cc49504947b6e09e0ce88b8f1b3f39a2b93a12f9168df8b165c08",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.216/BiliWatch-2.9.216.apk"
+          ],
+          "notes": "2.9.216 新增媒体中心：收音机 / 电视直播 / 在线音乐\n· 三个模块整套内置进 APK（纯 JS，随包走，不联网取代码、不依赖外部 CDN）：\n  · 收音机：国内 50+、世界 200+ 电台，搜索/收藏/音量条；\n  · 电视直播：18 路央视官方源 + 国内国际 250+ 频道，带 HLS 内核，支持后台听电视；\n  · 在线音乐：网易云 / QQ音乐 / 酷狗切换，歌名搜索、粘贴歌曲 ID 或音频直链、本地文件播放。\n· 入口：菜单磁贴「媒体」；播放器收藏栏"
+        },
+        {
+          "label": "2.9.215",
+          "versionCode": 245,
+          "versionName": "2.9.215",
+          "size": 356634,
+          "sha256": "4ec8b80164f79c1ede3bfe0d266a8ae645aa9ed7c13709bd1f0d8acf757a672b",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.215/BiliWatch-2.9.215.apk"
+          ],
+          "notes": "2.9.215 安卓双版本：常规版 + 低安卓兼容版\n· 安卓开始同时发布两个包，装哪个都行、同一个签名可互相覆盖安装：\n  · 常规版 BiliWatch-2.9.215.apk —— minSdk 24（Android 7.0 起），日常用这个；\n  · 低版本兼容版 BiliWatch-2.9.215-lite.apk —— minSdk 21（Android 5.0 起），旧手表/旧手机用这个，版本名显示 2.9.215-lite。\n· 内置更新会按系统版本自动挑对应"
+        },
+        {
+          "label": "2.9.214",
+          "versionCode": 244,
+          "versionName": "2.9.214",
+          "size": 356634,
+          "sha256": "e38e95bf3e87b43c817b36bfe0e5dd0f4039250ad71151436a8858171f4390c7",
+          "date": "2026-12-21",
+          "urls": [
+            "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.214/BiliWatch-2.9.214.apk"
+          ],
+          "notes": "2.9.214 播放器小窗 + 多播放列表\n· 播放器小窗：点「小窗」或在「列表 → 小窗播放」切到 430×138 的置顶小条，只留标题、进度、上一/播放/下一/展开/收起；可拖动、记住位置，双击标题回大窗，主窗口自动收起不打断播放。\n· 多个播放列表：右侧面板顶部变成列表下拉框，可新建（＋）、切换；菜单「列表」里可新建、重命名、删除、把当前播放加入其他列表。每个列表单独存盘（data/playlists/名称.tsv），旧版单列表自动迁移为「默认」。\n· 列表条目现在会记"
+        },
+        {
+          "label": "2.9.213",
+          "versionCode": 243,
+          "versionName": "2.9.213",
+          "size": 356634,
+          "sha256": "8380b4ab59375e0f8f27a3591ba49ddc685b06a5409a9b72094dcdc6fb0a99ec",
+          "date": "2026-12-20",
+          "urls": [
+            "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-2.9.213.apk"
+          ],
+          "notes": "2.9.213 播放器增强\n· 内置播放器（mpv 内核）：本地音视频、网络串流、B 站视频统一在一个窗口播放，支持播放列表、循环、倍速、音量、静音、截图、全屏、置顶、拖放文件。\n· 可作为系统音视频播放器：设置里一键注册文件关联（mp4/mkv/webm/mp3/flac/m4a…），Windows 写注册表、Linux 写 .desktop + xdg-mime、macOS 支持 Finder「打开方式」。\n· 播放网络视频可复制链接、粘贴串流地址（http/https/"
+        },
+        {
+          "label": "2.9.212",
+          "versionCode": 242,
+          "versionName": "2.9.212",
+          "size": 356634,
+          "sha256": "b132ce4b942d63ebe318cb6840845280cc6344dd59792a40ae3d7c0de2f0ba61",
+          "date": "2026-12-20",
+          "urls": [
+            "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-2.9.212.apk"
+          ],
+          "notes": "2.9.212 压缩安装包体积（功能一个不删）\n· 不再内置整包 JRE，改为只含所需模块的精简运行时（java.base/java.desktop/java.logging/EC 加密/unsupported），三平台交叉 jlink 生成并去掉 legal、man、src.zip、jrunscript、keytool。\n· 压缩对比：Windows 43M→29M（-31%）、macOS Intel 37M→30M、macOS Apple 芯片 42M→28M（-33%）"
+        }
+      ],
+      "variants": [
+        {
+          "label": "兼容版",
+          "desc": "Android 5.0+",
+          "pkg": "com.bili.watch",
+          "versionCode": 251,
+          "versionName": "2.9.221-lite",
+          "size": 438888,
+          "sha256": "7d4795dc38f06fe386c42d24efe0d81d396d68bd048d8b0d0b6455bd058fbb24",
+          "minSdk": 19,
+          "date": "2026-12-21",
+          "urls": [
+            "https://aka.doubaocdn.com/s/KB8DHGHU97",
+            "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.221/BiliWatch-2.9.221-lite.apk"
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "label": "YouTube 扩展",
+          "desc": "在应用内搜索并播放 YouTube",
+          "pkg": "com.bili.watch.youtube",
+          "versionCode": 3,
+          "versionName": "1.2",
+          "size": 38384,
+          "sha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
+          "minSdk": 21,
+          "date": "2026-12-21",
+          "urls": [
+            "https://aka.doubaocdn.com/s/zDGN6Oz3nV",
+            "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.221/BiliWatch-YouTube-ext-1.2.apk"
+          ]
+        },
+        {
+          "label": "扫码登录扩展",
+          "desc": "B 站扫码登录辅助",
+          "pkg": "com.bili.watch.scan",
+          "versionCode": 3,
+          "versionName": "1.3",
+          "size": 61937,
+          "sha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
+          "minSdk": 19,
+          "date": "2026-12-21",
+          "urls": [
+            "https://aka.doubaocdn.com/s/7nGH63iknA",
+            "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.221/-1.3.apk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miyoushe",
+      "name": "米游社手表版",
+      "pkg": "com.miyoushe.watch",
+      "category": "社区",
+      "tagline": "社区 · 签到 · 消息 · 游戏中心",
+      "desc": "第三方米游社手表客户端：社区浏览、签到工具、搜索历史、游戏中心、消息中心与私信，内置二维码解码（无需另装扫码应用）。原生 Java，无 .so，适配 armeabi-v7a 及兼容设备；语言包与在线字体可在应用内下载。",
+      "icon": "https://aka.doubaocdn.com/s/qCV8fQBnb7",
+      "developer": "honkainexusanima · GitHub",
+      "versionCode": 122,
+      "versionName": "2.1.99",
+      "size": 343682,
+      "sha256": "da6854aabb174913123c5460cd4155515f0df3fa8cc99aef8c88d77fb012f0b2",
+      "updated": "2026-12-20",
+      "minSdk": 19,
+      "notes": "2.1.99（versionCode 122）\n· 修复「系统消息已读仍显示未读 99+」：角标与「系统」栏不再使用 /notification/api/getUserUnreadCount 里那个陈旧的 system 聚合值（它只能由已失效的 wapi 清除接口归零），改读 v2 通知首页各频道未读数之和（系统通知、各游戏推送、福利资讯等）。\n· 「系统」栏的「全部标记已读」改用 v2 的 clearUserAllUnread，可真正清零，不再返回 -100 not login。\n· 桌面版同步同一套计数与清除逻辑。",
+      "urls": [
+        "https://aka.doubaocdn.com/s/EOy6pmLtwp",
+        "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.99/MiyousheWatch-armv7a.apk"
+      ],
+      "history": [
+        {
+          "label": "2.1.98",
+          "versionCode": 121,
+          "versionName": "2.1.98",
+          "size": 343682,
+          "sha256": "4e7c01793b0ac75ce3759a0a9c743d72988cc96c4be82bb524dbec93ebb83c38",
+          "date": "2026-12-20",
+          "urls": [
+            "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.98/MiyousheWatch-armv7a.apk"
+          ],
+          "notes": "2.1.98（versionCode 121）\n· 修复部分设备「打开帖子立即闪退」：长按复制不再使用 View 的 int tag API（该接口在旧系统上不存在，会在进入帖子页时直接抛 NoSuchMethodError）。\n· 帖子详情渲染加了兜底：任何渲染异常只在页面内显示「帖子显示失败」，不再让整个应用闪退。\n· 新增崩溃记录：发生未捕获异常时把堆栈写入应用私有目录，反馈页可直接「复制上次崩溃日志」，便于定位。\n· 其余功能与 2.1.97 一致。"
+        },
+        {
+          "label": "2.1.97",
+          "versionCode": 120,
+          "versionName": "2.1.97",
+          "size": 339586,
+          "sha256": "f2b8f215298f920eb45e10065f51582c0140658508bfabaa3d3c03ebba1a7a0c",
+          "date": "2026-12-20",
+          "urls": [
+            "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.97/MiyousheWatch-armv7a.apk"
+          ],
+          "notes": "2.1.97（versionCode 120）\n· 新增 macOS 版：同时提供 Intel（x64）与 Apple 芯片（arm64）两个 .app，内置精简 JRE 17，无需另装 Java。\n· 桌面「检查更新」对话框新增 macOS Intel / macOS 芯片两个下载入口，并读取 update.json 的 macosX64Url、macosArm64Url。\n· Android 端随版本号更新，功能与 2.1.96 一致（长按复制、评论区筛选、官方频道等）。"
+        },
+        {
+          "label": "2.1.96",
+          "versionCode": 119,
+          "versionName": "2.1.96",
+          "size": 339586,
+          "sha256": "3200468adda5bcc14842d21b4fd02ca5c8f3c3ef62a323e09b6b7d2c5073385e",
+          "date": "2026-12-19",
+          "urls": [
+            "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.96/MiyousheWatch-armv7a.apk"
+          ],
+          "notes": "长按复制文字：帖子正文、评论、私信气泡、通知内容长按弹出「复制全文 / 选择文字」；列表文字默认不可选择，滑动、卡片点击、链接与长按手势都不受影响；选择文字在独立页面进行，可精确选词复制。"
+        },
+        {
+          "label": "2.1.95",
+          "versionCode": 118,
+          "versionName": "2.1.95",
+          "size": 339586,
+          "sha256": "34a08323ab2b66e30c26e5e32ec33120e1c82c4ebdbb57efd7eb3231d2bbd8a1",
+          "date": "2026-12-19",
+          "urls": [
+            "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.95/MiyousheWatch-armv7a.apk"
+          ],
+          "notes": "清理失效与重复功能、精简文案：点赞/收藏/关注/删评全部改走可用接口（wapi 写接口统一返回 -100 登录失效，实际是通道鉴权问题）；移除「签到工具」里重复的签到入口，改为「抽卡与云游戏」；删除发帖页与关于页冗余说明。同时修复社区签到两篇主帖只发一篇（发帖间隔 75 秒 + 冷却重试）。"
+        },
+        {
+          "label": "2.1.94",
+          "versionCode": 117,
+          "versionName": "2.1.94",
+          "size": 339586,
+          "sha256": "b98488f018a40ce4b561528f2ddadf2a5cba7ba65b056664ad20c10d73a21cbc",
+          "date": "2026-12-19",
+          "urls": [
+            "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.94/MiyousheWatch-armv7a.apk"
+          ],
+          "notes": "修复社区签到「两篇主帖只发出一篇」：发帖间隔 15s→75s（服务端实测冷却 60~90 秒），遇 1028 操作频繁自动等待重试，两篇发完再统一删除；发帖/删帖在 wapi 返回 -100 not login 时回退旧 App 接口；氵帖默认间隔同步改为 75 秒并支持冷却重试。"
+        },
+        {
+          "label": "2.1.93",
+          "versionCode": 116,
+          "versionName": "2.1.93",
+          "size": 339586,
+          "sha256": "33102674dba77b96ccdcfcf2c5c1c483cd44bee41bfec5da1a949ba7dc3db3c5",
+          "date": "2026-12-19",
+          "urls": [
+            "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.93/MiyousheWatch-armv7a.apk"
+          ],
+          "notes": "导航「消息」图标右上角新增未读角标（红色，超过 99 显示 99+，未读为 0 时自动隐藏）；消息页改用新版通知接口 /notification/api/getUserNotifications 与 getUserUnreadCount，修复点开回复/获赞/系统通知进不去原帖的问题（帖子号改为从 ext.post_id 与 app_path 解析）；原帖已删除时给出明确提示并可改在网页版打开。版本 2.1.93 / versionCode 116，339586 字节。"
+        },
+        {
+          "label": "2.1.92",
+          "versionCode": 115,
+          "versionName": "2.1.92",
+          "size": 339586,
+          "sha256": "76bd1bc76133c8b532e1e29d446838233723843a048ad7942768ef046346e438",
+          "date": "2026-12-19",
+          "urls": [
+            "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.92/MiyousheWatch-armv7a.apk"
+          ],
+          "notes": "帖子详情页空间紧张：赞/收藏/评论与刷新/转发两排按钮高度从 34/32dp 收到 28/26dp；评论区「排序 / 显示 / 筛选」三排工具栏默认折叠成一行摘要（显示当前 热度·详细·全部），点右侧「调整」展开，选中任一选项后自动折回。版本 2.1.92 / versionCode 115，339586 字节。"
+        },
+        {
+          "label": "2.1.91",
+          "versionCode": 114,
+          "versionName": "2.1.91",
+          "size": 339586,
+          "sha256": "024a6d4aeba282721f8df6fc8f00f7b3496ae4069124b42ab28943a8872d14f8",
+          "date": "2026-12-19",
+          "urls": [
+            "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.91/MiyousheWatch-armv7a.apk"
+          ],
+          "notes": "补齐网页版有、手表端缺的两块：举报与私信。举报入口在帖子右上「⋯ → 举报本帖」和每条评论的「举报」；原因列表直连官方 /misc/api/reasonList，提交走 /post/api/tipPostReply（帖子带 post_id，评论带 post_id+reply_id）。私信入口在「我的 → 私信」，可看会话列表和聊天记录（/chat/api/getChatList、/chat/api/getMessageList），贴吧式气泡、按天分组；发送接口暂未接通，页面已"
+        },
+        {
+          "label": "2.1.90",
+          "versionCode": 113,
+          "versionName": "2.1.90",
+          "size": 335490,
+          "sha256": "36e71bb9e49861869555ccc4381db6bdfc0860b884dc6da084ee8d46dc2b1c66",
+          "date": "2026-12-19",
+          "urls": [
+            "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.90/MiyousheWatch-armv7a.apk"
+          ],
+          "notes": "修复社区签到仍提示 not login / 登录失效：签到工具的扫码登录常常只拿到 stoken+mid，社区接口只认 ltoken + cookie_token，直接签到就被服务端拒。现在签到前做登录态体检，缺票先用 stoken 自动换票；仍失败或签到中回 not login 时，自动回落到主客户端账号的 Cookie 重试，社区 9 版块全部走通；服务端返回的英文 not login 统一改写成中文提示。版本 2.1.90 / versionCode 113，33549"
+        }
+      ]
+    }
+  ]
+}
