@@ -380,7 +380,7 @@ public class MainActivity extends Activity {
         });
         box.addView(clear);
 
-        String about = "腕表商店 v1.1.0\n索引仓库 honkainexusanima/WatchStore\n安装包来自各项目 GitHub Release 与第三方原件分发";
+        String about = "腕表商店 v1.1.1\n索引仓库 honkainexusanima/WatchStore\n安装包来自各项目 GitHub Release 与第三方原件分发";
         TextView ab = Ui.text(this, about, 8.5f, Ui.FAINT, false);
         ab.setPadding(Ui.dp(this, 4), Ui.dp(this, 10), Ui.dp(this, 4), Ui.dp(this, 2));
         ab.setLineSpacing(Ui.dp(this, 1), 1.2f);

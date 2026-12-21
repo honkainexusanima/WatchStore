@@ -410,6 +410,7 @@ def main():
         "name": "腕表商店",
         "repo": "%s/%s" % (OWNER, REPO),
         "updated": time.strftime("%Y-%m-%d"),
+        "rev": int(time.strftime("%Y%m%d%H%M")),
         "apps": merged,
     }
     with open(indexPath, "w", encoding="utf-8") as f:

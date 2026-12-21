@@ -20,7 +20,7 @@ public final class StoreIndex {
     public static final String K_JSON_TIME = "index_updated";
 
     /** 索引镜像（豆包 CDN 上的静态副本），构建时写入。 */
-    public static final String CDN_MIRROR = "https://aka.doubaocdn.com/s/8Sx6AL0PVa";
+    public static final String CDN_MIRROR = "https://aka.doubaocdn.com/s/XKJKMX7UqL";
     public static final String GITHUB_RAW =
             "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/index.json";
     public static final String JSDELIVR =
@@ -28,6 +28,8 @@ public final class StoreIndex {
 
     public String name = "腕表商店";
     public String updated = "";
+    /** 索引修订号（单调递增），用于在多源之间挑最新的一份。 */
+    public int rev = 0;
     public String sourceRepo = "";
     public List<AppItem> apps = new ArrayList<>();
 
@@ -109,34 +111,86 @@ public final class StoreIndex {
         return clean;
     }
 
-    /** 依次尝试各源；全部失败时退回本地缓存。 */
+    /** 并发拉取所有源，取修订号最新的一份；都拿不到时退回本地缓存。 */
     public static StoreIndex fetch(Context c) throws Exception {
-        Exception last = null;
-        for (String url : sources(c)) {
+        final List<String> urls = sources(c);
+        final StoreIndex[] got = new StoreIndex[urls.size()];
+        final String[] jsons = new String[urls.size()];
+        Thread[] ts = new Thread[urls.size()];
+        for (int i = 0; i < urls.size(); i++) {
+            final int idx = i;
+            ts[i] = new Thread(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        String json = Net.get(urls.get(idx), 8000);
+                        StoreIndex s = parse(json);
+                        if (s.apps.isEmpty()) return;
+                        s.loadedFrom = urls.get(idx);
+                        got[idx] = s;
+                        jsons[idx] = json;
+                    } catch (Exception e) {
+                        // 单源失败不影响其它源
+                    }
+                }
+            });
+            ts[i].start();
+        }
+        for (Thread t : ts) {
             try {
-                String json = Net.get(url, 15000);
-                StoreIndex s = parse(json);
-                if (s.apps.isEmpty()) throw new IOException("索引为空");
-                s.loadedFrom = url;
-                s.fromCache = false;
-                SharedPreferences sp = prefs(c);
-                sp.edit().putString(K_CACHE, json).putLong(K_TIME, System.currentTimeMillis())
-                        .putString(K_JSON_TIME, s.updated).apply();
-                memory = s;
-                return s;
-            } catch (Exception e) {
-                last = e;
+                t.join(11000);
+            } catch (InterruptedException e) {
+                // ignore
             }
         }
-        String cached = prefs(c).getString(K_CACHE, null);
-        if (cached != null) {
-            StoreIndex s = parse(cached);
-            s.fromCache = true;
-            s.loadedFrom = "cache";
-            memory = s;
-            return s;
+
+        StoreIndex best = null;
+        String bestJson = null;
+        for (int i = 0; i < got.length; i++) {
+            if (got[i] != null && (best == null || newer(got[i], best))) {
+                best = got[i];
+                bestJson = jsons[i];
+            }
         }
-        throw (last != null ? last : new IOException("无法连接索引源"));
+
+        SharedPreferences sp = prefs(c);
+        String cachedJson = sp.getString(K_CACHE, null);
+        StoreIndex cacheIdx = null;
+        if (cachedJson != null) {
+            try {
+                cacheIdx = parse(cachedJson);
+            } catch (Exception e) {
+                cacheIdx = null;
+            }
+        }
+
+        if (best == null) {
+            if (cacheIdx != null) {
+                cacheIdx.fromCache = true;
+                cacheIdx.loadedFrom = "cache";
+                memory = cacheIdx;
+                return cacheIdx;
+            }
+            throw new IOException("无法连接索引源");
+        }
+        if (cacheIdx != null && cacheIdx.rev > best.rev) {
+            cacheIdx.fromCache = true;
+            cacheIdx.loadedFrom = "cache";
+            memory = cacheIdx;
+            return cacheIdx;
+        }
+
+        best.fromCache = false;
+        sp.edit().putString(K_CACHE, bestJson).putLong(K_TIME, System.currentTimeMillis())
+                .putString(K_JSON_TIME, best.updated).apply();
+        memory = best;
+        return best;
+    }
+
+    /** 修订号大者优先；都没有修订号时按应用数量判断，避免旧镜像覆盖新索引。 */
+    private static boolean newer(StoreIndex a, StoreIndex b) {
+        if (a.rev != b.rev) return a.rev > b.rev;
+        return a.apps.size() > b.apps.size();
     }
 
     public static StoreIndex cached(Context c) {
@@ -161,6 +215,7 @@ public final class StoreIndex {
         StoreIndex s = new StoreIndex();
         s.name = o.optString("name", "腕表商店");
         s.updated = o.optString("updated", "");
+        s.rev = o.optInt("rev", 0);
         s.sourceRepo = o.optString("repo", "");
         JSONArray arr = o.optJSONArray("apps");
         if (arr != null) {
