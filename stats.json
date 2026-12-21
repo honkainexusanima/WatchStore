@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21T13:48:58+08:00",
+ "updated": "2026-12-21T14:00:04+08:00",
  "weekWindowDays": 7,
  "apps": {
   "clockcalendar": {
@@ -52,38 +52,10 @@
    "ev": 0,
    "last": ""
   },
-  "wps": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
-   "ev": 0,
-   "last": ""
-  },
-  "lanyun": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
-   "ev": 0,
-   "last": ""
-  },
-  "deepseek": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
-   "ev": 0,
-   "last": ""
-  },
   "edge": {
    "total": 1,
    "week": 1,
    "gh": 1,
-   "ev": 0,
-   "last": ""
-  },
-  "chrome": {
-   "total": 2,
-   "week": 2,
-   "gh": 2,
    "ev": 0,
    "last": ""
   },
@@ -137,692 +109,622 @@
    "last": ""
   },
   "org-aospstudio-launcher3": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-sohu-inputmethod-sogou": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 2,
+   "week": 2,
+   "gh": 2,
    "ev": 0,
    "last": ""
   },
   "com-UCMobile": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-miHoYo-cloudgames-Nap": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-google-android-apps-cloudprint": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-google-android-contacts": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-google-android-apps-inbox": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
-   "ev": 0,
-   "last": ""
-  },
-  "com-ericxiang-googleinstaller": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 2,
+   "week": 2,
+   "gh": 2,
    "ev": 0,
    "last": ""
   },
   "com-binary-hyperdroid": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-bitlingqi-zzzmap": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 2,
+   "week": 2,
+   "gh": 2,
    "ev": 0,
    "last": ""
   },
   "com-lenovo-android-calendar": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "me-twrp-twrpapp": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-android-calendar": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "bin-mt-plus": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "cn-nubia-calendar-preset": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-treydev-ons": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "org-geogebra-android-calculator-suite": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 2,
+   "week": 2,
+   "gh": 2,
    "ev": 0,
    "last": ""
   },
   "org-meoproj-musicdownloader": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-microsoft-office-outlook": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-microsoft-outlooklite": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 2,
+   "week": 2,
+   "gh": 2,
    "ev": 0,
    "last": ""
   },
   "com-ea-game-pvzfree_row": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "st-android-android11-android-eleven-wallpapers-theme-launcher": {
    "total": 1,
    "week": 1,
    "gh": 1,
    "ev": 0,
    "last": ""
   },
+  "st-android-android11-android-eleven-wallpapers-theme-launcher": {
+   "total": 2,
+   "week": 2,
+   "gh": 2,
+   "ev": 0,
+   "last": ""
+  },
   "com-tombayley-statusbar": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-allakore-swapnoroot": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "me-ag2s-tts": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "mark-via": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "videoeditor-videorecorder-screenrecorder": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "com-kingfore-TextToVoice": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "com-xiaomi-aischedule": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "com-xiaomi-xiaoailite": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 3,
+   "week": 3,
+   "gh": 3,
    "ev": 0,
    "last": ""
   },
   "com-miui-voiceassist": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-aesq-iwzhe": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-hdeva-launcher": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "ru-zdevs-zarchiver": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-zhaozhao-zhang-chinalaw": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "com-popcap-pvz": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "com-google-android-calendar": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-google-android-calculator": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-google-android-apps-googleassistant": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-goplaycn-googleinstall": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "com-gmsinstaller": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "com-howie-gserverinstall": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-lrshared": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "org-mozilla-firefox": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "eu-depau-etchdroid": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-miHoYo-cloudgames-ys": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-miHoYo-cloudgames-hkrpg": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-bulapps-buttonapppro": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-smartisan-calendar": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-cxinventor-file-explorer": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-yezi-ball": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-qznet-floatball": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-xiehao-developer": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-xiaomi-mibrain-speech": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-tldev-expandbar": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-tianxingjian-screenshot": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-thinkyeah-message": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-qyinter-yuanshenlink": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-qyinter-miyou_link": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-lelaer-yshelper": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-laydev-bilibili": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
-   "ev": 0,
-   "last": ""
-  },
-  "com-imcys-bilibilias": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-google-android-apps-authenticator2": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-farplace-qingzhuo": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-clover-daysmatter": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-nd-sms": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-baidu-input": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-baidu-padinput": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-nhstudio-icalendar-calendarios-iphonecalendar": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "bos-consoar-countdown": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "audioeditor-musiceditor-soundeditor-songeditor": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "ru-maximoff-apktool": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-xiaomi-market": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-baidu-voicesearch": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "tool-android-hd-camera": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-farmerbb-taskbar": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-ting-mp3-qianqian-android": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-huangxj-reboot": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 2,
+   "week": 2,
+   "gh": 2,
    "ev": 0,
    "last": ""
   },
   "tv-danmaku-bili": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-vivo-easyshare": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-mulin-mlsuperfloat": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-apowersoft-mirror": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-tencent-android-qqdownloader": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-baidu-appsearch": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-ximalaya-ting-android": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-tencent-mm": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-microsoft-launcher": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-wandoujia-phoenix2": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-cz-mfs": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "com-gzapp-volumeman": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "amirz-rootless-nexuslauncher": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   },
   "org-videolan-vlc": {
-   "total": 0,
-   "week": 0,
-   "gh": 0,
+   "total": 1,
+   "week": 1,
+   "gh": 1,
    "ev": 0,
    "last": ""
   }
  },
  "top": [
-  "chrome",
-  "nekobox",
-  "bedlam",
+  "mark-via",
+  "com-bitlingqi-zzzmap",
   "com-google-android-apps-inbox",
+  "com-huangxj-reboot",
   "com-microsoft-outlooklite",
-  "deepseek",
-  "edge",
-  "hiddify",
-  "lanyun",
-  "lxmusic",
-  "radio",
-  "shadowsocks",
-  "sstv",
+  "com-sohu-inputmethod-sogou",
+  "nekobox",
+  "org-geogebra-android-calculator-suite",
   "st-android-android11-android-eleven-wallpapers-theme-launcher",
-  "wps",
   "amirz-rootless-nexuslauncher",
   "audioeditor-musiceditor-soundeditor-songeditor",
-  "biliwatch",
+  "bedlam",
   "bin-mt-plus",
-  "bos-consoar-countdown"
+  "bos-consoar-countdown",
+  "cn-nubia-calendar-preset",
+  "com-UCMobile",
+  "com-aesq-iwzhe",
+  "com-allakore-swapnoroot",
+  "com-android-calendar",
+  "com-apowersoft-mirror"
  ],
  "topWeek": [
-  "chrome",
-  "nekobox",
-  "bedlam",
+  "mark-via",
+  "com-bitlingqi-zzzmap",
   "com-google-android-apps-inbox",
+  "com-huangxj-reboot",
   "com-microsoft-outlooklite",
-  "deepseek",
-  "edge",
-  "hiddify",
-  "lanyun",
-  "lxmusic",
-  "radio",
-  "shadowsocks",
-  "sstv",
+  "com-sohu-inputmethod-sogou",
+  "nekobox",
+  "org-geogebra-android-calculator-suite",
   "st-android-android11-android-eleven-wallpapers-theme-launcher",
-  "wps",
   "amirz-rootless-nexuslauncher",
   "audioeditor-musiceditor-soundeditor-songeditor",
-  "biliwatch",
+  "bedlam",
   "bin-mt-plus",
-  "bos-consoar-countdown"
+  "bos-consoar-countdown",
+  "cn-nubia-calendar-preset",
+  "com-UCMobile",
+  "com-aesq-iwzhe",
+  "com-allakore-swapnoroot",
+  "com-android-calendar",
+  "com-apowersoft-mirror"
  ]
 }
