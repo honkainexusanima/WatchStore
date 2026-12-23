@@ -3,7 +3,7 @@
  "name": "腕表商店",
  "repo": "honkainexusanima/WatchStore",
  "updated": "2026-12-21",
- "rev": "2026122121",
+ "rev": "2026122301",
  "apps": [
   {
    "id": "clockcalendar",
@@ -225,17 +225,28 @@
    "desc": "非官方 B 站手表客户端：首页信息流、热门、直播、搜索，播放器支持弹幕 / 倍速 / 清晰度 / 后台播放，评论与动态可发图，含私信、收藏、历史与媒体中心（收音机 1551 台、电视直播 240 路、在线音乐）。常规版适配 Android 7.0+，兼容版适配 Android 5.0+。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/biliwatch.png",
    "developer": "honkainexusanima · GitHub",
-   "versionCode": 257,
-   "versionName": "2.9.227",
-   "size": 393498,
-   "sha256": "2f0db114a59860225951df8291b26592dfdc83f3e6e7986cf80e4034c7a318c9",
-   "updated": "2026-12-21",
+   "versionCode": 263,
+   "versionName": "2.9.233",
+   "size": 397594,
+   "sha256": "a8d71abaab711b6af5ed7fd8dfd367aed74f8256cedd9f0275c244c3fc3b3760",
+   "updated": "2026-12-23",
    "minSdk": 24,
-   "notes": "升级到 2.9.227。上一版 2.9.226 已进入历史版本，可回退。",
+   "notes": "升级到 2.9.233。上一版 2.9.227 已进入历史版本，可回退。",
    "urls": [
-    "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.227/BiliWatch-2.9.227.apk"
+    "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.233/BiliWatch-2.9.233.apk"
    ],
    "history": [
+    {
+     "label": "2.9.227",
+     "versionCode": 257,
+     "versionName": "2.9.227",
+     "size": 393498,
+     "sha256": "2f0db114a59860225951df8291b26592dfdc83f3e6e7986cf80e4034c7a318c9",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.227/BiliWatch-2.9.227.apk"
+     ]
+    },
     {
      "label": "2.9.226",
      "versionCode": 256,
@@ -317,28 +328,16 @@
       "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.216/BiliWatch-2.9.216.apk"
      ],
      "notes": "2.9.216 新增媒体中心：收音机 / 电视直播 / 在线音乐\n· 三个模块整套内置进 APK（纯 JS，随包走，不联网取代码、不依赖外部 CDN）：\n  · 收音机：国内 50+、世界 200+ 电台，搜索/收藏/音量条；\n  · 电视直播：18 路央视官方源 + 国内国际 250+ 频道，带 HLS 内核，支持后台听电视；\n  · 在线音乐：网易云 / QQ音乐 / 酷狗切换，歌名搜索、粘贴歌曲 ID 或音频直链、本地文件播放。\n· 入口：菜单磁贴「媒体」；播放器收藏栏"
-    },
-    {
-     "label": "2.9.215",
-     "versionCode": 245,
-     "versionName": "2.9.215",
-     "size": 356634,
-     "sha256": "4ec8b80164f79c1ede3bfe0d266a8ae645aa9ed7c13709bd1f0d8acf757a672b",
-     "date": "2026-12-21",
-     "urls": [
-      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.215/BiliWatch-2.9.215.apk"
-     ],
-     "notes": "2.9.215 安卓双版本：常规版 + 低安卓兼容版\n· 安卓开始同时发布两个包，装哪个都行、同一个签名可互相覆盖安装：\n  · 常规版 BiliWatch-2.9.215.apk —— minSdk 24（Android 7.0 起），日常用这个；\n  · 低版本兼容版 BiliWatch-2.9.215-lite.apk —— minSdk 21（Android 5.0 起），旧手表/旧手机用这个，版本名显示 2.9.215-lite。\n· 内置更新会按系统版本自动挑对应"
     }
    ],
    "variants": [
     {
      "label": "兼容版",
      "minSdk": 19,
-     "size": 401889,
-     "sha256": "d74f20a2545eb709beb856e9c86492526327a2d450edd3f544d1eb853541b0d0",
+     "size": 405985,
+     "sha256": "2db6616b0ecb292b32b647f16b6bf91cfacbb34906e51b6bef428e8c59ab3144",
      "urls": [
-      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.227/BiliWatch-2.9.227-lite.apk"
+      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.233/BiliWatch-2.9.233-lite.apk"
      ]
     }
    ],
@@ -382,17 +381,28 @@
    "desc": "第三方米游社手表客户端：社区浏览、签到工具、搜索历史、游戏中心、消息中心与私信，内置二维码解码（无需另装扫码应用）。原生 Java，无 .so，适配 armeabi-v7a 及兼容设备；语言包与在线字体可在应用内下载。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/miyoushe.png",
    "developer": "honkainexusanima · GitHub",
-   "versionCode": 123,
-   "versionName": "2.2.00",
-   "size": 343682,
-   "sha256": "f065bde0be900f61e58b12957a41e6f66c8430c87413eafd505bbe42f2e6e869",
-   "updated": "2026-12-21",
+   "versionCode": 126,
+   "versionName": "2.2.03",
+   "size": 347778,
+   "sha256": "dd4a3fffa42778751906d835e0b94082483458f01f8f093c57ea788e6b01a4c2",
+   "updated": "2026-12-23",
    "minSdk": 19,
-   "notes": "v2.2.00（versionCode 123）\n\n签到方案：部分完成不再算失败，重试只补剩下的\n· 之前「部分 1/2」「部分 4/10」这类跑了一半的经验任务，既不算完成也不算失败：摘要里看不出没做完，「重试失败任务」按钮也不会带上它们，结果只能整天卡在半成品状态，或者干脆从头整体重跑。\n· 现在「部分 x/y」统一按未完成处理：摘要显示「今日已完成 X · 未完成 Y」，按钮改名为「重试未完成 N 项」，这些半成品会被纳入重试集合。\n· 点重试时接着做剩下的，不再从头来：发帖 1/2 只补发第 2 篇，评论 2/3 只补发第 3 条，点赞 4/10 只补剩余 6 个；日志会提示「今天已发 1/2 篇，只补发剩余 1 篇」。\n· 点赞时会跳过已经赞过的帖子，避免重复计数把 10 个赞虚报成更多。\n· 签到记录新增「部分」一项单独统计：成功 / 失败 / 部分 / 极验，部分完成不再被记成失败，也不会被算成成功。\n\n平台\nAndroid 手表版（armv7a，minSdk 19）、Windows x64（内置 JRE）、Debian/Ubuntu amd64、Linux 便携包、通用 jar、macOS Intel x64、macOS Apple 芯片 arm64（两个 mac 包各自内置对应架构 JRE，桌面端均内置检查更新）。",
+   "notes": "升级到 2.2.03。上一版 2.2.00 已进入历史版本，可回退。",
    "urls": [
-    "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.2.00/MiyousheWatch-armv7a.apk"
+    "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.2.03/MiyousheWatch-armv7a.apk"
    ],
    "history": [
+    {
+     "label": "2.2.00",
+     "versionCode": 123,
+     "versionName": "2.2.00",
+     "size": 343682,
+     "sha256": "f065bde0be900f61e58b12957a41e6f66c8430c87413eafd505bbe42f2e6e869",
+     "date": "2026-12-21",
+     "urls": [
+      "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.2.00/MiyousheWatch-armv7a.apk"
+     ]
+    },
     {
      "label": "2.1.99",
      "versionCode": 122,
@@ -476,30 +486,6 @@
       "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.93/MiyousheWatch-armv7a.apk"
      ],
      "notes": "导航「消息」图标右上角新增未读角标（红色，超过 99 显示 99+，未读为 0 时自动隐藏）；消息页改用新版通知接口 /notification/api/getUserNotifications 与 getUserUnreadCount，修复点开回复/获赞/系统通知进不去原帖的问题（帖子号改为从 ext.post_id 与 app_path 解析）；原帖已删除时给出明确提示并可改在网页版打开。版本 2.1.93 / versionCode 116，339586 字节。"
-    },
-    {
-     "label": "2.1.92",
-     "versionCode": 115,
-     "versionName": "2.1.92",
-     "size": 339586,
-     "sha256": "76bd1bc76133c8b532e1e29d446838233723843a048ad7942768ef046346e438",
-     "date": "2026-12-19",
-     "urls": [
-      "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.92/MiyousheWatch-armv7a.apk"
-     ],
-     "notes": "帖子详情页空间紧张：赞/收藏/评论与刷新/转发两排按钮高度从 34/32dp 收到 28/26dp；评论区「排序 / 显示 / 筛选」三排工具栏默认折叠成一行摘要（显示当前 热度·详细·全部），点右侧「调整」展开，选中任一选项后自动折回。版本 2.1.92 / versionCode 115，339586 字节。"
-    },
-    {
-     "label": "2.1.91",
-     "versionCode": 114,
-     "versionName": "2.1.91",
-     "size": 339586,
-     "sha256": "024a6d4aeba282721f8df6fc8f00f7b3496ae4069124b42ab28943a8872d14f8",
-     "date": "2026-12-19",
-     "urls": [
-      "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.91/MiyousheWatch-armv7a.apk"
-     ],
-     "notes": "补齐网页版有、手表端缺的两块：举报与私信。举报入口在帖子右上「⋯ → 举报本帖」和每条评论的「举报」；原因列表直连官方 /misc/api/reasonList，提交走 /post/api/tipPostReply（帖子带 post_id，评论带 post_id+reply_id）。私信入口在「我的 → 私信」，可看会话列表和聊天记录（/chat/api/getChatList、/chat/api/getMessageList），贴吧式气泡、按天分组；发送接口暂未接通，页面已"
     }
    ],
    "abis": [
@@ -11775,13 +11761,13 @@
   }
  ],
  "store": {
-  "versionCode": 16,
-  "versionName": "1.3.3",
+  "versionCode": 17,
+  "versionName": "1.3.4",
   "size": 0,
   "sha256": "",
   "urls": [
-   "https://github.com/honkainexusanima/WatchStore/releases/download/v1.3.3/WatchStore-1.3.3.apk"
+   "https://github.com/honkainexusanima/WatchStore/releases/download/v1.3.4/WatchStore-1.3.4.apk"
   ],
-  "notes": "按需求撤回 7 款应用：钓鱼助手、视频压缩、B站日常、腕上办公、手表办公、LightTube、云盘，已从索引与应用列表移除。商店现存 457 款。"
+  "notes": "同步自研最新版：哔哩哔哩手表版 2.9.233（含 Android 5.0+ 兼容版）、米游社手表版 2.2.03；两个包的签名证书与上一版一致，可直接覆盖安装，旧版进入历史版本。"
  }
 }
