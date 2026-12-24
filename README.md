@@ -129,7 +129,7 @@ tools/build_index.py     # 索引生成器
 
 ## 当前收录（457 款）
 
-索引：`index.json`（rev 2026122301）· 商店版本 v1.3.4
+索引：`index.json`（rev 2026122401）· 商店版本 v1.3.5
 
 安装包全部逐个核对了包名、版本号、minSdk、签名证书与 SHA-256：测试密钥签名（AOSP / HTC 公开测试证书）、debuggable、版本与说明不符、重复或改包的条目一律不上架。2026-12 这批新增条目取自老豆荚（oldpods.cn）原件，仓库只做索引与分发，不重签、不改包。
 
@@ -255,7 +255,7 @@ tools/build_index.py     # 索引生成器
 | 原键鼠标 | 1.2 | `io.github.cctyl.keydroidx.focus` | 安卓4.4+ · 5.6MB |
 | 听听广播 | 2.2.2 | `net.joydao.radio` | 电台 · 全国广播 · 收藏 |
 | 哔哩哔哩 | 6.53.0 | `tv.danmaku.bili` | B 站官方客户端（v7a 版） |
-| 哔哩哔哩手表版 | 2.9.233 | `com.bili.watch` | 信息流 · 弹幕 · 直播 · 后台播 |
+| 哔哩哔哩手表版 | 2.9.235 | `com.bili.watch` | 信息流 · 弹幕 · 直播 · 后台播 |
 | 哔哩音乐 | 1.0.0 | `com.example.bilimusic` | 安卓4.4+ · 13.2MB |
 | 喜马拉雅 | 9.3.79.3 | `com.ximalaya.ting.android` | 有声书 · 播客 · 电台 |
 | 嗶哩經典-Legacy解碼包 | 1.4 | `tv.biliclassic.libnovfp` | 安卓1+ · 32位 · 1.1MB |

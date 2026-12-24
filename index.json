@@ -3,7 +3,7 @@
  "name": "腕表商店",
  "repo": "honkainexusanima/WatchStore",
  "updated": "2026-12-21",
- "rev": "2026122301",
+ "rev": "2026122401",
  "apps": [
   {
    "id": "clockcalendar",
@@ -225,17 +225,29 @@
    "desc": "非官方 B 站手表客户端：首页信息流、热门、直播、搜索，播放器支持弹幕 / 倍速 / 清晰度 / 后台播放，评论与动态可发图，含私信、收藏、历史与媒体中心（收音机 1551 台、电视直播 240 路、在线音乐）。常规版适配 Android 7.0+，兼容版适配 Android 5.0+。",
    "icon": "https://raw.githubusercontent.com/honkainexusanima/WatchStore/main/icons/biliwatch.png",
    "developer": "honkainexusanima · GitHub",
-   "versionCode": 263,
-   "versionName": "2.9.233",
-   "size": 397594,
-   "sha256": "a8d71abaab711b6af5ed7fd8dfd367aed74f8256cedd9f0275c244c3fc3b3760",
-   "updated": "2026-12-23",
+   "versionCode": 265,
+   "versionName": "2.9.235",
+   "size": 418413,
+   "sha256": "a6e4d5524a8944617054006f713508e970bca71fb96f8ebd95f5cf420ceb6f9f",
+   "updated": "2026-12-24",
    "minSdk": 24,
-   "notes": "升级到 2.9.233。上一版 2.9.227 已进入历史版本，可回退。",
+   "notes": "升级到 2.9.235。上一版 2.9.233 已进入历史版本，可回退。",
    "urls": [
-    "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.233/BiliWatch-2.9.233.apk"
+    "https://aka.doubaocdn.com/s/PlegiPlxCV",
+    "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.235/BiliWatch-2.9.235.apk"
    ],
    "history": [
+    {
+     "label": "2.9.233",
+     "versionCode": 263,
+     "versionName": "2.9.233",
+     "size": 397594,
+     "sha256": "a8d71abaab711b6af5ed7fd8dfd367aed74f8256cedd9f0275c244c3fc3b3760",
+     "date": "2026-12-23",
+     "urls": [
+      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.233/BiliWatch-2.9.233.apk"
+     ]
+    },
     {
      "label": "2.9.227",
      "versionCode": 257,
@@ -316,28 +328,17 @@
       "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.217/BiliWatch-2.9.217.apk"
      ],
      "notes": "2.9.217 电视直播改用系统播放器（省掉 240KB 内核），电台/频道全量体检换源\n· 电视直播不再打包 hls.js（体积 240KB 的播放内核从 APK 移除）：点频道直接把直播地址交给应用内的系统播放器（MediaPlayer 原生支持 HLS），画面、解码、后台听声音都走播放器那一套；桌面端在用浏览器打开，仍保留 hls.js。\n· APK 从 501 KB 降到 437 KB，功能没少（常规版 447,352 B / lite 451,647 B）。\n· 电"
-    },
-    {
-     "label": "2.9.216",
-     "versionCode": 246,
-     "versionName": "2.9.216",
-     "size": 512960,
-     "sha256": "c2ff9852d65cc49504947b6e09e0ce88b8f1b3f39a2b93a12f9168df8b165c08",
-     "date": "2026-12-21",
-     "urls": [
-      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.216/BiliWatch-2.9.216.apk"
-     ],
-     "notes": "2.9.216 新增媒体中心：收音机 / 电视直播 / 在线音乐\n· 三个模块整套内置进 APK（纯 JS，随包走，不联网取代码、不依赖外部 CDN）：\n  · 收音机：国内 50+、世界 200+ 电台，搜索/收藏/音量条；\n  · 电视直播：18 路央视官方源 + 国内国际 250+ 频道，带 HLS 内核，支持后台听电视；\n  · 在线音乐：网易云 / QQ音乐 / 酷狗切换，歌名搜索、粘贴歌曲 ID 或音频直链、本地文件播放。\n· 入口：菜单磁贴「媒体」；播放器收藏栏"
     }
    ],
    "variants": [
     {
      "label": "兼容版",
      "minSdk": 19,
-     "size": 405985,
-     "sha256": "2db6616b0ecb292b32b647f16b6bf91cfacbb34906e51b6bef428e8c59ab3144",
+     "size": 426804,
+     "sha256": "fa4d68985c61db3c763b40bf1cd982d798dc9d36e319e0ddd731a8957e9c7b18",
      "urls": [
-      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.233/BiliWatch-2.9.233-lite.apk"
+      "https://aka.doubaocdn.com/s/vVbAutNUMT",
+      "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.235/BiliWatch-2.9.235-lite.apk"
      ]
     }
    ],
@@ -389,6 +390,7 @@
    "minSdk": 19,
    "notes": "升级到 2.2.03。上一版 2.2.00 已进入历史版本，可回退。",
    "urls": [
+    "https://aka.doubaocdn.com/s/wOqtGT2BsH",
     "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.2.03/MiyousheWatch-armv7a.apk"
    ],
    "history": [
@@ -11761,13 +11763,13 @@
   }
  ],
  "store": {
-  "versionCode": 17,
-  "versionName": "1.3.4",
+  "versionCode": 18,
+  "versionName": "1.3.5",
   "size": 0,
   "sha256": "",
   "urls": [
-   "https://github.com/honkainexusanima/WatchStore/releases/download/v1.3.4/WatchStore-1.3.4.apk"
+   "https://github.com/honkainexusanima/WatchStore/releases/download/v1.3.5/WatchStore-1.3.5.apk"
   ],
-  "notes": "同步自研最新版：哔哩哔哩手表版 2.9.233（含 Android 5.0+ 兼容版）、米游社手表版 2.2.03；两个包的签名证书与上一版一致，可直接覆盖安装，旧版进入历史版本。"
+  "notes": "哔哩哔哩手表版升到 2.9.235（含 Android 5.0+ 兼容版），并为哔哩哔哩手表版与米游社手表版补上 CDN 加速下载源；米游社手表版 2.2.03 已是当前最新，代码与签名未变。"
  }
 }
