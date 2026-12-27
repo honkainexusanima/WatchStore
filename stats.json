@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-27T07:24:02+08:00",
+ "updated": "2026-12-27T12:20:37+08:00",
  "weekWindowDays": 7,
  "apps": {
   "clockcalendar": {
@@ -1320,9 +1320,9 @@
    "last": ""
   },
   "bin.mt": {
-   "total": 1,
-   "week": 1,
-   "gh": 1,
+   "total": 2,
+   "week": 2,
+   "gh": 2,
    "ev": 0,
    "last": ""
   },
