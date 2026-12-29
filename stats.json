@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-28T23:36:02+08:00",
+ "updated": "2026-12-29T08:27:07+08:00",
  "weekWindowDays": 7,
  "apps": {
   "clockcalendar": {
@@ -1999,9 +1999,9 @@
    "last": ""
   },
   "com.x7890.shortcutcreator": {
-   "total": 1,
-   "week": 0,
-   "gh": 1,
+   "total": 2,
+   "week": 1,
+   "gh": 2,
    "ev": 0,
    "last": ""
   },
@@ -3231,6 +3231,7 @@
   "com.oldpods.app",
   "bin.mt",
   "com.qihoo.permmgr",
+  "com.x7890.shortcutcreator",
   "alook.browser.dlna",
   "amirz-rootless-nexuslauncher",
   "app.greyshirts.firewall",
@@ -3244,7 +3245,6 @@
   "bitpit.launcher",
   "biz.showten.mikcalc",
   "bos-consoar-countdown",
-  "ca.jamdat.flight.bejeweled",
-  "cc.game.emu_nes.cjml"
+  "ca.jamdat.flight.bejeweled"
  ]
 }
