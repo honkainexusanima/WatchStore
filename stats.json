@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-30T12:56:35+08:00",
+ "updated": "2026-12-30T21:40:20+08:00",
  "weekWindowDays": 7,
  "apps": {
   "clockcalendar": {
@@ -858,9 +858,9 @@
    "last": ""
   },
   "com.finalwire.aida64": {
-   "total": 4,
-   "week": 0,
-   "gh": 4,
+   "total": 5,
+   "week": 1,
+   "gh": 5,
    "ev": 0,
    "last": ""
   },
@@ -3211,6 +3211,7 @@
   "bin-mt-plus",
   "com-bitlingqi-zzzmap",
   "com-farplace-qingzhuo",
+  "com.finalwire.aida64",
   "org-geogebra-android-calculator-suite",
   "ru-zdevs-zarchiver",
   "com-baidu-input",
@@ -3218,7 +3219,6 @@
   "com-huangxj-reboot",
   "com-microsoft-outlooklite",
   "com-wandoujia-phoenix2",
-  "com.finalwire.aida64",
   "st-android-android11-android-eleven-wallpapers-theme-launcher",
   "audioeditor-musiceditor-soundeditor-songeditor",
   "bedlam",
@@ -3230,6 +3230,7 @@
   "com.netease.cloudmusic.watch",
   "com.oldpods.app",
   "bin.mt",
+  "com.finalwire.aida64",
   "com.qihoo.permmgr",
   "com.x7890.shortcutcreator",
   "alook.browser.dlna",
@@ -3244,7 +3245,6 @@
   "bin-mt-plus",
   "bitpit.launcher",
   "biz.showten.mikcalc",
-  "bos-consoar-countdown",
-  "ca.jamdat.flight.bejeweled"
+  "bos-consoar-countdown"
  ]
 }
